@@ -386,8 +386,7 @@ fun SettingsScreen(
 
     var showThemeDialog by rememberSaveable { mutableStateOf(false) }
     var showColorDialog by rememberSaveable { mutableStateOf(false) }
-    val savedHapticFeedback by settingsViewModel.hapticFeedback.collectAsState()
-    var previewHapticFeedback by rememberSaveable { mutableStateOf(savedHapticFeedback) }
+    val hapticFeedback by settingsViewModel.hapticFeedback.collectAsState()
     var showHapticFeedbackDialog by rememberSaveable { mutableStateOf(false) }
     var importUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     var importJson by rememberSaveable { mutableStateOf<String?>(null) }
@@ -614,16 +613,12 @@ fun SettingsScreen(
 
         if (showHapticFeedbackDialog) {
             HapticFeedbackSettingDialog(
-                currentHapticFeedback = previewHapticFeedback,
-                onHapticFeedbackSelected = { newHapticFeedback ->
-                    previewHapticFeedback = newHapticFeedback
-                },
+                currentValue = hapticFeedback,
                 onConfirm = {
-                    settingsViewModel.setHapticFeedback(previewHapticFeedback)
+                    settingsViewModel.setHapticFeedback(it)
                     showHapticFeedbackDialog = false
                 },
                 onDismiss = {
-                    previewHapticFeedback = savedHapticFeedback
                     showHapticFeedbackDialog = false
                 },
             )
@@ -704,12 +699,9 @@ fun SettingsScreen(
                         SettingsGroup(stringResource(R.string.remote_control_group)) {
                             SettingsItem(
                                 title = stringResource(R.string.haptic_feedback),
-                                subtitle = stringResource(savedHapticFeedback.labelRes, savedHapticFeedback.duration),
+                                subtitle = stringResource(hapticFeedback.labelRes, hapticFeedback.duration),
                                 modifier = Modifier.fillMaxWidth(),
-                                onClick = {
-                                    previewHapticFeedback = savedHapticFeedback
-                                    showHapticFeedbackDialog = true
-                                },
+                                onClick = { showHapticFeedbackDialog = true },
                             )
                             SettingsSwitchItem(
                                 title = stringResource(R.string.keep_screen_on),

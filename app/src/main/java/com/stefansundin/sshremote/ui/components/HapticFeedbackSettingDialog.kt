@@ -65,14 +65,16 @@ import com.stefansundin.sshremote.ui.theme.SSHRemoteTheme
 
 @Composable
 fun HapticFeedbackSettingDialog(
-    currentHapticFeedback: HapticFeedback,
-    onHapticFeedbackSelected: (HapticFeedback) -> Unit,
-    onConfirm: () -> Unit,
+    currentValue: HapticFeedback,
+    onConfirm: (HapticFeedback) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val context = LocalContext.current
     val view = LocalView.current
     val vibrator = remember { getVibrator(context) }
+    var previewValue by rememberSaveable { mutableStateOf(currentValue) }
+    var hasUserEdited by rememberSaveable { mutableStateOf(!HapticFeedback.presets.contains(currentValue)) }
+    var customDurationString by rememberSaveable { mutableStateOf(if (hasUserEdited) currentValue.duration.toString() else "") }
 
     DisposableEffect(Unit) {
         onDispose {
@@ -80,19 +82,16 @@ fun HapticFeedbackSettingDialog(
         }
     }
 
-    var hasUserEdited by rememberSaveable { mutableStateOf(!HapticFeedback.presets.contains(currentHapticFeedback)) }
-    var customDurationString by rememberSaveable { mutableStateOf(if (hasUserEdited) currentHapticFeedback.duration.toString() else "") }
-
     // This effect runs on initial composition and whenever the selection changes.
     // It updates the text field, but only if the user hasn't manually edited it.
-    LaunchedEffect(currentHapticFeedback) {
+    LaunchedEffect(previewValue) {
         if (!hasUserEdited) {
-            customDurationString = currentHapticFeedback.duration.toString()
+            customDurationString = previewValue.duration.toString()
         }
     }
 
     val onSelection = { hapticFeedback: HapticFeedback ->
-        onHapticFeedbackSelected(hapticFeedback)
+        previewValue = hapticFeedback
         // Perform vibration using the local vibrator instance
         if (hapticFeedback.duration > 0) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
@@ -128,7 +127,7 @@ fun HapticFeedbackSettingDialog(
                             .fillMaxWidth()
                             .height(56.dp)
                             .selectable(
-                                selected = (hapticFeedback == currentHapticFeedback),
+                                selected = (hapticFeedback == previewValue),
                                 onClick = {
                                     // No sound effect here to not interfere with the haptic preview
                                     onSelection(hapticFeedback)
@@ -138,7 +137,7 @@ fun HapticFeedbackSettingDialog(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         RadioButton(
-                            selected = (hapticFeedback == currentHapticFeedback),
+                            selected = (hapticFeedback == previewValue),
                             onClick = null,
                         )
                         Text(
@@ -153,7 +152,7 @@ fun HapticFeedbackSettingDialog(
                         .fillMaxWidth()
                         .height(56.dp)
                         .selectable(
-                            selected = currentHapticFeedback is HapticFeedback.Custom,
+                            selected = previewValue is HapticFeedback.Custom,
                             onClick = {
                                 // No sound effect here to not interfere with the haptic preview
                                 val duration = customDurationString.toLongOrNull() ?: 0L
@@ -168,7 +167,7 @@ fun HapticFeedbackSettingDialog(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         RadioButton(
-                            selected = currentHapticFeedback is HapticFeedback.Custom,
+                            selected = previewValue is HapticFeedback.Custom,
                             onClick = null,
                         )
                         Text(
@@ -184,7 +183,7 @@ fun HapticFeedbackSettingDialog(
                             val duration = customDurationString.toLongOrNull() ?: 0L
                             onSelection(HapticFeedback.Custom(duration))
                         },
-                        enabled = currentHapticFeedback is HapticFeedback.Custom,
+                        enabled = previewValue is HapticFeedback.Custom,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                         modifier = Modifier
                             .weight(1f)
@@ -202,7 +201,7 @@ fun HapticFeedbackSettingDialog(
             Button(
                 onClick = {
                     view.playSoundEffect(SoundEffectConstants.CLICK)
-                    onConfirm()
+                    onConfirm(previewValue)
                 },
             ) {
                 Text(stringResource(R.string.ok))
@@ -234,8 +233,7 @@ private fun HapticFeedbackSettingDialogPreview() {
     SSHRemoteTheme {
         Surface {
             HapticFeedbackSettingDialog(
-                currentHapticFeedback = HapticFeedback.Medium,
-                onHapticFeedbackSelected = {},
+                currentValue = HapticFeedback.Medium,
                 onConfirm = {},
                 onDismiss = {},
             )
