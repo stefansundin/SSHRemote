@@ -401,15 +401,13 @@ fun SettingsScreen(
     val reuseShell by settingsViewModel.reuseShell.collectAsState()
     val shareTargetEnabled by settingsViewModel.shareTargetEnabled.collectAsState()
     val hasHosts by settingsViewModel.hasHosts.collectAsState()
-
-    val permissionDeniedMsg = stringResource(R.string.permission_denied)
     val requestPermissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission(),
     ) { isGranted: Boolean ->
         if (isGranted) {
             settingsViewModel.setNotificationsEnabled(true)
         } else {
-            Toast.makeText(context, permissionDeniedMsg, Toast.LENGTH_SHORT).show()
+            Toast.makeText(context, R.string.permission_denied, Toast.LENGTH_SHORT).show()
         }
     }
 
