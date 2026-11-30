@@ -25,6 +25,7 @@ import com.stefansundin.sshremote.data.adhoccommand.AdHocCommandRepository
 import com.stefansundin.sshremote.data.host.HostRepository
 import com.stefansundin.sshremote.data.identity.IdentityRepository
 import com.stefansundin.sshremote.data.knownhost.KnownHostRepository
+import com.stefansundin.sshremote.data.settings.DeviceAuthSettings
 import com.stefansundin.sshremote.data.settings.SettingsRepository
 import com.stefansundin.sshremote.notification.NotificationController
 import kotlinx.coroutines.CoroutineScope
@@ -49,6 +50,16 @@ class SshRemoteApplication : Application() {
     val activeConnectionTracker by lazy { ActiveConnectionTracker() }
     val pendingVolumeRefreshTracker by lazy { PendingVolumeRefreshTracker() }
     val applicationScope by lazy { CoroutineScope(SupervisorJob() + Dispatchers.Main) }
+
+    val deviceAuthGate = DeviceAuthGate()
+
+    fun applyDeviceAuthSettings(settings: DeviceAuthSettings) {
+        deviceAuthGate.configure(settings.enabled, settings.lockAfterSeconds)
+    }
+
+    fun requestDeviceAuthExternalActivityBypass() {
+        deviceAuthGate.requestExternalActivityBypass()
+    }
 
     var isRestoredFromBackup: Boolean = false
         private set

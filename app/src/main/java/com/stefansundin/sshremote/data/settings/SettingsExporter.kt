@@ -113,6 +113,14 @@ class SettingsExporter(
         val strictHostKeyChecking = settingsRepository.strictHostKeyChecking.first()
         val allowPasswordPrompting = settingsRepository.allowPasswordPrompting.first()
         val reuseShell = settingsRepository.reuseShell.first()
+        val deviceAuthentication = if (settingsRepository.deviceAuthEnabled.first()) {
+            ExportedDeviceAuthentication(
+                method = settingsRepository.deviceAuthMethod.first(),
+                lockAfterSeconds = settingsRepository.deviceAuthLockAfterSeconds.first(),
+            )
+        } else {
+            null
+        }
         val shareTargetEnabled = settingsRepository.shareTargetEnabled.first()
         val hosts = hostRepository.getAll().first().map { it.toExportedHost() }
         val knownHosts = knownHostRepository.getAll().first().map { knownHost ->
@@ -140,6 +148,7 @@ class SettingsExporter(
             strictHostKeyChecking,
             allowPasswordPrompting,
             reuseShell,
+            deviceAuthentication,
             shareTargetEnabled,
             hosts,
             knownHosts,

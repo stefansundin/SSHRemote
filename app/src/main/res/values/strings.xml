@@ -8,6 +8,7 @@
     <string name="close">Close</string>
     <string name="error">Error</string>
     <string name="error_format">Error: %s</string>
+    <string name="error_code_format">Error code: %d</string>
     <string name="copy">Copy</string>
     <string name="copied">Copied</string>
     <string name="share">Share</string>
@@ -314,6 +315,30 @@
     <string name="keep_screen_on">Keep screen on</string>
     <string name="show_when_locked">Show on top of lock screen</string>
     <string name="security">Security</string>
+    <string name="require_device_authentication">Require device authentication</string>
+    <string name="require_device_authentication_subtitle">Require authentication when the app is opened or returned to</string>
+    <string name="open_settings">Open settings</string>
+    <string name="authentication_method">Authentication method</string>
+    <string name="authentication_method_biometric_preferred">Biometric preferred</string>
+    <string name="authentication_method_biometric_only">Biometric only</string>
+    <string name="authentication_method_biometric_class3_only">Biometric class 3 (strong) only</string>
+    <string name="authentication_method_device_credential_only">PIN/pattern/password only</string>
+    <string name="lock_after">Lock after</string>
+    <string name="lock_after_explanation">How long the app can be in the background for before authentication is required again.</string>
+    <string name="immediately">Immediately</string>
+    <string name="never">Never</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Manage SSH keys for authentication</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">Manage trusted host keys and certificates</string>
@@ -429,6 +454,15 @@
     <string name="shortcut_command_not_found">Command not found.</string>
     <string name="shortcut_remote_control_key_not_found">Shortcut action is no longer supported.</string>
     <string name="shortcut_save_changes_before_using">Please save your remote control changes before using shortcuts.</string>
+
+    <!-- Authentication -->
+    <string name="app_locked">App locked</string>
+    <string name="unlock">Unlock</string>
+    <string name="authentication_not_configured">No supported device authentication is available. Try setting up a PIN in the device settings.</string>
+    <string name="authentication_mode_unavailable">Authentication mode %s is not available on your device.</string>
+    <string name="authentication_request_title">Unlock SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Authenticator is not enrolled</string>
+    <string name="biometric_error_no_hardware">Authenticator hardware not present</string>
 
     <!-- Share -->
     <string name="sharing">Sharing</string>

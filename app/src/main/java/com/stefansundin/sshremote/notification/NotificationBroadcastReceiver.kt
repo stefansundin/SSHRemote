@@ -30,10 +30,26 @@ import com.stefansundin.sshremote.Result
 import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.data.host.ConnectionStatus
 import com.stefansundin.sshremote.data.host.RemoteControlKey
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 
 class NotificationBroadcastReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        val app = context.applicationContext as SshRemoteApplication
+        // The gate is empty in a fresh process, so load the settings before trusting it.
+        runBlocking {
+            app.applyDeviceAuthSettings(app.settingsRepository.deviceAuthSettings.first())
+        }
+        if (intent.action == NotificationController.ACTION_REFRESH_LOCK) {
+            NotificationController.refresh(context)
+            return
+        }
+        if (app.deviceAuthGate.isLocked()) {
+            Toast.makeText(context, R.string.app_locked, Toast.LENGTH_SHORT).show()
+            return
+        }
+
         when (intent.action) {
             NotificationController.ACTION_EXECUTE_COMMAND -> {
                 val hostId = intent.getStringExtra(EXTRA_HOST_ID)
@@ -49,7 +65,6 @@ class NotificationBroadcastReceiver : BroadcastReceiver() {
                     return
                 }
 
-                val app = context.applicationContext as SshRemoteApplication
                 val connectionState = app.activeConnectionTracker.state.value
                 if (connectionState.connectionStatus != ConnectionStatus.CONNECTED || connectionState.hostId != hostId) {
                     Log.d(

@@ -20,6 +20,7 @@ package com.stefansundin.sshremote.data.settings
 
 import androidx.annotation.Keep
 import com.google.gson.GsonBuilder
+import com.stefansundin.sshremote.DeviceAuthMethod
 import com.stefansundin.sshremote.Theme
 import com.stefansundin.sshremote.data.host.RemoteControlKey
 import com.stefansundin.sshremote.data.host.RemoteControlScreen
@@ -61,6 +62,12 @@ data class ExportedAdHocCommand(
 )
 
 @Keep
+data class ExportedDeviceAuthentication(
+    val method: DeviceAuthMethod?,
+    val lockAfterSeconds: Int?,
+)
+
+@Keep
 data class ExportedSettings(
     val theme: Theme?,
     val useDynamicColors: Boolean?,
@@ -74,6 +81,7 @@ data class ExportedSettings(
     val strictHostKeyChecking: Boolean?,
     val allowPasswordPrompting: Boolean?,
     val reuseShell: Boolean?,
+    val deviceAuthentication: ExportedDeviceAuthentication?,
     val shareTargetEnabled: Boolean?,
     val hosts: List<ExportedHost>?,
     val knownHosts: List<ExportedKnownHost>?,

@@ -27,13 +27,17 @@ import android.os.Bundle
 import android.util.Log
 import android.view.KeyEvent
 import android.view.SoundEffectConstants
+import android.view.WindowManager
 import android.widget.Toast
-import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.annotation.StringRes
+import androidx.biometric.AuthenticationResult
+import androidx.biometric.AuthenticationResultCallback
+import androidx.biometric.BiometricPrompt
+import androidx.biometric.registerForAuthenticationResult
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -55,14 +59,19 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.core.content.pm.ShortcutInfoCompat
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.fragment.app.FragmentActivity
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.NavController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -82,10 +91,12 @@ import com.stefansundin.sshremote.data.identity.IdentityViewModel
 import com.stefansundin.sshremote.data.identity.IdentityViewModelFactory
 import com.stefansundin.sshremote.data.knownhost.KnownHostViewModel
 import com.stefansundin.sshremote.data.knownhost.KnownHostViewModelFactory
+import com.stefansundin.sshremote.data.settings.DeviceAuthSettings
 import com.stefansundin.sshremote.data.settings.SettingsViewModel
 import com.stefansundin.sshremote.data.settings.SettingsViewModelFactory
 import com.stefansundin.sshremote.notification.NotificationController
 import com.stefansundin.sshremote.ui.HardwareMenuKeyHandlerHost
+import com.stefansundin.sshremote.ui.components.DeviceAuthOverlay
 import com.stefansundin.sshremote.ui.screens.AdHocCommandScreen
 import com.stefansundin.sshremote.ui.screens.AddIdentityScreen
 import com.stefansundin.sshremote.ui.screens.EditHostScreen
@@ -97,7 +108,11 @@ import com.stefansundin.sshremote.ui.screens.KnownHostListScreen
 import com.stefansundin.sshremote.ui.screens.RemoteControlScreen
 import com.stefansundin.sshremote.ui.screens.SettingsScreen
 import com.stefansundin.sshremote.ui.theme.SSHRemoteTheme
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 
 sealed class Screen(val route: String) {
     data object HostList : Screen("host_list")
@@ -161,7 +176,7 @@ private fun NavController.safePopBackStack() {
     }
 }
 
-class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
+class MainActivity : FragmentActivity(), HardwareMenuKeyHandlerHost {
     private val hardwareMenuKeyHandlers = linkedMapOf<Any, () -> Boolean>()
 
     override fun registerHardwareMenuKeyHandler(key: Any, handler: () -> Boolean) {
@@ -173,7 +188,7 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
-        if (keyCode == KeyEvent.KEYCODE_MENU) {
+        if (keyCode == KeyEvent.KEYCODE_MENU && !isLocked.value) {
             val handled = hardwareMenuKeyHandlers.values.lastOrNull()?.invoke() == true
             if (handled) {
                 return true
@@ -235,7 +250,52 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
     private var pendingShare = mutableStateOf<PendingShare?>(null)
     private var pendingSshUri = mutableStateOf<String?>(null)
 
-    private fun handleIntent(intent: Intent?) {
+    // A share that RouterActivity forwarded while locked before a host was chosen. It is handed back once unlocked.
+    private var pendingRouterShare = mutableStateOf<Intent?>(null)
+
+    // Device authentication state
+    private var isLocked = mutableStateOf(false)
+    private var authError = mutableStateOf<AuthenticationResult.Error?>(null)
+    private var isAuthInProgress = false
+    private var deviceAuthMethod: DeviceAuthMethod? = null
+    private val deviceAuthGate get() = (application as SshRemoteApplication).deviceAuthGate
+    private var authPromptJob: Job? = null
+    private val authLauncher =
+        registerForAuthenticationResult(
+            object : AuthenticationResultCallback {
+                override fun onAuthResult(result: AuthenticationResult) {
+                    isAuthInProgress = false
+                    if (isFinishing || isDestroyed) {
+                        return
+                    }
+
+                    when (result) {
+                        is AuthenticationResult.Success -> {
+                            deviceAuthGate.onAuthenticated()
+                            updateLockState()
+                            NotificationController.refresh(this@MainActivity)
+                        }
+
+                        is AuthenticationResult.Error -> {
+                            authError.value = result
+                            if (result.errorCode == BiometricPrompt.ERROR_USER_CANCELED) {
+                                moveTaskToBack(true)
+                            }
+                        }
+
+                        is AuthenticationResult.CustomFallbackSelected -> {
+                            moveTaskToBack(true)
+                        }
+                    }
+                }
+
+                override fun onAuthAttemptFailed() {
+                    // Keep the prompt open and wait for final success or error callback.
+                }
+            },
+        )
+
+    private fun handleIntent(intent: Intent?, isRecreated: Boolean = false) {
         if (intent == null) return
         if (intent.action == Intent.ACTION_VIEW && intent.data?.scheme.equals("ssh", ignoreCase = true)) {
             pendingSshUri.value = intent.dataString
@@ -243,7 +303,14 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
         }
         if (intent.action == Intent.ACTION_SEND && intent.type == "text/plain") {
             val text = intent.getStringExtra(Intent.EXTRA_TEXT) ?: return
-            val hostId = intent.getStringExtra(EXTRA_HOST_ID) ?: return
+            val hostId = intent.getStringExtra(EXTRA_HOST_ID)
+            if (hostId == null) {
+                // After recreation the original intent may already have been forwarded to RouterActivity.
+                if (!isRecreated) {
+                    pendingRouterShare.value = Intent(intent)
+                }
+                return
+            }
             pendingShare.value = PendingShare(text = text, hostId = hostId)
             return
         }
@@ -269,7 +336,17 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
             Log.w("MainActivity", "Activity recreated!")
         }
         enableEdgeToEdge()
-        handleIntent(intent)
+        // Resolve the lock state before the first frame so locked content is never rendered.
+        // The splash screen covers the (short) wait for the settings to load.
+        runBlocking {
+            val app = application as SshRemoteApplication
+            val settings = app.settingsRepository.deviceAuthSettings.first()
+            deviceAuthMethod = settings.method
+            app.applyDeviceAuthSettings(settings)
+            updateSecureFlag(settings)
+        }
+        updateLockState()
+        handleIntent(intent, isRecreated = savedInstanceState != null)
 
         setContent {
             val appearance by settingsViewModel.appearance.collectAsState()
@@ -322,7 +399,11 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         hosts,
                         pendingShortcut.value,
                         currentRoute,
+                        isLocked.value,
                     ) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val shortcut = pendingShortcut.value ?: return@LaunchedEffect
                         val allHosts = hosts ?: return@LaunchedEffect
                         if (shortcut.hasPayload && currentRoute?.startsWith("edit_remote_control") == true) {
@@ -451,7 +532,16 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         }
                     }
 
-                    LaunchedEffect(hosts, pendingShortcut.value, uiState.connectionStatus, uiState.hostId) {
+                    LaunchedEffect(
+                        hosts,
+                        pendingShortcut.value,
+                        uiState.connectionStatus,
+                        uiState.hostId,
+                        isLocked.value,
+                    ) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val shortcut = pendingShortcut.value ?: return@LaunchedEffect
                         val allHosts = hosts ?: return@LaunchedEffect
                         val hostToConnect = allHosts.find { it.id == shortcut.hostId }
@@ -479,7 +569,10 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                     }
 
                     // Clear the pending shortcut after connection is started to avoid accidentally running a command when the user manually connects later
-                    LaunchedEffect(pendingShortcut.value, uiState.connectionStatus, uiState.hostId) {
+                    LaunchedEffect(pendingShortcut.value, uiState.connectionStatus, uiState.hostId, isLocked.value) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val shortcut = pendingShortcut.value ?: return@LaunchedEffect
                         if (
                             shortcut.connectionState == PendingShortcutConnectionState.REQUESTED &&
@@ -501,7 +594,16 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                     }
 
                     // Handle incoming shared text – connect to target host if needed, then run share command.
-                    LaunchedEffect(hosts, pendingShare.value, uiState.connectionStatus, uiState.hostId) {
+                    LaunchedEffect(
+                        hosts,
+                        pendingShare.value,
+                        uiState.connectionStatus,
+                        uiState.hostId,
+                        isLocked.value,
+                    ) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val share = pendingShare.value ?: return@LaunchedEffect
                         val allHosts = hosts ?: return@LaunchedEffect
                         val hostToConnect = allHosts.find { it.id == share.hostId }
@@ -522,7 +624,16 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         }
                     }
 
-                    LaunchedEffect(pendingShare.value, uiState.connectionStatus, uiState.hostId, hosts) {
+                    LaunchedEffect(
+                        pendingShare.value,
+                        uiState.connectionStatus,
+                        uiState.hostId,
+                        hosts,
+                        isLocked.value,
+                    ) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val share = pendingShare.value ?: return@LaunchedEffect
                         if (uiState.connectionStatus != ConnectionStatus.CONNECTED || uiState.hostId != share.hostId) {
                             return@LaunchedEffect
@@ -538,7 +649,10 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         }
                     }
 
-                    LaunchedEffect(pendingShare.value, uiState.connectionStatus, uiState.hostId) {
+                    LaunchedEffect(pendingShare.value, uiState.connectionStatus, uiState.hostId, isLocked.value) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val share = pendingShare.value ?: return@LaunchedEffect
                         if (
                             share.connectionState == PendingShortcutConnectionState.REQUESTED &&
@@ -557,13 +671,31 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         }
                     }
 
-                    LaunchedEffect(pendingSshUri.value) {
+                    LaunchedEffect(pendingRouterShare.value, isLocked.value) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
+                        val shareIntent = pendingRouterShare.value ?: return@LaunchedEffect
+                        pendingRouterShare.value = null
+                        startActivity(
+                            Intent(this@MainActivity, RouterActivity::class.java).apply {
+                                action = shareIntent.action
+                                type = shareIntent.type
+                                putExtras(shareIntent)
+                            },
+                        )
+                    }
+
+                    LaunchedEffect(pendingSshUri.value, isLocked.value) {
+                        if (isLocked.value) {
+                            return@LaunchedEffect
+                        }
                         val sshUri = pendingSshUri.value ?: return@LaunchedEffect
                         pendingSshUri.value = null
                         navController.navigate(Screen.HostEdit.createRoute(hostId = null, sshUri = sshUri))
                     }
 
-                    if (showBackupRestoredDialog) {
+                    if (showBackupRestoredDialog && !isLocked.value) {
                         AlertDialog(
                             title = { Text(stringResource(R.string.restored_from_backup_title)) },
                             text = { Text(stringResource(R.string.restored_from_backup_text)) },
@@ -584,305 +716,342 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
                         )
                     }
 
-                    NavHost(
-                        navController = navController,
-                        startDestination = Screen.HostList.route,
-                        enterTransition = { EnterTransition.None },
-                        exitTransition = { ExitTransition.None },
-                    ) {
-                        composable(Screen.HostList.route) {
-                            HostListScreen(
-                                hosts = hosts,
-                                onConnectClicked = onConnect,
-                                onAdd = { openQrScanner ->
-                                    navController.navigate(Screen.HostEdit.createRoute(null, scan = openQrScanner))
-                                },
-                                onEdit = { host ->
-                                    navController.navigate(Screen.HostEdit.createRoute(host.id))
-                                },
-                                onClone = { host ->
-                                    hostViewModel.cloneHost(host) { newHostId ->
-                                        navController.navigate(Screen.HostEdit.createRoute(newHostId))
-                                    }
-                                },
-                                onCreateShortcut = { host ->
-                                    createShortcut(this@MainActivity, host)
-                                },
-                                onDelete = { host -> hostViewModel.delete(host) },
-                                onUndoDelete = { hostViewModel.undoDelete() },
-                                onSettings = {
-                                    navController.navigate(Screen.Settings.route)
-                                },
-                                onHelp = {
-                                    navController.navigate(Screen.Help.route)
-                                },
-                            )
-                        }
-
-                        composable(
-                            Screen.HostEdit.route,
-                            arguments = listOf(
-                                navArgument("hostId") { type = NavType.StringType; nullable = true },
-                                navArgument("scan") { type = NavType.BoolType; defaultValue = false },
-                                navArgument("sshUri") {
-                                    type = NavType.StringType; nullable = true; defaultValue = null
-                                },
-                            ),
-                        ) { backStackEntry ->
-                            val hostId = backStackEntry.arguments?.getString("hostId")
-                            val scan = backStackEntry.arguments?.getBoolean("scan") ?: false
-                            val sshUri = backStackEntry.arguments?.getString("sshUri")
-                            val host = hosts?.find { it.id == hostId }
-                            val identities by identityViewModel.identities.collectAsState()
-                            EditHostScreen(
-                                host = host,
-                                sshUri = sshUri,
-                                identities = identities,
-                                allUsers = hosts?.map { it.user } ?: emptyList(),
-                                onSave = { newHost, password ->
-                                    scope.launch {
-                                        hostViewModel.saveHost(newHost, password)
-                                        navController.safePopBackStack()
-                                    }
-                                },
-                                onNavigateUp = {
-                                    navController.safePopBackStack()
-                                },
-                                hostViewModel = hostViewModel,
-                                settingsViewModel = settingsViewModel,
-                                scanQrCodeOnStart = scan,
-                            )
-                        }
-
-                        composable(
-                            Screen.RemoteControl.route,
-                            arguments = listOf(
-                                navArgument("hostId") { type = NavType.StringType },
-                                navArgument("initialPage") { type = NavType.IntType },
-                            ),
-                        ) { backStackEntry ->
-                            val hostId = backStackEntry.arguments?.getString("hostId")
-                            val initialPage = backStackEntry.arguments?.getInt("initialPage")!!
-                            val host = hosts?.find { it.id == hostId }
-                            if (host != null) {
-                                RemoteControlScreen(
-                                    host = host,
-                                    uiState = uiState,
-                                    identityViewModel = identityViewModel,
-                                    hostViewModel = hostViewModel,
-                                    sshRepository = sshRepository,
-                                    onMouseMove = { dx, dy, template -> hostViewModel.onMouseMove(dx, dy, template) },
-                                    onMousePan = { dx, dy -> hostViewModel.onMousePan(dx, dy) },
-                                    onDisconnect = {
-                                        hostViewModel.disconnect()
-                                        navController.safePopBackStack()
-                                    },
-                                    onAdHocCommandClicked = { navController.navigate(Screen.AdHocCommand.route) },
-                                    onEditRemoteControlClicked = { page ->
-                                        navController.navigate(
-                                            Screen.EditRemoteControl.createRoute(
-                                                host.id,
-                                                page,
-                                            ),
-                                        )
-                                    },
-                                    onHelpClicked = { navController.navigate(Screen.Help.route) },
-                                    onClearError = { hostViewModel.clearError() },
-                                    initialPage = initialPage,
-                                    settingsViewModel = settingsViewModel,
-                                )
+                    Box(modifier = Modifier.fillMaxSize()) {
+                        NavHost(
+                            navController = navController,
+                            startDestination = Screen.HostList.route,
+                            // Keep hardware keys and accessibility services away from the content while locked.
+                            modifier = if (isLocked.value) {
+                                Modifier
+                                    .focusProperties { canFocus = false }
+                                    .clearAndSetSemantics {}
                             } else {
-                                if (hosts == null) {
-                                    Box(
-                                        modifier = Modifier.fillMaxSize(),
-                                        contentAlignment = Alignment.Center,
-                                    ) {
-                                        CircularProgressIndicator()
+                                Modifier
+                            },
+                            enterTransition = { EnterTransition.None },
+                            exitTransition = { ExitTransition.None },
+                        ) {
+                            composable(Screen.HostList.route) {
+                                HostListScreen(
+                                    hosts = hosts,
+                                    onConnectClicked = onConnect,
+                                    onAdd = { openQrScanner ->
+                                        navController.navigate(Screen.HostEdit.createRoute(null, scan = openQrScanner))
+                                    },
+                                    onEdit = { host ->
+                                        navController.navigate(Screen.HostEdit.createRoute(host.id))
+                                    },
+                                    onClone = { host ->
+                                        hostViewModel.cloneHost(host) { newHostId ->
+                                            navController.navigate(Screen.HostEdit.createRoute(newHostId))
+                                        }
+                                    },
+                                    onCreateShortcut = { host ->
+                                        createShortcut(this@MainActivity, host)
+                                    },
+                                    onDelete = { host -> hostViewModel.delete(host) },
+                                    onUndoDelete = { hostViewModel.undoDelete() },
+                                    onSettings = {
+                                        navController.navigate(Screen.Settings.route)
+                                    },
+                                    onHelp = {
+                                        navController.navigate(Screen.Help.route)
+                                    },
+                                )
+                            }
+
+                            composable(
+                                Screen.HostEdit.route,
+                                arguments = listOf(
+                                    navArgument("hostId") { type = NavType.StringType; nullable = true },
+                                    navArgument("scan") { type = NavType.BoolType; defaultValue = false },
+                                    navArgument("sshUri") {
+                                        type = NavType.StringType; nullable = true; defaultValue = null
+                                    },
+                                ),
+                            ) { backStackEntry ->
+                                val hostId = backStackEntry.arguments?.getString("hostId")
+                                val scan = backStackEntry.arguments?.getBoolean("scan") ?: false
+                                val sshUri = backStackEntry.arguments?.getString("sshUri")
+                                val host = hosts?.find { it.id == hostId }
+                                val identities by identityViewModel.identities.collectAsState()
+                                EditHostScreen(
+                                    host = host,
+                                    sshUri = sshUri,
+                                    identities = identities,
+                                    allUsers = hosts?.map { it.user } ?: emptyList(),
+                                    onSave = { newHost, password ->
+                                        scope.launch {
+                                            hostViewModel.saveHost(newHost, password)
+                                            navController.safePopBackStack()
+                                        }
+                                    },
+                                    onNavigateUp = {
+                                        navController.safePopBackStack()
+                                    },
+                                    hostViewModel = hostViewModel,
+                                    settingsViewModel = settingsViewModel,
+                                    scanQrCodeOnStart = scan,
+                                )
+                            }
+
+                            composable(
+                                Screen.RemoteControl.route,
+                                arguments = listOf(
+                                    navArgument("hostId") { type = NavType.StringType },
+                                    navArgument("initialPage") { type = NavType.IntType },
+                                ),
+                            ) { backStackEntry ->
+                                val hostId = backStackEntry.arguments?.getString("hostId")
+                                val initialPage = backStackEntry.arguments?.getInt("initialPage")!!
+                                val host = hosts?.find { it.id == hostId }
+                                if (host != null) {
+                                    RemoteControlScreen(
+                                        host = host,
+                                        uiState = uiState,
+                                        identityViewModel = identityViewModel,
+                                        hostViewModel = hostViewModel,
+                                        sshRepository = sshRepository,
+                                        onMouseMove = { dx, dy, template ->
+                                            hostViewModel.onMouseMove(
+                                                dx,
+                                                dy,
+                                                template,
+                                            )
+                                        },
+                                        onMousePan = { dx, dy -> hostViewModel.onMousePan(dx, dy) },
+                                        onDisconnect = {
+                                            hostViewModel.disconnect()
+                                            navController.safePopBackStack()
+                                        },
+                                        onAdHocCommandClicked = { navController.navigate(Screen.AdHocCommand.route) },
+                                        onEditRemoteControlClicked = { page ->
+                                            navController.navigate(
+                                                Screen.EditRemoteControl.createRoute(
+                                                    host.id,
+                                                    page,
+                                                ),
+                                            )
+                                        },
+                                        onHelpClicked = { navController.navigate(Screen.Help.route) },
+                                        onClearError = { hostViewModel.clearError() },
+                                        initialPage = initialPage,
+                                        settingsViewModel = settingsViewModel,
+                                    )
+                                } else {
+                                    if (hosts == null) {
+                                        Box(
+                                            modifier = Modifier.fillMaxSize(),
+                                            contentAlignment = Alignment.Center,
+                                        ) {
+                                            CircularProgressIndicator()
+                                        }
+                                    } else {
+                                        LaunchedEffect(Unit) {
+                                            navController.safePopBackStack()
+                                        }
                                     }
+                                }
+                            }
+
+                            composable(
+                                Screen.EditRemoteControl.route,
+                                arguments = listOf(
+                                    navArgument("hostId") { type = NavType.StringType },
+                                    navArgument("initialPage") { type = NavType.IntType },
+                                ),
+                            ) { backStackEntry ->
+                                val hostId = backStackEntry.arguments?.getString("hostId")
+                                val initialPage = backStackEntry.arguments?.getInt("initialPage")!!
+                                val host = hosts?.find { it.id == hostId }
+
+                                if (host != null) {
+                                    EditRemoteControlScreen(
+                                        host = host,
+                                        onSave = { remoteCommands, commands, shareInBackground, smartVolume, navigateBack, currentPage ->
+                                            scope.launch {
+                                                val updatedHost = host.copy(
+                                                    remoteCommands = remoteCommands,
+                                                    commands = commands,
+                                                    shareInBackground = shareInBackground,
+                                                    smartVolume = smartVolume,
+                                                )
+                                                hostViewModel.upsert(updatedHost)
+                                                if (navigateBack) {
+                                                    navController.navigate(
+                                                        Screen.RemoteControl.createRoute(
+                                                            host.id,
+                                                            currentPage,
+                                                        ),
+                                                    ) {
+                                                        popUpTo(Screen.RemoteControl.route) { inclusive = true }
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        onNavigateBack = { currentPage ->
+                                            navController.navigate(
+                                                Screen.RemoteControl.createRoute(
+                                                    host.id,
+                                                    currentPage,
+                                                ),
+                                            ) {
+                                                popUpTo(Screen.RemoteControl.route) { inclusive = true }
+                                            }
+                                        },
+                                        onSetAsDefaultScreen = { startScreen ->
+                                            scope.launch {
+                                                hostViewModel.updateStartScreen(host.id, startScreen)
+                                            }
+                                        },
+                                        onTestSmartVolumeSettings = {
+                                            scope.launch {
+                                                val volume = hostViewModel.readVolume()
+                                                val message = if (volume == null) {
+                                                    getString(R.string.error_reading_volume)
+                                                } else {
+                                                    getString(R.string.volume_format, volume)
+                                                }
+                                                Toast.makeText(
+                                                    this@MainActivity,
+                                                    message,
+                                                    Toast.LENGTH_SHORT,
+                                                )
+                                                    .show()
+                                            }
+                                        },
+                                        onAddCommandShortcut = { shortcutHost, commandId, shortcutLabel, runInBackground ->
+                                            createCommandShortcut(
+                                                this@MainActivity,
+                                                shortcutHost,
+                                                commandId,
+                                                shortcutLabel,
+                                                runInBackground,
+                                            )
+                                        },
+                                        onAddRemoteCommandShortcut = { shortcutHost, key ->
+                                            createRemoteCommandShortcut(this@MainActivity, shortcutHost, key)
+                                        },
+                                        shareTargetEnabled = shareTargetEnabled,
+                                        initialPage = initialPage,
+                                    )
                                 } else {
                                     LaunchedEffect(Unit) {
                                         navController.safePopBackStack()
                                     }
                                 }
                             }
-                        }
 
-                        composable(
-                            Screen.EditRemoteControl.route,
-                            arguments = listOf(
-                                navArgument("hostId") { type = NavType.StringType },
-                                navArgument("initialPage") { type = NavType.IntType },
-                            ),
-                        ) { backStackEntry ->
-                            val hostId = backStackEntry.arguments?.getString("hostId")
-                            val initialPage = backStackEntry.arguments?.getInt("initialPage")!!
-                            val host = hosts?.find { it.id == hostId }
-
-                            if (host != null) {
-                                EditRemoteControlScreen(
-                                    host = host,
-                                    onSave = { remoteCommands, commands, shareInBackground, smartVolume, navigateBack, currentPage ->
+                            composable(Screen.AdHocCommand.route) {
+                                val adHocCommands by adHocCommandViewModel.adHocCommands.collectAsState()
+                                AdHocCommandScreen(
+                                    uiState = uiState,
+                                    commands = adHocCommands,
+                                    onExecuteCommand = { command, popUpToPrevious ->
                                         scope.launch {
-                                            val updatedHost = host.copy(
-                                                remoteCommands = remoteCommands,
-                                                commands = commands,
-                                                shareInBackground = shareInBackground,
-                                                smartVolume = smartVolume,
-                                            )
-                                            hostViewModel.upsert(updatedHost)
-                                            if (navigateBack) {
-                                                navController.navigate(
-                                                    Screen.RemoteControl.createRoute(
-                                                        host.id,
-                                                        currentPage,
-                                                    ),
-                                                ) {
-                                                    popUpTo(Screen.RemoteControl.route) { inclusive = true }
-                                                }
+                                            adHocCommandViewModel.addAdHocCommand(command)
+                                            hostViewModel.runCommand(command, showOutput = true, reuseShell = false)
+                                            if (popUpToPrevious) {
+                                                navController.safePopBackStack()
                                             }
                                         }
                                     },
-                                    onNavigateBack = { currentPage ->
-                                        navController.navigate(Screen.RemoteControl.createRoute(host.id, currentPage)) {
-                                            popUpTo(Screen.RemoteControl.route) { inclusive = true }
-                                        }
+                                    onDeleteCommand = { adHocCommandViewModel.deleteAdHocCommand(it) },
+                                    onClearHistory = { adHocCommandViewModel.clearAdHocCommands() },
+                                    onNavigateUp = { navController.safePopBackStack() },
+                                    onClearCommandOutput = { hostViewModel.clearCommandOutput() },
+                                )
+                            }
+
+                            composable(Screen.Settings.route) {
+                                SettingsScreen(
+                                    settingsViewModel = settingsViewModel,
+                                    onNavigateToIdentityList = { navController.navigate(Screen.IdentityList.route) },
+                                    onNavigateToKnownHostList = { navController.navigate(Screen.KnownHostList.route) },
+                                    onNavigateUp = {
+                                        navController.safePopBackStack()
                                     },
-                                    onSetAsDefaultScreen = { startScreen ->
-                                        scope.launch {
-                                            hostViewModel.updateStartScreen(host.id, startScreen)
-                                        }
+                                )
+                            }
+
+                            composable(Screen.IdentityList.route) {
+                                IdentityListScreen(
+                                    cryptoManager = cryptoManager,
+                                    identityViewModel = identityViewModel,
+                                    onNavigateToAddIdentity = { openQrScanner ->
+                                        navController.navigate(Screen.AddIdentity.createRoute(openQrScanner))
                                     },
-                                    onTestSmartVolumeSettings = {
-                                        scope.launch {
-                                            val volume = hostViewModel.readVolume()
-                                            val message = if (volume == null) {
-                                                getString(R.string.error_reading_volume)
-                                            } else {
-                                                getString(R.string.volume_format, volume)
-                                            }
-                                            Toast.makeText(
-                                                this@MainActivity,
-                                                message,
-                                                Toast.LENGTH_SHORT,
-                                            )
-                                                .show()
-                                        }
+                                    onNavigateUp = {
+                                        navController.safePopBackStack()
                                     },
-                                    onAddCommandShortcut = { shortcutHost, commandId, shortcutLabel, runInBackground ->
-                                        createCommandShortcut(
-                                            this@MainActivity,
-                                            shortcutHost,
-                                            commandId,
-                                            shortcutLabel,
-                                            runInBackground,
+                                    onDelete = { identity -> identityViewModel.delete(identity) },
+                                    onRename = { identity, newName -> identityViewModel.rename(identity, newName) },
+                                    onAttachCertificate = { identity, cert ->
+                                        identityViewModel.attachCertificate(
+                                            identity,
+                                            cert,
                                         )
                                     },
-                                    onAddRemoteCommandShortcut = { shortcutHost, key ->
-                                        createRemoteCommandShortcut(this@MainActivity, shortcutHost, key)
-                                    },
-                                    shareTargetEnabled = shareTargetEnabled,
-                                    initialPage = initialPage,
+                                    onDeleteCertificate = { identity -> identityViewModel.deleteCertificate(identity) },
+                                    onUndoDelete = { identityViewModel.undoDelete() },
                                 )
-                            } else {
-                                LaunchedEffect(Unit) {
-                                    navController.safePopBackStack()
-                                }
+                            }
+
+                            composable(Screen.KnownHostList.route) {
+                                KnownHostListScreen(
+                                    knownHostViewModel = knownHostViewModel,
+                                    onNavigateUp = { navController.safePopBackStack() },
+                                )
+                            }
+
+                            composable(
+                                Screen.AddIdentity.route,
+                                arguments = listOf(
+                                    navArgument("scan") { type = NavType.BoolType; defaultValue = false },
+                                ),
+                            ) { backStackEntry ->
+                                val scan = backStackEntry.arguments?.getBoolean("scan") ?: false
+                                AddIdentityScreen(
+                                    onKeysSaved = { keys ->
+                                        keys.forEach { key ->
+                                            identityViewModel.insert(
+                                                name = key.name,
+                                                privateKey = key.privateKey,
+                                                certificate = key.certificate,
+                                            )
+                                        }
+                                        navController.safePopBackStack()
+                                    },
+                                    onKeyGenerated = { name, type, size, comment ->
+                                        identityViewModel.generateAndInsert(name, type, size, comment)
+                                        navController.safePopBackStack()
+                                    },
+                                    onNavigateUp = { navController.safePopBackStack() },
+                                    scanQrCodeOnStart = scan,
+                                )
+                            }
+
+                            composable(Screen.Help.route) {
+                                HelpScreen(
+                                    onNavigateUp = { navController.safePopBackStack() },
+                                )
                             }
                         }
 
-                        composable(Screen.AdHocCommand.route) {
-                            val adHocCommands by adHocCommandViewModel.adHocCommands.collectAsState()
-                            AdHocCommandScreen(
-                                uiState = uiState,
-                                commands = adHocCommands,
-                                onExecuteCommand = { command, popUpToPrevious ->
-                                    scope.launch {
-                                        adHocCommandViewModel.addAdHocCommand(command)
-                                        hostViewModel.runCommand(command, showOutput = true, reuseShell = false)
-                                        if (popUpToPrevious) {
-                                            navController.safePopBackStack()
-                                        }
-                                    }
-                                },
-                                onDeleteCommand = { adHocCommandViewModel.deleteAdHocCommand(it) },
-                                onClearHistory = { adHocCommandViewModel.clearAdHocCommands() },
-                                onNavigateUp = { navController.safePopBackStack() },
-                                onClearCommandOutput = { hostViewModel.clearCommandOutput() },
-                            )
-                        }
-
-                        composable(Screen.Settings.route) {
-                            SettingsScreen(
-                                settingsViewModel = settingsViewModel,
-                                onNavigateToIdentityList = { navController.navigate(Screen.IdentityList.route) },
-                                onNavigateToKnownHostList = { navController.navigate(Screen.KnownHostList.route) },
-                                onNavigateUp = {
-                                    navController.safePopBackStack()
-                                },
-                            )
-                        }
-
-                        composable(Screen.IdentityList.route) {
-                            IdentityListScreen(
-                                cryptoManager = cryptoManager,
-                                identityViewModel = identityViewModel,
-                                onNavigateToAddIdentity = { openQrScanner ->
-                                    navController.navigate(Screen.AddIdentity.createRoute(openQrScanner))
-                                },
-                                onNavigateUp = {
-                                    navController.safePopBackStack()
-                                },
-                                onDelete = { identity -> identityViewModel.delete(identity) },
-                                onRename = { identity, newName -> identityViewModel.rename(identity, newName) },
-                                onAttachCertificate = { identity, cert ->
-                                    identityViewModel.attachCertificate(
-                                        identity,
-                                        cert,
-                                    )
-                                },
-                                onDeleteCertificate = { identity -> identityViewModel.deleteCertificate(identity) },
-                                onUndoDelete = { identityViewModel.undoDelete() },
-                            )
-                        }
-
-                        composable(Screen.KnownHostList.route) {
-                            KnownHostListScreen(
-                                knownHostViewModel = knownHostViewModel,
-                                onNavigateUp = { navController.safePopBackStack() },
-                            )
-                        }
-
-                        composable(
-                            Screen.AddIdentity.route,
-                            arguments = listOf(
-                                navArgument("scan") { type = NavType.BoolType; defaultValue = false },
-                            ),
-                        ) { backStackEntry ->
-                            val scan = backStackEntry.arguments?.getBoolean("scan") ?: false
-                            AddIdentityScreen(
-                                onKeysSaved = { keys ->
-                                    keys.forEach { key ->
-                                        identityViewModel.insert(
-                                            name = key.name,
-                                            privateKey = key.privateKey,
-                                            certificate = key.certificate,
-                                        )
-                                    }
-                                    navController.safePopBackStack()
-                                },
-                                onKeyGenerated = { name, type, size, comment ->
-                                    identityViewModel.generateAndInsert(name, type, size, comment)
-                                    navController.safePopBackStack()
-                                },
-                                onNavigateUp = { navController.safePopBackStack() },
-                                scanQrCodeOnStart = scan,
-                            )
-                        }
-
-                        composable(Screen.Help.route) {
-                            HelpScreen(
-                                onNavigateUp = { navController.safePopBackStack() },
-                            )
+                        if (isLocked.value) {
+                            // A dialog window is used so that it is drawn above any dialogs that are open in the content.
+                            Dialog(
+                                onDismissRequest = { moveTaskToBack(true) },
+                                properties = DialogProperties(
+                                    dismissOnClickOutside = false,
+                                    usePlatformDefaultWidth = false,
+                                    decorFitsSystemWindows = false,
+                                ),
+                            ) {
+                                DeviceAuthOverlay(authError.value) {
+                                    resolveAndPromptForAuthIfNeeded()
+                                }
+                            }
                         }
                     }
                 }
@@ -912,23 +1081,116 @@ class MainActivity : ComponentActivity(), HardwareMenuKeyHandlerHost {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        updateLockState()
+    }
+
     override fun onResume() {
         super.onResume()
+        deviceAuthGate.cancelExternalActivityBypass()
+        NotificationController.cancelLockRefresh(this)
         val app = (application as SshRemoteApplication)
         app.pendingVolumeRefreshTracker.setAppActive(true)
+        // Only prompt automatically if the user has not just dismissed or failed a prompt, to avoid nagging.
+        // A prompt canceled by the system (e.g. the user pressed Home while it was showing) is not a user decision.
+        val error = authError.value
+        if (error == null || error.errorCode == BiometricPrompt.ERROR_CANCELED) {
+            resolveAndPromptForAuthIfNeeded()
+        }
     }
 
     override fun onPause() {
+        authPromptJob?.cancel()
+        authPromptJob = null
         val app = (application as SshRemoteApplication)
         app.pendingVolumeRefreshTracker.setAppActive(false)
         super.onPause()
     }
 
+    override fun onStop() {
+        if (!isChangingConfigurations) {
+            authError.value = null
+            deviceAuthGate.onBackgrounded()
+            updateLockState()
+            NotificationController.refresh(this)
+            scheduleAuthNotificationRefreshAtLockTime()
+        }
+        super.onStop()
+    }
+
     override fun onDestroy() {
         super.onDestroy()
+        authPromptJob?.cancel()
+        authPromptJob = null
+        if (!isChangingConfigurations) {
+            NotificationController.cancelLockRefresh(this)
+        }
         NotificationController.stop(this)
         val app = (application as SshRemoteApplication)
-        app.activeConnectionTracker.reset()
+        if (!isChangingConfigurations) {
+            app.activeConnectionTracker.reset()
+        }
+    }
+
+    private fun resolveAndPromptForAuthIfNeeded() {
+        authPromptJob?.cancel()
+        authPromptJob = lifecycleScope.launch {
+            val app = application as SshRemoteApplication
+            app.settingsRepository.deviceAuthSettings.collectLatest { settings ->
+                deviceAuthMethod = settings.method
+                app.applyDeviceAuthSettings(settings)
+                updateSecureFlag(settings)
+                promptForAuthIfNeeded()
+            }
+        }
+    }
+
+    private fun promptForAuthIfNeeded() {
+        val method = deviceAuthMethod ?: return
+        if (isAuthInProgress) {
+            return
+        }
+        val needsAuth = deviceAuthGate.onForegrounded()
+        updateLockState()
+        NotificationController.refresh(this)
+        if (!needsAuth) {
+            return
+        }
+
+        // There is intentionally no escape hatch if the chosen method becomes unavailable (e.g. the screen lock is removed).
+        // The user has to restore it, otherwise anyone could bypass the lock.
+        isAuthInProgress = true
+        authError.value = null
+        val title = getString(R.string.authentication_request_title)
+        val authenticationRequest = method.createAuthenticationRequest(title)
+        authLauncher.launch(authenticationRequest)
+    }
+
+    // With "immediately" the app locks as soon as it is backgrounded, so also hide it from screenshots and Recents.
+    private fun updateSecureFlag(settings: DeviceAuthSettings) {
+        if (settings.enabled && settings.lockAfterSeconds == 0) {
+            window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        } else {
+            window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        }
+    }
+
+    private fun updateLockState() {
+        isLocked.value = deviceAuthGate.isLocked()
+        if (!isLocked.value) {
+            // Don't let a stale error suppress the automatic prompt the next time the app locks.
+            authError.value = null
+        }
+    }
+
+    private fun scheduleAuthNotificationRefreshAtLockTime() {
+        val delayMs = deviceAuthGate.millisUntilLock()
+        if (delayMs == null) {
+            NotificationController.cancelLockRefresh(this)
+            return
+        }
+        NotificationController.scheduleLockRefresh(this, delayMs)
     }
 
     private fun createShortcut(context: Context, host: Host) {

@@ -168,6 +168,17 @@ class RouterActivity : ComponentActivity() {
 
     private fun handleIntent(intent: Intent?) {
         if (intent == null) return
+        launchTrackedOperation {
+            app.applyDeviceAuthSettings(app.settingsRepository.deviceAuthSettings.first())
+            if (app.deviceAuthGate.isLocked()) {
+                forwardToMainActivity(intent)
+                return@launchTrackedOperation
+            }
+            handleIntentWithoutAuthLock(intent)
+        }
+    }
+
+    private fun handleIntentWithoutAuthLock(intent: Intent) {
         when {
             intent.action == Intent.ACTION_SEND && intent.type == "text/plain" -> {
                 handleShareIntent(intent)
