@@ -202,6 +202,7 @@ fun IdentityListScreen(
 
     // Important: This uses attachment/plain to make Android not append ".txt" to the end of the filename.
     val fileSaverLauncher = rememberLauncherForActivityResult(
+        // Using attachment/plain instead of text/plain here as a hack to stop Android from appending ".txt" to the filename
         contract = ActivityResultContracts.CreateDocument("attachment/plain"),
         onResult = { uri ->
             uri?.let {
