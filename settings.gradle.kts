@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 rootProject.name = "SSH Remote"
 include(":app")
 include(":tools")
+include(":baselineprofile")

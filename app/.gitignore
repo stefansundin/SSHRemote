@@ -1,2 +1,7 @@
-/release
+/benchmarkRelease
+/benchmarkReleaseUnoptimized
 /debug
+/nonMinifiedRelease
+/nonMinifiedReleaseUnoptimized
+/release
+/releaseUnoptimized

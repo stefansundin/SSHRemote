@@ -1,9 +1,108 @@
+import java.security.MessageDigest
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.parcelize)
     id("com.google.devtools.ksp")
     id("androidx.room")
+    alias(libs.plugins.baselineprofile)
+}
+
+// Fails the release build when the dependencies changed since the baseline profile was generated.
+// Regenerate with `./gradlew generateBaselineProfile`, or build the `releaseUnoptimized` variant to bypass the check.
+abstract class BaselineProfileStampTask : DefaultTask() {
+    @get:Input
+    abstract val dependencies: ListProperty<String>
+
+    @get:Internal
+    abstract val stampFile: RegularFileProperty
+
+    @get:Input
+    abstract val update: Property<Boolean>
+
+    @TaskAction
+    fun run() {
+        val digest = MessageDigest.getInstance("SHA-256")
+            .digest(dependencies.get().sorted().joinToString("\n").toByteArray())
+            .joinToString("") { "%02x".format(it) }
+        val file = stampFile.get().asFile
+        if (update.get()) {
+            file.writeText(digest + "\n")
+        } else if (!file.exists() || file.readText().trim() != digest) {
+            throw GradleException(
+                "The baseline profile is outdated: the dependencies changed since it was generated.\n" +
+                        "Run `./gradlew generateBaselineProfile` (needs a device or emulator) and commit the result,\n" +
+                        "or build the `releaseUnoptimized` variant instead (e.g. `./gradlew assembleReleaseUnoptimized`).",
+            )
+        }
+    }
+}
+
+val baselineProfileDependencies = provider {
+    configurations.getByName("releaseRuntimeClasspath").incoming.artifacts.resolvedArtifacts
+}.flatMap { it }.map { artifacts -> artifacts.map { it.id.componentIdentifier.displayName } }
+
+val baselineProfileStamp = layout.projectDirectory.file("baseline-profile-dependencies.sha256")
+
+val checkBaselineProfile = tasks.register<BaselineProfileStampTask>("checkBaselineProfile") {
+    group = "verification"
+    description = "Fails if the dependencies changed since the baseline profile was generated."
+    dependencies.set(baselineProfileDependencies)
+    stampFile.set(baselineProfileStamp)
+    update.set(false)
+    val skip = project.hasProperty("skipBaselineProfileCheck")
+    onlyIf { !skip }
+}
+
+val updateBaselineProfileStamp = tasks.register<BaselineProfileStampTask>("updateBaselineProfileStamp") {
+    description = "Records the current dependencies as the ones the baseline profile was generated for."
+    dependencies.set(baselineProfileDependencies)
+    stampFile.set(baselineProfileStamp)
+    update.set(true)
+}
+
+val adbProvider = androidComponents.sdkComponents.adb
+
+val checkSingleDevice = tasks.register("checkSingleDevice") {
+    description = "Fails if multiple devices are connected, since Baseline Profile generation runs on all of them."
+    val adb = adbProvider
+    doLast {
+        if (System.getenv("ANDROID_SERIAL") != null) return@doLast
+        val output = ProcessBuilder(adb.get().asFile.absolutePath, "devices")
+            .redirectErrorStream(true).start().let { p ->
+                p.inputStream.bufferedReader().readText().also { p.waitFor() }
+            }
+        val devices = output.lines().drop(1).filter { it.trim().endsWith("device") }
+        if (devices.size > 1) {
+            throw GradleException(
+                "Multiple devices connected. Baseline Profile generation runs on all of them " +
+                        "and fails if any is below API 33 (or not rooted). Disconnect the extra devices or set " +
+                        "ANDROID_SERIAL, e.g. ANDROID_SERIAL=emulator-5554 ./gradlew generateBaselineProfile\n" +
+                        devices.joinToString("\n"),
+            )
+        }
+    }
+}
+
+tasks.matching { it.name == "generateBaselineProfile" }.configureEach {
+    dependsOn(checkSingleDevice)
+    finalizedBy(updateBaselineProfileStamp)
+}
+
+// The unoptimized variant should not get its own generated baseline profile
+tasks.matching {
+    it.name in setOf(
+        "generateReleaseUnoptimizedBaselineProfile",
+        "mergeReleaseUnoptimizedBaselineProfile",
+        "copyReleaseUnoptimizedBaselineProfileIntoSrc",
+    )
+}.configureEach {
+    enabled = false
+}
+
+afterEvaluate {
+    tasks.named("preReleaseBuild") { dependsOn(checkBaselineProfile) }
 }
 
 android {
@@ -36,6 +135,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+        }
+
+        // Same as release, but without the outdated baseline profile check
+        create("releaseUnoptimized") {
+            initWith(getByName("release"))
+            matchingFallbacks += "release"
         }
 
         debug {
@@ -95,6 +200,10 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.biometric)
     implementation(libs.androidx.fragment.ktx)
+
+    // Installs the baseline profile on devices when not installed through Google Play
+    implementation(libs.androidx.profileinstaller)
+    "baselineProfile"(project(":baselineprofile"))
 
     // --- Desugaring to support newer Java features ---
     coreLibraryDesugaring(libs.desugar)
