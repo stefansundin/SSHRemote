@@ -508,7 +508,7 @@ private fun Dpad(
         }
 
         // CENTER
-        if (host == null || host.remoteCommands == null || host.remoteCommands[RemoteControlKey.SELECT]?.hasRemoteAction() == true) {
+        if (host?.remoteCommands == null || host.remoteCommands[RemoteControlKey.SELECT]?.hasRemoteAction() == true) {
             RemoteButton(
                 RemoteControlKey.SELECT,
                 onKeyEvent,

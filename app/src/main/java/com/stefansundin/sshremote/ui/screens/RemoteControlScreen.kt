@@ -192,11 +192,7 @@ fun RemoteControlScreen(
     val ensureLocalNetworkPermission = rememberLocalNetworkPermissionRequest()
     val permissionDeniedMsg = stringResource(R.string.permission_denied)
 
-    val isInMultiWindowMode = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-        (context as? Activity)?.isInMultiWindowMode == true
-    } else {
-        false
-    }
+    val isInMultiWindowMode = Build.VERSION.SDK_INT >= Build.VERSION_CODES.N && (context as? Activity)?.isInMultiWindowMode == true
     val systemBarsInsets = WindowInsets.systemBars
     val layoutDirection = LocalLayoutDirection.current
     val density = LocalDensity.current

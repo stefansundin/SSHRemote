@@ -197,7 +197,7 @@ private fun TouchPad(
                         val down = awaitFirstDown(requireUnconsumed = false)
 
                         val longPressJob = if (leftDownUpConfigured) {
-                            launch {
+                            this@coroutineScope.launch {
                                 delay(viewConfiguration.longPressTimeoutMillis.milliseconds)
                                 state = GestureState.LongPressDrag
                                 onLeftDown()
@@ -222,7 +222,7 @@ private fun TouchPad(
                                             .map { it.position }
                                             .fold(Offset.Zero) { acc, offset -> acc + offset } / pressedChanges.size.toFloat()
                                         if (rightClickConfigured) {
-                                            twoFingerLongPressJob = launch {
+                                            twoFingerLongPressJob = this@coroutineScope.launch {
                                                 delay(viewConfiguration.longPressTimeoutMillis.milliseconds)
                                                 onRightClick()
                                             }

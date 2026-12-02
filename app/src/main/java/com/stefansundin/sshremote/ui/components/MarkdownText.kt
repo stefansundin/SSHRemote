@@ -1811,7 +1811,7 @@ private fun buildSelectionAnchor(selectable: Any, offset: Int): Any? {
 }
 
 private val selectionStateManagerGetter by lazy(LazyThreadSafetyMode.NONE) {
-    SelectionState::class.java.getMethod("getManager\$foundation")
+    SelectionState::class.java.getMethod($$"getManager$foundation")
 }
 
 private val selectionManagerClass by lazy(LazyThreadSafetyMode.NONE) {
@@ -1827,7 +1827,7 @@ private val selectableClass by lazy(LazyThreadSafetyMode.NONE) {
 }
 
 private val selectionAnchorInfoClass by lazy(LazyThreadSafetyMode.NONE) {
-    Class.forName("androidx.compose.foundation.text.selection.Selection\$AnchorInfo")
+    Class.forName($$"androidx.compose.foundation.text.selection.Selection$AnchorInfo")
 }
 
 private val selectionClass by lazy(LazyThreadSafetyMode.NONE) {
@@ -1839,7 +1839,7 @@ private val selectionManagerContainerLayoutCoordinatesGetter by lazy(LazyThreadS
 }
 
 private val selectionManagerSetSelectionMethod by lazy(LazyThreadSafetyMode.NONE) {
-    selectionManagerClass.getMethod("setSelection\$foundation", selectionClass)
+    selectionManagerClass.getMethod($$"setSelection$foundation", selectionClass)
 }
 
 private val selectionManagerSelectionRegistrarField by lazy(LazyThreadSafetyMode.NONE) {

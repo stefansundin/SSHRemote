@@ -82,11 +82,7 @@ fun EditRemoteCommandDialog(
     var showPhysicalKeyBindingsDialog by rememberSaveable { mutableStateOf(false) }
     val view = LocalView.current
     val canAddToHomeScreen = selectedMode == RemoteCommandMode.TAP && newCommand.isNotBlank()
-    val saveEnabled = if (selectedMode == RemoteCommandMode.PRESS_RELEASE) {
-        newDownCommand.isNotBlank() || newUpCommand.isNotBlank()
-    } else {
-        true
-    }
+    val saveEnabled = selectedMode != RemoteCommandMode.PRESS_RELEASE || newDownCommand.isNotBlank() || newUpCommand.isNotBlank()
 
     fun buildCommand() = initialCommand.copy(
         command = if (selectedMode == RemoteCommandMode.TAP) newCommand else null,
