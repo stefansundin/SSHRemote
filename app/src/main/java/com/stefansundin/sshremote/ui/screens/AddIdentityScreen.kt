@@ -86,6 +86,7 @@ import com.jcraft.jsch.KeyPair
 import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import com.stefansundin.sshremote.R
+import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.ui.components.NoWrapOnSpecialCharactersVisualTransformation
 import com.stefansundin.sshremote.ui.dpadFocusable
 import com.stefansundin.sshremote.ui.theme.AppDimens
@@ -200,6 +201,7 @@ fun AddIdentityScreen(
     val coroutineScope = rememberCoroutineScope()
     val view = LocalView.current
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val resources = LocalResources.current
 
     var showSaveDialog by rememberSaveable { mutableStateOf(false) }
@@ -449,6 +451,7 @@ fun AddIdentityScreen(
             options.setPrompt(scanQrCodeKeyPrompt)
             options.setBeepEnabled(false)
             options.setOrientationLocked(false)
+            app?.requestDeviceAuthExternalActivityBypass()
             qrScanLauncher.launch(options)
         }
     }
@@ -648,6 +651,7 @@ fun AddIdentityScreen(
                             keyTypeDescription = importKeyTypeDescription,
                             error = importError,
                             onPickFile = {
+                                app?.requestDeviceAuthExternalActivityBypass()
                                 filePickerLauncher.launch("*/*")
                             },
                             onScanQr = {

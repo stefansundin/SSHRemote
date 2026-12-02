@@ -19,14 +19,18 @@
 package com.stefansundin.sshremote.ui.screens
 
 import android.Manifest
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
 import android.content.res.Configuration
 import android.net.Uri
 import android.os.Build
+import android.provider.Settings
 import android.view.SoundEffectConstants
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.biometric.BiometricManager
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -44,6 +48,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -85,8 +90,11 @@ import androidx.compose.ui.window.DialogProperties
 import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import com.stefansundin.sshremote.BuildConfig
+import com.stefansundin.sshremote.DeviceAuthGate
+import com.stefansundin.sshremote.DeviceAuthMethod
 import com.stefansundin.sshremote.HapticFeedback
 import com.stefansundin.sshremote.R
+import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.Theme
 import com.stefansundin.sshremote.data.settings.AppearanceSettings
 import com.stefansundin.sshremote.data.settings.ISettingsViewModel
@@ -95,10 +103,13 @@ import com.stefansundin.sshremote.data.settings.ImportPreview
 import com.stefansundin.sshremote.data.settings.ImportStrategy
 import com.stefansundin.sshremote.data.settings.SettingsEvent
 import com.stefansundin.sshremote.ui.components.ColorSettingDialog
+import com.stefansundin.sshremote.ui.components.DeviceAuthLockAfterDialog
+import com.stefansundin.sshremote.ui.components.DeviceAuthMethodDialog
 import com.stefansundin.sshremote.ui.components.HapticFeedbackSettingDialog
 import com.stefansundin.sshremote.ui.components.QrCodeDialog
 import com.stefansundin.sshremote.ui.components.ScrollbarContainer
 import com.stefansundin.sshremote.ui.components.ThemeSettingDialog
+import com.stefansundin.sshremote.ui.components.label
 import com.stefansundin.sshremote.ui.theme.AppDimens
 import com.stefansundin.sshremote.ui.theme.SSHRemoteTheme
 import kotlinx.coroutines.flow.MutableSharedFlow
@@ -191,10 +202,10 @@ private fun SettingsItem(
 @Composable
 private fun SettingsSwitchItem(
     title: String,
-    subtitle: String? = null,
     checked: Boolean,
-    onCheckedChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
+    subtitle: String? = null,
+    onCheckedChange: (Boolean) -> Unit,
 ) {
     val view = LocalView.current
 
@@ -368,6 +379,7 @@ fun SettingsScreen(
     onNavigateToKnownHostList: () -> Unit,
 ) {
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val resources = LocalResources.current
     val view = LocalView.current
     val coroutineScope = rememberCoroutineScope()
@@ -388,6 +400,9 @@ fun SettingsScreen(
     var showColorDialog by rememberSaveable { mutableStateOf(false) }
     val hapticFeedback by settingsViewModel.hapticFeedback.collectAsState()
     var showHapticFeedbackDialog by rememberSaveable { mutableStateOf(false) }
+    var showDeviceAuthMethodDialog by rememberSaveable { mutableStateOf(false) }
+    var showDeviceAuthLockAfterDialog by rememberSaveable { mutableStateOf(false) }
+    var showDeviceAuthNotConfiguredDialog by rememberSaveable { mutableStateOf(false) }
     var importUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     var importJson by rememberSaveable { mutableStateOf<String?>(null) }
     var importHostCount by rememberSaveable { mutableStateOf<Int?>(null) }
@@ -399,6 +414,9 @@ fun SettingsScreen(
     val strictHostKeyChecking by settingsViewModel.strictHostKeyChecking.collectAsState()
     val allowPasswordPrompting by settingsViewModel.allowPasswordPrompting.collectAsState()
     val reuseShell by settingsViewModel.reuseShell.collectAsState()
+    val deviceAuthEnabled by settingsViewModel.deviceAuthEnabled.collectAsState()
+    val deviceAuthMethod by settingsViewModel.deviceAuthMethod.collectAsState()
+    val deviceAuthLockAfterSeconds by settingsViewModel.deviceAuthLockAfterSeconds.collectAsState()
     val shareTargetEnabled by settingsViewModel.shareTargetEnabled.collectAsState()
     val hasHosts by settingsViewModel.hasHosts.collectAsState()
     val requestPermissionLauncher = rememberLauncherForActivityResult(
@@ -622,6 +640,75 @@ fun SettingsScreen(
             )
         }
 
+        if (showDeviceAuthNotConfiguredDialog) {
+            AlertDialog(
+                title = { Text(stringResource(R.string.require_device_authentication)) },
+                text = {
+                    Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                        Text(stringResource(R.string.authentication_not_configured))
+                    }
+                },
+                onDismissRequest = { showDeviceAuthNotConfiguredDialog = false },
+                confirmButton = {
+                    Button(
+                        onClick = {
+                            view.playSoundEffect(SoundEffectConstants.CLICK)
+                            showDeviceAuthNotConfiguredDialog = false
+                            val action = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                                Settings.ACTION_BIOMETRIC_ENROLL
+                            } else {
+                                Settings.ACTION_SECURITY_SETTINGS
+                            }
+                            try {
+                                context.startActivity(Intent(action))
+                            } catch (err: ActivityNotFoundException) {
+                                val message = err.message ?: "Error: Activity not found"
+                                Toast.makeText(context, message, Toast.LENGTH_LONG).show()
+                            }
+                        },
+                    ) {
+                        Text(stringResource(R.string.open_settings))
+                    }
+                },
+                dismissButton = {
+                    TextButton(
+                        onClick = {
+                            view.playSoundEffect(SoundEffectConstants.CLICK)
+                            showDeviceAuthNotConfiguredDialog = false
+                        },
+                    ) {
+                        Text(stringResource(R.string.cancel))
+                    }
+                },
+            )
+        }
+
+        if (showDeviceAuthMethodDialog) {
+            DeviceAuthMethodDialog(
+                currentValue = deviceAuthMethod,
+                onConfirm = {
+                    settingsViewModel.setDeviceAuthMethod(it)
+                    showDeviceAuthMethodDialog = false
+                },
+                onDismiss = {
+                    showDeviceAuthMethodDialog = false
+                },
+            )
+        }
+
+        if (showDeviceAuthLockAfterDialog) {
+            DeviceAuthLockAfterDialog(
+                currentValue = deviceAuthLockAfterSeconds,
+                onConfirm = {
+                    settingsViewModel.setDeviceAuthLockAfterSeconds(it)
+                    showDeviceAuthLockAfterDialog = false
+                },
+                onDismiss = {
+                    showDeviceAuthLockAfterDialog = false
+                },
+            )
+        }
+
         Scaffold(
             topBar = {
                 TopAppBar(
@@ -764,6 +851,47 @@ fun SettingsScreen(
 
                         HorizontalDivider()
 
+                        SettingsGroup(stringResource(R.string.security)) {
+                            SettingsSwitchItem(
+                                title = stringResource(R.string.require_device_authentication),
+                                subtitle = stringResource(R.string.require_device_authentication_subtitle),
+                                checked = deviceAuthEnabled,
+                                onCheckedChange = {
+                                    if (it) {
+                                        // Ensure the method is working
+                                        val biometricManager = BiometricManager.from(context)
+                                        val currentMethodIsAvailable = deviceAuthMethod.isAvailable(biometricManager)
+                                        if (!currentMethodIsAvailable) {
+                                            val anotherMethod = DeviceAuthMethod.firstWorking(biometricManager)
+                                            if (anotherMethod != null) {
+                                                settingsViewModel.setDeviceAuthMethod(anotherMethod)
+                                            } else {
+                                                showDeviceAuthNotConfiguredDialog = true
+                                                return@SettingsSwitchItem
+                                            }
+                                        }
+                                    }
+                                    settingsViewModel.setDeviceAuthEnabled(it)
+                                },
+                            )
+                            SettingsItem(
+                                title = stringResource(R.string.authentication_method),
+                                subtitle = stringResource(deviceAuthMethod.labelRes),
+                                modifier = Modifier.fillMaxWidth(),
+                                enabled = deviceAuthEnabled,
+                                onClick = { showDeviceAuthMethodDialog = true },
+                            )
+                            SettingsItem(
+                                title = stringResource(R.string.lock_after),
+                                subtitle = label(deviceAuthLockAfterSeconds),
+                                modifier = Modifier.fillMaxWidth(),
+                                enabled = deviceAuthEnabled,
+                                onClick = { showDeviceAuthLockAfterDialog = true },
+                            )
+                        }
+
+                        HorizontalDivider()
+
                         SettingsGroup(stringResource(R.string.sharing)) {
                             SettingsSwitchItem(
                                 title = stringResource(R.string.share_target_enabled),
@@ -792,6 +920,7 @@ fun SettingsScreen(
                                 onClick = {
                                     val dateFormat = SimpleDateFormat("yyyy-MM-dd_HH-mm-ss", Locale.getDefault())
                                     val filename = "ssh-remote-settings-${dateFormat.format(Date())}.json"
+                                    app?.requestDeviceAuthExternalActivityBypass()
                                     exportLauncher.launch(filename)
                                 },
                             )
@@ -799,7 +928,10 @@ fun SettingsScreen(
                                 title = stringResource(R.string.import_from_file),
                                 subtitle = stringResource(R.string.import_from_file_subtitle),
                                 modifier = Modifier.fillMaxWidth(),
-                                onClick = { importLauncher.launch(arrayOf("application/json")) },
+                                onClick = {
+                                    app?.requestDeviceAuthExternalActivityBypass()
+                                    importLauncher.launch(arrayOf("application/json"))
+                                },
                             )
                             SettingsItem(
                                 title = stringResource(R.string.export_to_qr_code),
@@ -822,6 +954,7 @@ fun SettingsScreen(
                                     options.setPrompt(scanPrompt)
                                     options.setBeepEnabled(false)
                                     options.setOrientationLocked(false)
+                                    app?.requestDeviceAuthExternalActivityBypass()
                                     qrScanLauncher.launch(options)
                                 },
                             )
@@ -904,6 +1037,9 @@ val fakeSettingsViewModel = object : ISettingsViewModel {
     override val strictHostKeyChecking = MutableStateFlow(true)
     override val allowPasswordPrompting = MutableStateFlow(true)
     override val reuseShell = MutableStateFlow(true)
+    override val deviceAuthEnabled = MutableStateFlow(false)
+    override val deviceAuthMethod = MutableStateFlow(DeviceAuthMethod.Default)
+    override val deviceAuthLockAfterSeconds = MutableStateFlow(DeviceAuthGate.DEFAULT_LOCK_AFTER_SECONDS)
     override val shareTargetEnabled = MutableStateFlow(false)
     override val hasHosts: StateFlow<Boolean> = MutableStateFlow(true)
     override val eventFlow: SharedFlow<SettingsEvent> = MutableSharedFlow()
@@ -975,6 +1111,18 @@ val fakeSettingsViewModel = object : ISettingsViewModel {
 
     override fun setReuseShell(reuseShell: Boolean) {
         this.reuseShell.value = reuseShell
+    }
+
+    override fun setDeviceAuthEnabled(deviceAuthEnabled: Boolean) {
+        this.deviceAuthEnabled.value = deviceAuthEnabled
+    }
+
+    override fun setDeviceAuthMethod(deviceAuthMethod: DeviceAuthMethod) {
+        this.deviceAuthMethod.value = deviceAuthMethod
+    }
+
+    override fun setDeviceAuthLockAfterSeconds(deviceAuthLockAfterSeconds: Int) {
+        this.deviceAuthLockAfterSeconds.value = deviceAuthLockAfterSeconds
     }
 
     override fun setShareTargetEnabled(shareTargetEnabled: Boolean) {

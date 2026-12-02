@@ -22,10 +22,15 @@ import android.content.Context
 import android.net.Uri
 import android.util.Base64
 import android.util.Log
+import android.widget.Toast
+import androidx.biometric.BiometricManager
 import androidx.compose.ui.graphics.Color
 import androidx.core.graphics.toColorInt
 import com.google.gson.JsonSyntaxException
+import com.stefansundin.sshremote.DeviceAuthGate
+import com.stefansundin.sshremote.DeviceAuthMethod
 import com.stefansundin.sshremote.HapticFeedback
+import com.stefansundin.sshremote.R
 import com.stefansundin.sshremote.Theme
 import com.stefansundin.sshremote.data.adhoccommand.AdHocCommand
 import com.stefansundin.sshremote.data.adhoccommand.AdHocCommandRepository
@@ -218,6 +223,26 @@ class SettingsImporter(
             }
             if (settings.reuseShell != null) {
                 settingsRepository.setReuseShell(settings.reuseShell)
+            }
+            // Only applied while authentication is disabled, so that an import can't silently weaken
+            // or disable existing security. Export omits this section when it is disabled.
+            if (settings.deviceAuthentication != null && !settingsRepository.deviceAuthEnabled.first()) {
+                val method = settings.deviceAuthentication.method ?: DeviceAuthMethod.Default
+                if (method.isAvailable(BiometricManager.from(context))) {
+                    settingsRepository.setDeviceAuthMethod(method)
+                    // Any non-negative value is accepted, so a file can set a more fine-grained
+                    // lock delay than the options offered in the settings UI. This is intentional.
+                    settings.deviceAuthentication.lockAfterSeconds
+                        ?.takeIf { it >= 0 || it == DeviceAuthGate.LOCK_AFTER_NEVER }
+                        ?.let { settingsRepository.setDeviceAuthLockAfterSeconds(it) }
+                    settingsRepository.setDeviceAuthEnabled(true)
+                } else {
+                    Toast.makeText(
+                        context,
+                        context.getString(R.string.authentication_mode_unavailable, method.name),
+                        Toast.LENGTH_LONG,
+                    ).show()
+                }
             }
             if (settings.shareTargetEnabled != null) {
                 settingsRepository.setShareTargetEnabled(settings.shareTargetEnabled)

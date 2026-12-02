@@ -29,12 +29,20 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.stefansundin.sshremote.DeviceAuthGate
+import com.stefansundin.sshremote.DeviceAuthMethod
 import com.stefansundin.sshremote.HapticFeedback
 import com.stefansundin.sshremote.Theme
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
+
+data class DeviceAuthSettings(
+    val enabled: Boolean,
+    val method: DeviceAuthMethod,
+    val lockAfterSeconds: Int,
+)
 
 class SettingsRepository(context: Context) {
 
@@ -54,6 +62,9 @@ class SettingsRepository(context: Context) {
         val ALLOW_PASSWORD_PROMPTING = booleanPreferencesKey("allow_password_prompting")
         val REUSE_SHELL = booleanPreferencesKey("reuse_shell")
         val SHARE_TARGET_ENABLED = booleanPreferencesKey("share_target_enabled")
+        val DEVICE_AUTH_ENABLED = booleanPreferencesKey("device_auth_enabled")
+        val DEVICE_AUTH_METHOD = stringPreferencesKey("device_auth_method")
+        val DEVICE_AUTH_LOCK_AFTER_SECONDS = intPreferencesKey("device_auth_lock_after_seconds")
     }
 
     private fun Preferences.readTheme(): Theme {
@@ -226,4 +237,47 @@ class SettingsRepository(context: Context) {
             preferences[PreferencesKeys.SHARE_TARGET_ENABLED] = shareTargetEnabled
         }
     }
+
+    val deviceAuthEnabled: Flow<Boolean> = dataStore.data
+        .map { preferences ->
+            preferences[PreferencesKeys.DEVICE_AUTH_ENABLED] ?: false
+        }
+
+    suspend fun setDeviceAuthEnabled(deviceAuthEnabled: Boolean) {
+        dataStore.edit { preferences ->
+            preferences[PreferencesKeys.DEVICE_AUTH_ENABLED] = deviceAuthEnabled
+        }
+    }
+
+    val deviceAuthMethod: Flow<DeviceAuthMethod> = dataStore.data
+        .map { preferences ->
+            DeviceAuthMethod.fromNameOrDefault(preferences[PreferencesKeys.DEVICE_AUTH_METHOD])
+        }
+
+    suspend fun setDeviceAuthMethod(method: DeviceAuthMethod) {
+        dataStore.edit { preferences ->
+            preferences[PreferencesKeys.DEVICE_AUTH_METHOD] = method.name
+        }
+    }
+
+    val deviceAuthLockAfterSeconds: Flow<Int> = dataStore.data
+        .map { preferences ->
+            preferences[PreferencesKeys.DEVICE_AUTH_LOCK_AFTER_SECONDS] ?: DeviceAuthGate.DEFAULT_LOCK_AFTER_SECONDS
+        }
+
+    suspend fun setDeviceAuthLockAfterSeconds(seconds: Int) {
+        dataStore.edit { preferences ->
+            preferences[PreferencesKeys.DEVICE_AUTH_LOCK_AFTER_SECONDS] = seconds
+        }
+    }
+
+    val deviceAuthSettings: Flow<DeviceAuthSettings> = dataStore.data
+        .map { preferences ->
+            DeviceAuthSettings(
+                enabled = preferences[PreferencesKeys.DEVICE_AUTH_ENABLED] ?: false,
+                method = DeviceAuthMethod.fromNameOrDefault(preferences[PreferencesKeys.DEVICE_AUTH_METHOD]),
+                lockAfterSeconds = preferences[PreferencesKeys.DEVICE_AUTH_LOCK_AFTER_SECONDS]
+                    ?: DeviceAuthGate.DEFAULT_LOCK_AFTER_SECONDS,
+            )
+        }
 }

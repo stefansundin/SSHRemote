@@ -24,6 +24,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.stefansundin.sshremote.DeviceAuthGate
+import com.stefansundin.sshremote.DeviceAuthMethod
 import com.stefansundin.sshremote.HapticFeedback
 import com.stefansundin.sshremote.Theme
 import com.stefansundin.sshremote.data.adhoccommand.AdHocCommandRepository
@@ -52,6 +54,9 @@ interface ISettingsViewModel {
     val strictHostKeyChecking: StateFlow<Boolean>
     val allowPasswordPrompting: StateFlow<Boolean>
     val reuseShell: StateFlow<Boolean>
+    val deviceAuthEnabled: StateFlow<Boolean>
+    val deviceAuthMethod: StateFlow<DeviceAuthMethod>
+    val deviceAuthLockAfterSeconds: StateFlow<Int>
     val shareTargetEnabled: StateFlow<Boolean>
     val hasHosts: StateFlow<Boolean>
     val eventFlow: SharedFlow<SettingsEvent>
@@ -68,6 +73,9 @@ interface ISettingsViewModel {
     fun setStrictHostKeyChecking(strictHostKeyChecking: Boolean)
     fun setAllowPasswordPrompting(allowPasswordPrompting: Boolean)
     fun setReuseShell(reuseShell: Boolean)
+    fun setDeviceAuthEnabled(deviceAuthEnabled: Boolean)
+    fun setDeviceAuthMethod(deviceAuthMethod: DeviceAuthMethod)
+    fun setDeviceAuthLockAfterSeconds(deviceAuthLockAfterSeconds: Int)
     fun setShareTargetEnabled(shareTargetEnabled: Boolean)
     fun exportSettings(context: Context, uri: Uri)
     suspend fun exportSettingsToString(context: Context): String
@@ -252,6 +260,45 @@ class SettingsViewModel(
     override fun setReuseShell(reuseShell: Boolean) {
         viewModelScope.launch {
             settingsRepository.setReuseShell(reuseShell)
+        }
+    }
+
+    override val deviceAuthEnabled: StateFlow<Boolean> = settingsRepository.deviceAuthEnabled
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = false,
+        )
+
+    override fun setDeviceAuthEnabled(deviceAuthEnabled: Boolean) {
+        viewModelScope.launch {
+            settingsRepository.setDeviceAuthEnabled(deviceAuthEnabled)
+        }
+    }
+
+    override val deviceAuthMethod: StateFlow<DeviceAuthMethod> = settingsRepository.deviceAuthMethod
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = DeviceAuthMethod.Default,
+        )
+
+    override fun setDeviceAuthMethod(deviceAuthMethod: DeviceAuthMethod) {
+        viewModelScope.launch {
+            settingsRepository.setDeviceAuthMethod(deviceAuthMethod)
+        }
+    }
+
+    override val deviceAuthLockAfterSeconds: StateFlow<Int> = settingsRepository.deviceAuthLockAfterSeconds
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = DeviceAuthGate.DEFAULT_LOCK_AFTER_SECONDS,
+        )
+
+    override fun setDeviceAuthLockAfterSeconds(deviceAuthLockAfterSeconds: Int) {
+        viewModelScope.launch {
+            settingsRepository.setDeviceAuthLockAfterSeconds(deviceAuthLockAfterSeconds)
         }
     }
 

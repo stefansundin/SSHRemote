@@ -95,6 +95,7 @@ import androidx.compose.ui.unit.dp
 import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import com.stefansundin.sshremote.R
+import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.data.knownhost.IKnownHostViewModel
 import com.stefansundin.sshremote.data.knownhost.KnownHost
 import com.stefansundin.sshremote.ui.HardwareMenuKeyHandler
@@ -477,6 +478,7 @@ private fun AddKnownHostDialog(
     var importMenuExpanded by rememberSaveable { mutableStateOf(false) }
     val view = LocalView.current
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val clipboard = LocalClipboard.current
     val coroutineScope = rememberCoroutineScope()
 
@@ -506,6 +508,7 @@ private fun AddKnownHostDialog(
             options.setPrompt(scanQrCodePrompt)
             options.setBeepEnabled(false)
             options.setOrientationLocked(false)
+            app?.requestDeviceAuthExternalActivityBypass()
             qrScanLauncher.launch(options)
         }
     }
@@ -558,6 +561,7 @@ private fun AddKnownHostDialog(
                             onClick = {
                                 view.playSoundEffect(SoundEffectConstants.CLICK)
                                 importMenuExpanded = false
+                                app?.requestDeviceAuthExternalActivityBypass()
                                 filePicker.launch("*/*")
                             },
                         )

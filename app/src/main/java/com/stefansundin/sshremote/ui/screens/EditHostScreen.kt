@@ -109,6 +109,7 @@ import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import com.stefansundin.sshremote.NetworkServiceDiscovery
 import com.stefansundin.sshremote.R
+import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.Validations
 import com.stefansundin.sshremote.data.host.Host
 import com.stefansundin.sshremote.data.host.IEditHostViewModel
@@ -320,6 +321,7 @@ fun EditHostScreen(
     var showSaveDialog by rememberSaveable { mutableStateOf(false) }
     var menuExpanded by rememberSaveable { mutableStateOf(false) }
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val view = LocalView.current
     val uriHandler = LocalUriHandler.current
     var isDiscoveringService by rememberSaveable { mutableStateOf<DiscoveryRequest?>(null) }
@@ -761,6 +763,7 @@ fun EditHostScreen(
             options.setPrompt(scanQrCodePrompt)
             options.setBeepEnabled(false)
             options.setOrientationLocked(false)
+            app?.requestDeviceAuthExternalActivityBypass()
             qrScanLauncher.launch(options)
         }
     }

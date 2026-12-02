@@ -111,6 +111,7 @@ import com.jcraft.jsch.KeyPair
 import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import com.stefansundin.sshremote.R
+import com.stefansundin.sshremote.SshRemoteApplication
 import com.stefansundin.sshremote.data.ICryptoManager
 import com.stefansundin.sshremote.data.identity.IIdentityListViewModel
 import com.stefansundin.sshremote.data.identity.Identity
@@ -161,6 +162,7 @@ fun IdentityListScreen(
     var contextMenuIdentityId by rememberSaveable { mutableStateOf<String?>(null) }
 
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val clipboard = LocalClipboard.current
     val view = LocalView.current
     val resources = LocalResources.current
@@ -260,6 +262,7 @@ fun IdentityListScreen(
 
                 is IdentityEvent.ExportPublicKey -> {
                     fileToExport = event.filename to "${event.content}\n"
+                    app?.requestDeviceAuthExternalActivityBypass()
                     fileSaverLauncher.launch(event.filename)
                 }
 
@@ -467,6 +470,7 @@ fun IdentityItem(
     var importMenuExpanded by rememberSaveable { mutableStateOf(false) }
     val view = LocalView.current
     val context = LocalContext.current
+    val app = context.applicationContext as? SshRemoteApplication
     val clipboard = LocalClipboard.current
     val resources = LocalResources.current
     val coroutineScope = rememberCoroutineScope()
@@ -666,6 +670,7 @@ fun IdentityItem(
             options.setPrompt(scanQrCodeCertificatePrompt)
             options.setBeepEnabled(false)
             options.setOrientationLocked(false)
+            app?.requestDeviceAuthExternalActivityBypass()
             qrScanLauncher.launch(options)
         }
     }
@@ -717,6 +722,7 @@ fun IdentityItem(
                                 onClick = {
                                     view.playSoundEffect(SoundEffectConstants.CLICK)
                                     importMenuExpanded = false
+                                    app?.requestDeviceAuthExternalActivityBypass()
                                     filePicker.launch("*/*")
                                 },
                             )
