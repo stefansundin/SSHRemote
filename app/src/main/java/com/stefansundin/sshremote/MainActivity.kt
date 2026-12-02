@@ -514,7 +514,7 @@ class MainActivity : FragmentActivity(), HardwareMenuKeyHandlerHost {
                     // Enable/disable the share target alias based on setting
                     LaunchedEffect(shareTargetEnabled) {
                         val componentName =
-                            android.content.ComponentName(this@MainActivity, "${packageName}.ShareTargetActivity")
+                            android.content.ComponentName(this@MainActivity, "com.stefansundin.sshremote.ShareTargetActivity")
                         val newState = if (shareTargetEnabled) {
                             PackageManager.COMPONENT_ENABLED_STATE_ENABLED
                         } else {
