@@ -196,6 +196,10 @@ class DeviceAuthGate(private val clock: () -> Long = SystemClock::elapsedRealtim
     fun onBackgrounded() {
         if (!enabled || !unlocked) return
         val now = clock()
+        if (isExpired(now)) {
+            unlocked = false
+            return
+        }
         backgroundedAt = now
         // The bypass is consumed here so that it only covers this one trip to the external activity.
         bypassedBackgrounding = isBypassActive(now)
