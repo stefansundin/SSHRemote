@@ -10,6 +10,8 @@ Modifications to existing strings may go undetected when simply relying on `Miss
 git diff v1.0.0..HEAD app/src/main/res/values/strings.xml app/src/main/res/raw/help.md
 ```
 
+There is a tool called [ReorderStrings](tools/src/main/kotlin/com/stefansundin/sshremote/tools/ReorderStrings.kt) that will reformat all `strings.xml` files to adhere to the same order as the main English `strings.xml`, and remove all obsolete strings. It will also output AI prompts for the missing strings. Run the tool again when everything has been translated.
+
 ### Inspect the code
 
 In Android Studio, open the code inspector (`Code` → `Inspect Code...`) to analyze the whole project and look for any issues worth fixing.
