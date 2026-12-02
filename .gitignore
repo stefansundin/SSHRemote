@@ -5,6 +5,7 @@ build
 /captures
 *.iml
 .gradle
+.idea/doNotAskNotifications.xml
 .kotlin
 .externalNativeBuild
 .cxx
