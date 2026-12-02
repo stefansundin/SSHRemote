@@ -23,6 +23,9 @@ desugar = "2.1.5"
 zxing = "4.3.0"
 biometric = "1.4.0-alpha07"
 fragment = "1.9.1"
+benchmark = "1.6.0-alpha02"
+profileinstaller = "1.4.1"
+uiautomator = "2.4.1"
 
 [libraries]
 # AndroidX
@@ -78,6 +81,11 @@ desugar = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desuga
 # QR Code Scanning
 zxing = { module = "com.journeyapps:zxing-android-embedded", version.ref = "zxing" }
 
+# Baseline Profile
+androidx-profileinstaller = { module = "androidx.profileinstaller:profileinstaller", version.ref = "profileinstaller" }
+androidx-benchmark-macro-junit4 = { module = "androidx.benchmark:benchmark-macro-junit4", version.ref = "benchmark" }
+androidx-uiautomator = { module = "androidx.test.uiautomator:uiautomator", version.ref = "uiautomator" }
+
 # Testing
 junit = { module = "junit:junit", version.ref = "junit" }
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "androidxJunit" }
@@ -85,6 +93,8 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
+android-test = { id = "com.android.test", version.ref = "agp" }
+baselineprofile = { id = "androidx.baselineprofile", version.ref = "benchmark" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }

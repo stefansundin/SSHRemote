@@ -5,6 +5,7 @@ build
 /captures
 *.iml
 .gradle
+.idea/androidTestResultsUserPreferences.xml
 .idea/doNotAskNotifications.xml
 .kotlin
 .externalNativeBuild
