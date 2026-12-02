@@ -221,7 +221,7 @@ class DeviceAuthGateTest {
         now = 11_000L
         gate.onBackgrounded()
 
-        now = 120_000L
+        now = 11_000L + DeviceAuthGate.EXTERNAL_ACTIVITY_MAX_TRIP_MS - 1L
         assertFalse(gate.onForegrounded())
     }
 
