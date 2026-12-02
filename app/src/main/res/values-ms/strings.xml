@@ -8,7 +8,9 @@
     <string name="close">Tutup</string>
     <string name="error">Ralat</string>
     <string name="error_format">Ralat: %s</string>
+    <string name="error_code_format">Kod ralat: %d</string>
     <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
     <string name="share">Kongsi</string>
     <string name="edit">Edit</string>
     <string name="delete">Padam</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nama (pilihan)</string>
     <string name="loading">Memuatkan…</string>
     <string name="update">Kemas kini</string>
+    <string name="merge">Gabung</string>
     <string name="duplicate">Duplikasi</string>
     <string name="replace">Ganti</string>
+    <string name="cont">Teruskan</string>
     <string name="permission_denied">Kebenaran ditolak</string>
     <string name="reset">Tetapkan semula</string>
     <string name="reset_to_default">Tetapkan semula ke lalai</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Tiada padanan ditemui</string>
     <string name="search_match_position">Padanan %1$d daripada %2$d</string>
     <string name="search_next_match">Padanan seterusnya</string>
+    <string name="retry">Cuba lagi</string>
+    <string name="check_for_updates">Semak kemas kini</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hos</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Masukkan kata laluan baharu, atau biarkan kosong untuk mengosongkannya</string>
     <string name="optional_password_prompt">Pilihan, anda akan diminta jika tidak disediakan</string>
     <string name="optional">Pilihan</string>
-    <string name="re_enter">Masukkan semula</string>
+    <string name="re_enter">Masukkan semula</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Ubah atau Kosongkan</string>
     <string name="unsaved_changes_title">Perubahan belum disimpan</string>
     <string name="unsaved_changes_text">Adakah anda mahu menyimpan hos sebelum keluar?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Pilih hos</string>
     <string name="no_hosts_found">Tiada hos ditemui</string>
+    <string name="discover_local_ssh_server">Cari pelayan SSH tempatan</string>
+    <string name="discover_ssh_server">Cari pelayan SSH</string>
+    <string name="ssh_discovery_requirements_text">Pelayan mesti mengiklankan perkhidmatan SSH melalui mDNS/DNS-SD untuk dipaparkan dalam pemilih.\n\nPada Linux, pasang dan konfigurasikan Avahi supaya _ssh._tcp diumumkan. Pada sistem lain, gunakan perisian penemuan perkhidmatan setara yang serasi dengan Bonjour.</string>
+    <string name="choose_a_device">Pilih peranti</string>
+    <string name="looking_for_devices">Mencari peranti…</string>
+    <string name="no_devices_found">Tiada peranti ditemui.</string>
+    <string name="bound_format">Diikat kepada %1$s</string>
+    <string name="service_options">Pilihan perkhidmatan</string>
+    <string name="service_options_text">Anda boleh segar semula maklumat perkhidmatan atau nyahikat daripada perkhidmatan.</string>
+    <string name="unbind">Nyahikat</string>
+    <string name="service_updated">Perkhidmatan dikemas kini</string>
+    <string name="no_change_detected">Tiada perubahan dikesan</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Jauh</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Arahan dipadam</string>
     <string name="repeat_command_while_pressed">Ulang arahan semasa butang ditekan</string>
     <string name="long_press_command">Arahan tekan lama</string>
+    <string name="tap_long_press_tab">Ketik / tekan lama</string>
+    <string name="press_release_tab">Tekan / lepaskan</string>
+    <string name="press_release_mode_description">Gunakan arahan ini untuk menjalankan satu tindakan apabila butang ditekan dan tindakan lain apabila dilepaskan.</string>
+    <string name="press_command">Arahan tekan</string>
+    <string name="release_command">Arahan lepaskan</string>
+    <string name="configure_physical_keys">Konfigurasi kekunci fizikal</string>
+    <string name="physical_key_bindings_description">Ikatan ini hanya aktif pada tab Jauh.</string>
+    <string name="bind_physical_key">Ikat kekunci fizikal</string>
+    <string name="press_physical_key_now">Tekan kekunci fizikal sekarang…</string>
+    <string name="tap_bound_key_to_remove">Ketik kekunci yang diikat untuk membuangnya.</string>
+    <string name="rebind_physical_key_title">Ikat semula kekunci fizikal?</string>
+    <string name="rebind_physical_key_message">Kekunci ini sudah diikat kepada %1$s. Ikat semula kepada %2$s?</string>
+    <string name="rebind">Ikat semula</string>
+    <string name="command_is_not_a_tap_command">Arahan bukan arahan ketik.</string>
     <string name="key_title_format">Kekunci: %s</string>
     <string name="fullscreen">Skrin penuh</string>
     <string name="exit_fullscreen">Keluar skrin penuh</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Jalankan arahan di latar belakang</string>
     <string name="shortcut_label">Label pintasan</string>
     <string name="connecting">Menyambung…</string>
+    <string name="connected">Disambungkan</string>
+    <string name="disconnected">Terputus sambungan</string>
     <string name="executing_command">Melaksanakan arahan…</string>
     <string name="executing_on">Melaksanakan pada %s</string>
     <string name="sharing_to">Berkongsi ke %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Ralat membaca kelantangan. Sila pasang pactl.</string>
     <string name="volume_format">Kelantangan: %s</string>
     <string name="volume_muted_format">Kelantangan: %s (dibisukan)</string>
+    <string name="allow_local_network_access">Benarkan akses rangkaian tempatan</string>
+    <string name="local_network_access_permission_explanation">Hos ini berada pada rangkaian tempatan anda. Android kini akan memaparkan gesaan kebenaran yang bertanya sama ada aplikasi ini patut dibenarkan membuat sambungan ke peranti tempatan.\n\nKetik "Benarkan" untuk meneruskan.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Kembali</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Pemeriksaan ketat kunci hos</string>
     <string name="allow_password_prompting">Benarkan permintaan kata laluan</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Kunci SSH</string>
     <string name="ssh_key">Kunci SSH</string>
     <string name="add_ssh_key">Tambah Kunci SSH</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">Tersuai (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Tunjukkan pemberitahuan</string>
+    <string name="reuse_shell_channel">Guna semula saluran shell</string>
+    <string name="reuse_shell_channel_subtitle">Meningkatkan prestasi</string>
     <string name="keep_screen_on">Pastikan skrin sentiasa hidup</string>
+    <string name="show_when_locked">Tunjukkan di atas skrin kunci</string>
     <string name="security">Keselamatan</string>
+    <string name="require_device_authentication">Perlu pengesahan biometrik</string>
+    <string name="require_device_authentication_subtitle">Memerlukan biometrik setiap kali aplikasi dibuka atau kembali ke aplikasi</string>
+    <string name="open_settings">Buka tetapan</string>
+    <string name="authentication_method">Kaedah pengesahan</string>
+    <string name="authentication_method_biometric_preferred">Biometrik diutamakan</string>
+    <string name="authentication_method_biometric_only">Biometrik sahaja</string>
+    <string name="authentication_method_biometric_class3_only">Biometrik kelas 3 (kuat) sahaja</string>
+    <string name="authentication_method_device_credential_only">PIN/corak/kata laluan sahaja</string>
+    <string name="lock_after">Kunci selepas</string>
+    <string name="lock_after_explanation">Berapa lama aplikasi boleh berada di latar belakang sebelum pengesahan diperlukan semula.</string>
+    <string name="immediately">Serta-merta</string>
+    <string name="never">Tidak pernah</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minit</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d jam</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Urus kunci SSH untuk pengesahan</string>
     <string name="known_hosts">Hos Dikenali</string>
     <string name="known_hosts_subtitle">Urus kunci hos dan sijil yang dipercayai</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">Imbas kod QR untuk mengimport sijil SSH</string>
     <string name="qr_code_content_description">Kod QR</string>
     <string name="import_settings_title">Import tetapan</string>
-    <string name="import_settings_text">Jika berlaku konflik dengan hos sedia ada, adakah anda mahu mengemas kini atau menduplikasi?\n\nAnda juga boleh memilih Ganti, yang akan memadam semua hos sedia ada.</string>
+    <string name="import_settings_merge_explanation">Gabung mengemas kini hos yang sepadan mengikut ID dalaman. Semua hos import lain akan ditambah sebagai hos baharu.</string>
+    <string name="import_settings_no_hosts_text">Import ini tidak mengandungi hos. Hanya tetapan dan data bukan hos lain akan diimport.</string>
+    <string name="import_settings_no_conflicts_text">Tiada hos ini yang sepadan dengan hos sedia ada anda.</string>
+    <string name="import_settings_replace_text">Anda boleh memilih Ganti untuk memadam semua hos sedia ada sebelum import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">Import ini mengandungi %d hos.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">Anda sudah mempunyai %d hos ini.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">Berjaya mengimport %d hos.</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">Perihal SSH Remote</string>
     <string name="app_version">Versi aplikasi</string>
     <string name="author">Pengarang</string>
-    <string name="author_name">Dibangunkan oleh Stefan Sundin</string>
+    <string name="author_name">Dibangunkan oleh Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Derma</string>
     <string name="support_developer">Sokong pembangun</string>
     <string name="license">Lesen</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">Tindakan pintasan ini tidak lagi disokong.</string>
     <string name="shortcut_save_changes_before_using">Sila simpan perubahan kawalan jauh anda sebelum menggunakan pintasan.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplikasi dikunci</string>
+    <string name="unlock">Buka kunci</string>
+    <string name="authentication_not_configured">Pengesahan biometrik tidak tersedia pada peranti ini</string>
+    <string name="authentication_mode_unavailable">Mod pengesahan %s tidak tersedia pada peranti anda.</string>
+    <string name="authentication_request_title">Nyahkunci SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Pengesah tidak didaftarkan</string>
+    <string name="biometric_error_no_hardware">Perkakasan pengesah tidak wujud</string>
+
     <!-- Share -->
     <string name="sharing">Perkongsian</string>
     <string name="share_target_enabled">Dayakan sasaran perkongsian</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">Gunakan arahan taip papan kekunci</string>
     <string name="custom_share_command">Arahan kongsi tersuai</string>
     <string name="share_command_placeholder">%s akan digantikan dengan teks yang dikongsi</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Pilih tajuk</string>
+    <string name="select_paragraph">Pilih perenggan</string>
+    <string name="select_block">Pilih blok</string>
+    <string name="select_quote">Pilih petikan</string>
+    <string name="select_list">Pilih senarai</string>
+    <string name="select_list_item">Pilih item senarai</string>
+    <string name="select_table_cell">Pilih sel jadual</string>
+    <string name="select_table_row">Pilih baris jadual</string>
+    <string name="select_full_table">Pilih keseluruhan jadual</string>
 
 </resources>

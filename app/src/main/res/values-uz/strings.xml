@@ -8,7 +8,9 @@
     <string name="close">Yopish</string>
     <string name="error">Xato</string>
     <string name="error_format">Xato: %s</string>
+    <string name="error_code_format">Xato kodi: %d</string>
     <string name="copy">Nusxalash</string>
+    <string name="copied">Nusxalandi</string>
     <string name="share">Ulashish</string>
     <string name="edit">Tahrirlash</string>
     <string name="delete">Oʻchirish</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nomi (ixtiyoriy)</string>
     <string name="loading">Yuklanmoqda…</string>
     <string name="update">Yangilash</string>
+    <string name="merge">Birlashtirish</string>
     <string name="duplicate">Nusxa yaratish</string>
     <string name="replace">Almashtirish</string>
+    <string name="cont">Davom etish</string>
     <string name="permission_denied">Ruxsat berilmadi</string>
     <string name="reset">Tiklash</string>
     <string name="reset_to_default">Standart holatga tiklash</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Mos natija topilmadi</string>
     <string name="search_match_position">%2$d tadan %1$d-moslik</string>
     <string name="search_next_match">Keyingi moslik</string>
+    <string name="retry">Qayta urinish</string>
+    <string name="check_for_updates">Yangilanishlarni tekshirish</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hostlar</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Yangi parol kiriting yoki tozalash uchun boʻsh qoldiring</string>
     <string name="optional_password_prompt">Ixtiyoriy, koʻrsatilmasa keyin soʻraladi</string>
     <string name="optional">Ixtiyoriy</string>
-    <string name="re_enter">Qayta kiriting</string>
+    <string name="re_enter">Qayta kiriting</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Oʻzgartirish yoki tozalash</string>
     <string name="unsaved_changes_title">Saqlanmagan oʻzgarishlar</string>
     <string name="unsaved_changes_text">Chiqishdan oldin hostni saqlamoqchimisiz?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Hostni tanlang</string>
     <string name="no_hosts_found">Hostlar topilmadi</string>
+    <string name="discover_local_ssh_server">Mahalliy SSH serverni topish</string>
+    <string name="discover_ssh_server">SSH serverni topish</string>
+    <string name="ssh_discovery_requirements_text">Tanlagichda ko‘rinishi uchun server mDNS/DNS-SD orqali SSH xizmatini eʼlon qilishi kerak.\n\nLinuxda _ssh._tcp eʼlon qilinishi uchun Avahi ni oʻrnating va sozlang. Boshqa tizimlarda Bonjour bilan mos xizmatlarni aniqlash dasturidan foydalaning.</string>
+    <string name="choose_a_device">Qurilmani tanlang</string>
+    <string name="looking_for_devices">Qurilmalar qidirilmoqda…</string>
+    <string name="no_devices_found">Qurilmalar topilmadi.</string>
+    <string name="bound_format">%1$s ga bogʻlangan</string>
+    <string name="service_options">Xizmat parametrlari</string>
+    <string name="service_options_text">Xizmat maʼlumotlarini yangilashingiz yoki xizmatdan bogʻlanishni uzishingiz mumkin.</string>
+    <string name="unbind">Bogʻlanishni uzish</string>
+    <string name="service_updated">Xizmat yangilandi</string>
+    <string name="no_change_detected">Oʻzgarish aniqlanmadi</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Pult</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Buyruq oʻchirildi</string>
     <string name="repeat_command_while_pressed">Tugma bosib turilganda buyruqni takrorlash</string>
     <string name="long_press_command">Uzoq bosish buyrugʻi</string>
+    <string name="tap_long_press_tab">Bosish / uzoq bosish</string>
+    <string name="press_release_tab">Bosish / qoʻyish</string>
+    <string name="press_release_mode_description">Tugma bosilganda bir amalni, qoʻyib yuborilganda boshqa amalni bajarish uchun ushbu buyruqlardan foydalaning.</string>
+    <string name="press_command">Bosish buyrugʻi</string>
+    <string name="release_command">Qoʻyish buyrugʻi</string>
+    <string name="configure_physical_keys">Jismoniy tugmalarni sozlash</string>
+    <string name="physical_key_bindings_description">Ushbu bogʻlanishlar faqat Pult yorligʻida faol.</string>
+    <string name="bind_physical_key">Jismoniy tugmani bogʻlash</string>
+    <string name="press_physical_key_now">Endi jismoniy tugmani bosing…</string>
+    <string name="tap_bound_key_to_remove">Oʻchirish uchun bogʻlangan tugmani bosing.</string>
+    <string name="rebind_physical_key_title">Jismoniy tugma qayta bogʻlansinmi?</string>
+    <string name="rebind_physical_key_message">Bu tugma allaqachon %1$s ga bogʻlangan. Uni %2$s ga qayta bogʻlaysizmi?</string>
+    <string name="rebind">Qayta bogʻlash</string>
+    <string name="command_is_not_a_tap_command">Buyruq bosish buyrugʻi emas.</string>
     <string name="key_title_format">Tugma: %s</string>
     <string name="fullscreen">Toʻliq ekran</string>
     <string name="exit_fullscreen">Toʻliq ekrandan chiqish</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Buyruqni fonda ishga tushirish</string>
     <string name="shortcut_label">Yorliq nomi</string>
     <string name="connecting">Ulanmoqda…</string>
+    <string name="connected">Ulandi</string>
+    <string name="disconnected">Uzildi</string>
     <string name="executing_command">Buyruq bajarilmoqda…</string>
     <string name="executing_on">%s da bajarilmoqda</string>
     <string name="sharing_to">%s ga ulashilmoqda</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Ovoz balandligini oʻqishda xato. Iltimos, pactl ni oʻrnating.</string>
     <string name="volume_format">Ovoz balandligi: %s</string>
     <string name="volume_muted_format">Ovoz balandligi: %s (oʻchirilgan)</string>
+    <string name="allow_local_network_access">Mahalliy tarmoq kirishiga ruxsat berish</string>
+    <string name="local_network_access_permission_explanation">Bu host mahalliy tarmogʻingizda joylashgan. Endi Android ushbu ilovaga mahalliy qurilmalarga ulanishga ruxsat berish haqida ruxsat oynasini ko‘rsatadi.\n\nDavom etish uchun "Ruxsat berish" tugmasini bosing.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Orqaga</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Host kalitini qatʼiy tekshirish</string>
     <string name="allow_password_prompting">Parol soʻrashga ruxsat berish</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH kalitlari</string>
     <string name="ssh_key">SSH kaliti</string>
     <string name="add_ssh_key">SSH kaliti qoʻshish</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Maxsus (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Bildirishnomani koʻrsatish</string>
+    <string name="reuse_shell_channel">Shell kanalini qayta ishlatish</string>
+    <string name="reuse_shell_channel_subtitle">Ishlash tezligini yaxshilaydi</string>
     <string name="keep_screen_on">Ekranni yoqilgan holda saqlash</string>
+    <string name="show_when_locked">Qulf ekrani ustida ko‘rsatish</string>
     <string name="security">Xavfsizlik</string>
+    <string name="require_device_authentication">Biometrik tasdiqlashni talab qilish</string>
+    <string name="require_device_authentication_subtitle">Ilova har ochilganda yoki qayta kirilganda biometrik tasdiqlashni talab qilish</string>
+    <string name="open_settings">Sozlamalarni ochish</string>
+    <string name="authentication_method">Autentifikatsiya usuli</string>
+    <string name="authentication_method_biometric_preferred">Biometrik afzal</string>
+    <string name="authentication_method_biometric_only">Faqat biometrik</string>
+    <string name="authentication_method_biometric_class3_only">Faqat biometrik 3-sinf (kuchli)</string>
+    <string name="authentication_method_device_credential_only">Faqat PIN/grafik kalit/parol</string>
+    <string name="lock_after">Quyidan keyin qulflash</string>
+    <string name="lock_after_explanation">Qayta autentifikatsiya talab qilinishidan oldin ilova fonda qancha vaqt turishi mumkin.</string>
+    <string name="immediately">Darhol</string>
+    <string name="never">Hech qachon</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d soniya</item>
+        <item quantity="other">%d soniya</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Autentifikatsiya uchun SSH kalitlarini boshqarish</string>
     <string name="known_hosts">Maʼlum hostlar</string>
     <string name="known_hosts_subtitle">Ishonchli host kalitlari va sertifikatlarini boshqarish</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH sertifikatini import qilish uchun QR kodni skaner qiling</string>
     <string name="qr_code_content_description">QR kod</string>
     <string name="import_settings_title">Sozlamalarni import qilish</string>
-    <string name="import_settings_text">Mavjud hostlar bilan ziddiyat boʻlsa, ularni yangilamoqchimisiz yoki nusxalamoqchimisiz?\n\nShuningdek, Almashtirish variantini tanlashingiz mumkin, bu barcha mavjud hostlarni oʻchiradi.</string>
+    <string name="import_settings_merge_explanation">Birlashtirish ichki ID bo‘yicha mos hostlarni yangilaydi. Qolgan barcha import qilingan hostlar yangi host sifatida qoʻshiladi.</string>
+    <string name="import_settings_no_hosts_text">Ushbu importda hostlar yoʻq. Faqat sozlamalar va hostga taalluqli bo‘lmagan boshqa maʼlumotlar import qilinadi.</string>
+    <string name="import_settings_no_conflicts_text">Bu hostlarning hech biri mavjud hostlaringiz bilan mos kelmaydi.</string>
+    <string name="import_settings_replace_text">Importdan oldin barcha mavjud hostlarni oʻchirish uchun Almashtirishni tanlashingiz mumkin.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Ushbu importda %d ta host bor.</item>
+        <item quantity="other">Ushbu importda %d ta host bor.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Sizda bu hostlarning %d tasi allaqachon bor.</item>
+        <item quantity="other">Sizda bu hostlarning %d tasi allaqachon bor.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d ta host muvaffaqiyatli import qilindi.</item>
         <item quantity="other">%d ta host muvaffaqiyatli import qilindi.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote haqida</string>
     <string name="app_version">Ilova versiyasi</string>
     <string name="author">Muallif</string>
-    <string name="author_name">Stefan Sundin tomonidan ishlab chiqilgan</string>
+    <string name="author_name">Stefan Sundin tomonidan ishlab chiqilgan</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Xayriya qilish</string>
     <string name="support_developer">Dasturchini qoʻllab-quvvatlash</string>
     <string name="license">Litsenziya</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Yorliq amali endi qoʻllab-quvvatlanmaydi.</string>
     <string name="shortcut_save_changes_before_using">Yorliqlardan foydalanishdan oldin pultdagi oʻzgarishlaringizni saqlang.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Ilova qulflangan</string>
+    <string name="unlock">Qulfni ochish</string>
+    <string name="authentication_not_configured">Qo\'llab-quvvatlanadigan qurilma autentifikatsiyasi mavjud emas. Qurilma sozlamalarida PIN o\'rnatib ko\'ring.</string>
+    <string name="authentication_mode_unavailable">%s autentifikatsiya rejimi qurilmangizda mavjud emas.</string>
+    <string name="authentication_request_title">SSH Remote qulfini ochish</string>
+    <string name="biometric_error_none_enrolled">Autentifikator ro\'yxatdan o\'tkazilmagan</string>
+    <string name="biometric_error_no_hardware">Autentifikator uskunasi mavjud emas</string>
+
     <!-- Share -->
     <string name="sharing">Ulashish</string>
     <string name="share_target_enabled">Ulashish maqsadini yoqish</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Klaviatura orqali matn kiritish buyrugʻidan foydalanish</string>
     <string name="custom_share_command">Maxsus ulashish buyrugʻi</string>
     <string name="share_command_placeholder">%s ulashilgan matn bilan almashtiriladi</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Sarlavhani tanlash</string>
+    <string name="select_paragraph">Xatboshini tanlash</string>
+    <string name="select_block">Blokni tanlash</string>
+    <string name="select_quote">Iqtibosni tanlash</string>
+    <string name="select_list">Roʻyxatni tanlash</string>
+    <string name="select_list_item">Roʻyxat elementini tanlash</string>
+    <string name="select_table_cell">Jadval katagini tanlash</string>
+    <string name="select_table_row">Jadval qatorini tanlash</string>
+    <string name="select_full_table">Toʻliq jadvalni tanlash</string>
 
 </resources>

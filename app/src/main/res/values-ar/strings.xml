@@ -8,7 +8,9 @@
     <string name="close">إغلاق</string>
     <string name="error">خطأ</string>
     <string name="error_format">خطأ: %s</string>
+    <string name="error_code_format">رمز الخطأ: %d</string>
     <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
     <string name="share">مشاركة</string>
     <string name="edit">تعديل</string>
     <string name="delete">حذف</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">الاسم (اختياري)</string>
     <string name="loading">جارٍ التحميل…</string>
     <string name="update">تحديث</string>
+    <string name="merge">دمج</string>
     <string name="duplicate">تكرار</string>
     <string name="replace">استبدال</string>
+    <string name="cont">متابعة</string>
     <string name="permission_denied">تم رفض الإذن</string>
     <string name="reset">إعادة ضبط</string>
     <string name="reset_to_default">إعادة التعيين للافتراضي</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">لم يتم العثور على نتائج</string>
     <string name="search_match_position">النتيجة %1$d من %2$d</string>
     <string name="search_next_match">النتيجة التالية</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="check_for_updates">التحقق من التحديثات</string>
 
     <!-- Hosts -->
     <string name="hosts_title">المضيفون</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">أدخل كلمة مرور جديدة، أو اترك الحقل فارغًا لمسحها</string>
     <string name="optional_password_prompt">اختياري، سيتم طلبها إذا لم يتم تقديمها</string>
     <string name="optional">اختياري</string>
-    <string name="re_enter">أعد الإدخال</string>
+    <string name="re_enter">أعد الإدخال</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">تغيير أو مسح</string>
     <string name="unsaved_changes_title">تغييرات غير محفوظة</string>
     <string name="unsaved_changes_text">هل تريد حفظ المضيف قبل المغادرة؟</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">اختر مضيفًا</string>
     <string name="no_hosts_found">لم يتم العثور على مضيفين</string>
+    <string name="discover_local_ssh_server">اكتشاف خادم SSH المحلي</string>
+    <string name="discover_ssh_server">اكتشاف خادم SSH</string>
+    <string name="ssh_discovery_requirements_text">يجب أن يعلن الخادم عن خدمة SSH عبر mDNS/DNS-SD حتى يظهر في أداة الاختيار.\n\nعلى Linux، قم بتثبيت Avahi وإعداده لكي يتم الإعلان عن _ssh._tcp. على الأنظمة الأخرى، استخدم برنامج اكتشاف خدمات متوافقًا مع Bonjour.</string>
+    <string name="choose_a_device">اختر جهازًا</string>
+    <string name="looking_for_devices">جارٍ البحث عن الأجهزة…</string>
+    <string name="no_devices_found">لم يتم العثور على أجهزة.</string>
+    <string name="bound_format">مرتبط بـ %1$s</string>
+    <string name="service_options">خيارات الخدمة</string>
+    <string name="service_options_text">يمكنك تحديث معلومات الخدمة أو إلغاء الارتباط بالخدمة.</string>
+    <string name="unbind">إلغاء الارتباط</string>
+    <string name="service_updated">تم تحديث الخدمة</string>
+    <string name="no_change_detected">لم يتم اكتشاف أي تغيير</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">التحكم</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">تم حذف الأمر</string>
     <string name="repeat_command_while_pressed">تكرار الأمر أثناء الضغط على الزر</string>
     <string name="long_press_command">أمر الضغط المطوّل</string>
+    <string name="tap_long_press_tab">نقرة / ضغط مطوّل</string>
+    <string name="press_release_tab">ضغط / إفلات</string>
+    <string name="press_release_mode_description">استخدم هذه الأوامر لتنفيذ إجراء عند الضغط على الزر وإجراء آخر عند إفلاته.</string>
+    <string name="press_command">أمر الضغط</string>
+    <string name="release_command">أمر الإفلات</string>
+    <string name="configure_physical_keys">تكوين الأزرار المادية</string>
+    <string name="physical_key_bindings_description">تكون هذه الارتباطات نشطة فقط في علامة تبويب التحكم.</string>
+    <string name="bind_physical_key">ربط زر مادي</string>
+    <string name="press_physical_key_now">اضغط زرًا ماديًا الآن…</string>
+    <string name="tap_bound_key_to_remove">اضغط على زر مرتبط لإزالته.</string>
+    <string name="rebind_physical_key_title">إعادة ربط زر مادي؟</string>
+    <string name="rebind_physical_key_message">هذا الزر مرتبط بالفعل بـ %1$s. هل تريد إعادة ربطه بـ %2$s بدلًا من ذلك؟</string>
+    <string name="rebind">إعادة الربط</string>
+    <string name="command_is_not_a_tap_command">الأمر ليس أمر نقرة.</string>
     <string name="key_title_format">المفتاح: %s</string>
     <string name="fullscreen">ملء الشاشة</string>
     <string name="exit_fullscreen">الخروج من ملء الشاشة</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">تشغيل الأمر في الخلفية</string>
     <string name="shortcut_label">تسمية الاختصار</string>
     <string name="connecting">جارٍ الاتصال…</string>
+    <string name="connected">متصل</string>
+    <string name="disconnected">غير متصل</string>
     <string name="executing_command">جارٍ تنفيذ الأمر…</string>
     <string name="executing_on">جارٍ التنفيذ على %s</string>
     <string name="sharing_to">جارٍ المشاركة إلى %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">خطأ في قراءة مستوى الصوت. يرجى تثبيت pactl.</string>
     <string name="volume_format">مستوى الصوت: %s</string>
     <string name="volume_muted_format">مستوى الصوت: %s (مكتوم)</string>
+    <string name="allow_local_network_access">السماح بالوصول إلى الشبكة المحلية</string>
+    <string name="local_network_access_permission_explanation">هذا المضيف موجود على شبكتك المحلية. سيعرض Android الآن مطالبة إذن تسألك عما إذا كان يجب السماح لهذا التطبيق بإجراء اتصالات بالأجهزة المحلية.\n\nاضغط \"سماح\" للمتابعة.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">رجوع</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">تحقق صارم من مفتاح المضيف</string>
     <string name="allow_password_prompting">السماح بطلب كلمة المرور</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">مفاتيح SSH</string>
     <string name="ssh_key">مفتاح SSH</string>
     <string name="add_ssh_key">إضافة مفتاح SSH</string>
@@ -277,8 +314,47 @@
     <string name="haptic_custom">مخصص (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">إظهار الإشعار</string>
+    <string name="reuse_shell_channel">إعادة استخدام قناة الصدفة</string>
+    <string name="reuse_shell_channel_subtitle">يحسن الأداء</string>
     <string name="keep_screen_on">إبقاء الشاشة قيد التشغيل</string>
+    <string name="show_when_locked">العرض فوق شاشة القفل</string>
     <string name="security">الأمان</string>
+    <string name="require_device_authentication">طلب مصادقة الجهاز</string>
+    <string name="require_device_authentication_subtitle">طلب المصادقة عند فتح التطبيق أو الرجوع إليه</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="authentication_method">طريقة المصادقة</string>
+    <string name="authentication_method_biometric_preferred">القياسات الحيوية مفضلة</string>
+    <string name="authentication_method_biometric_only">القياسات الحيوية فقط</string>
+    <string name="authentication_method_biometric_class3_only">القياسات الحيوية من الفئة 3 (قوية) فقط</string>
+    <string name="authentication_method_device_credential_only">رمز PIN/النمط/كلمة المرور فقط</string>
+    <string name="lock_after">القفل بعد</string>
+    <string name="lock_after_explanation">المدة التي يمكن أن يبقى فيها التطبيق في الخلفية قبل طلب المصادقة مرة أخرى.</string>
+    <string name="immediately">فورًا</string>
+    <string name="never">أبدًا</string>
+    <plurals name="duration_seconds">
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%d ثوانٍ</item>
+        <item quantity="many">%d ثانية</item>
+        <item quantity="other">%d ثانية</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعة</item>
+        <item quantity="other">%d ساعة</item>
+    </plurals>
     <string name="ssh_keys_subtitle">إدارة مفاتيح SSH للمصادقة</string>
     <string name="known_hosts">المضيفون المعروفون</string>
     <string name="known_hosts_subtitle">إدارة مفاتيح المضيف والشهادات الموثوقة</string>
@@ -339,7 +415,26 @@
     <string name="scan_qr_code_certificate_prompt">امسح رمز QR لاستيراد شهادة SSH</string>
     <string name="qr_code_content_description">رمز QR</string>
     <string name="import_settings_title">استيراد الإعدادات</string>
-    <string name="import_settings_text">في حال وجود تعارض مع المضيفين الحاليين، هل تريد التحديث أم التكرار؟\n\nيمكنك أيضًا اختيار استبدال، والذي سيحذف جميع المضيفين الحاليين.</string>
+    <string name="import_settings_merge_explanation">يقوم الدمج بتحديث المضيفين الذين يتطابقون حسب المعرّف الداخلي. وستُضاف كل المضيفين الآخرين المستوردين كمضيفين جدد.</string>
+    <string name="import_settings_no_hosts_text">لا يحتوي هذا الاستيراد على أي مضيفين. سيتم استيراد الإعدادات والبيانات الأخرى غير الخاصة بالمضيفين فقط.</string>
+    <string name="import_settings_no_conflicts_text">لا يتطابق أي من هؤلاء المضيفين مع مضيفيك الحاليين.</string>
+    <string name="import_settings_replace_text">يمكنك اختيار استبدال لحذف جميع المضيفين الحاليين قبل الاستيراد.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="zero">لا يحتوي هذا الاستيراد على أي مضيف.</item>
+        <item quantity="one">يحتوي هذا الاستيراد على مضيف واحد.</item>
+        <item quantity="two">يحتوي هذا الاستيراد على مضيفين.</item>
+        <item quantity="few">يحتوي هذا الاستيراد على %d مضيفين.</item>
+        <item quantity="many">يحتوي هذا الاستيراد على %d مضيفًا.</item>
+        <item quantity="other">يحتوي هذا الاستيراد على %d مضيف.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="zero">ليس لديك أي مضيف من هؤلاء.</item>
+        <item quantity="one">لديك مضيف واحد من هؤلاء بالفعل.</item>
+        <item quantity="two">لديك مضيفان من هؤلاء بالفعل.</item>
+        <item quantity="few">لديك %d مضيفين من هؤلاء بالفعل.</item>
+        <item quantity="many">لديك %d مضيفًا من هؤلاء بالفعل.</item>
+        <item quantity="other">لديك %d مضيف من هؤلاء بالفعل.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="zero">لم يتم استيراد أي مضيف.</item>
         <item quantity="one">تم استيراد مضيف واحد بنجاح.</item>
@@ -353,7 +448,7 @@
     <string name="about_app">حول SSH Remote</string>
     <string name="app_version">إصدار التطبيق</string>
     <string name="author">المؤلف</string>
-    <string name="author_name">تم التطوير بواسطة Stefan Sundin</string>
+    <string name="author_name">تم التطوير بواسطة Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">تبرع</string>
     <string name="support_developer">ادعم المطور</string>
     <string name="license">الرخصة</string>
@@ -388,6 +483,15 @@
     <string name="shortcut_remote_control_key_not_found">إجراء الاختصار لم يعد مدعومًا.</string>
     <string name="shortcut_save_changes_before_using">يرجى حفظ تغييرات جهاز التحكم قبل استخدام الاختصارات.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">التطبيق مقفل</string>
+    <string name="unlock">إلغاء القفل</string>
+    <string name="authentication_not_configured">المصادقة البيومترية غير متاحة على هذا الجهاز</string>
+    <string name="authentication_mode_unavailable">وضع المصادقة %s غير متاح على جهازك.</string>
+    <string name="authentication_request_title">إلغاء قفل SSH Remote</string>
+    <string name="biometric_error_none_enrolled">لم يتم تسجيل أداة المصادقة</string>
+    <string name="biometric_error_no_hardware">مكونات أداة المصادقة غير موجودة</string>
+
     <!-- Share -->
     <string name="sharing">المشاركة</string>
     <string name="share_target_enabled">تمكين هدف المشاركة</string>
@@ -401,5 +505,16 @@
     <string name="use_keyboard_type_command">استخدام أمر كتابة لوحة المفاتيح</string>
     <string name="custom_share_command">أمر مشاركة مخصص</string>
     <string name="share_command_placeholder">سيتم استبدال %s بالنص المُشارك</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">تحديد عنوان</string>
+    <string name="select_paragraph">تحديد فقرة</string>
+    <string name="select_block">تحديد كتلة</string>
+    <string name="select_quote">تحديد اقتباس</string>
+    <string name="select_list">تحديد قائمة</string>
+    <string name="select_list_item">تحديد عنصر قائمة</string>
+    <string name="select_table_cell">تحديد خلية جدول</string>
+    <string name="select_table_row">تحديد صف جدول</string>
+    <string name="select_full_table">تحديد الجدول كاملًا</string>
 
 </resources>

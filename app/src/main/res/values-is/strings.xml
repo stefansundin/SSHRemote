@@ -8,7 +8,9 @@
     <string name="close">Loka</string>
     <string name="error">Villa</string>
     <string name="error_format">Villa: %s</string>
+    <string name="error_code_format">Villukóði: %d</string>
     <string name="copy">Afrita</string>
+    <string name="copied">Afritað</string>
     <string name="share">Deila</string>
     <string name="edit">Breyta</string>
     <string name="delete">Eyða</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nafn (valfrjálst)</string>
     <string name="loading">Hleð…</string>
     <string name="update">Uppfæra</string>
+    <string name="merge">Sameina</string>
     <string name="duplicate">Afrita</string>
     <string name="replace">Skipta út</string>
+    <string name="cont">Halda áfram</string>
     <string name="permission_denied">Aðgangi hafnað</string>
     <string name="reset">Endurstilla</string>
     <string name="reset_to_default">Endurstilla á sjálfgefið</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Engar samsvaranir fundust</string>
     <string name="search_match_position">Samsvörun %1$d af %2$d</string>
     <string name="search_next_match">Næsta samsvörun</string>
+    <string name="retry">Reyna aftur</string>
+    <string name="check_for_updates">Leita að uppfærslum</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Vélar</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Sláðu inn nýtt lykilorð, eða skildu eftir autt til að hreinsa það</string>
     <string name="optional_password_prompt">Valfrjálst, beðið verður um það ef það er ekki gefið upp</string>
     <string name="optional">Valfrjálst</string>
-    <string name="re_enter">Slá inn aftur</string>
+    <string name="re_enter">Slá inn aftur</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Breyta eða hreinsa</string>
     <string name="unsaved_changes_title">Óvistaðar breytingar</string>
     <string name="unsaved_changes_text">Viltu vista vélina áður en þú ferð?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Veldu vél</string>
     <string name="no_hosts_found">Engar vélar fundust</string>
+    <string name="discover_local_ssh_server">Finna staðbundinn SSH-þjón</string>
+    <string name="discover_ssh_server">Finna SSH-þjón</string>
+    <string name="ssh_discovery_requirements_text">Þjónninn þarf að auglýsa SSH-þjónustu með mDNS/DNS-SD til að birtast í valglugganum.\n\nÁ Linux skaltu setja upp og stilla Avahi þannig að _ssh._tcp sé auglýst. Á öðrum kerfum skaltu nota sambærilegan Bonjour-samhæfan þjónustuleitarhugbúnað.</string>
+    <string name="choose_a_device">Veldu tæki</string>
+    <string name="looking_for_devices">Leita að tækjum…</string>
+    <string name="no_devices_found">Engin tæki fundust.</string>
+    <string name="bound_format">Tengt við %1$s</string>
+    <string name="service_options">Valkostir þjónustu</string>
+    <string name="service_options_text">Þú getur endurnýjað þjónustuupplýsingar eða aftengt þjónustuna.</string>
+    <string name="unbind">Aftengja</string>
+    <string name="service_updated">Þjónusta uppfærð</string>
+    <string name="no_change_detected">Engin breyting greind</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Fjarstýring</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Skipun fjarlægð</string>
     <string name="repeat_command_while_pressed">Endurtaka skipun meðan hnappi er haldið niðri</string>
     <string name="long_press_command">Skipun við langt ýt</string>
+    <string name="tap_long_press_tab">Snerting / langt ýt</string>
+    <string name="press_release_tab">Ýta / sleppa</string>
+    <string name="press_release_mode_description">Notaðu þessar skipanir til að keyra eina aðgerð þegar ýtt er niður á hnapp og aðra þegar honum er sleppt.</string>
+    <string name="press_command">Ýtiskipun</string>
+    <string name="release_command">Sleppiskipun</string>
+    <string name="configure_physical_keys">Stilla vélbúnaðarlykla</string>
+    <string name="physical_key_bindings_description">Þessar tengingar eru aðeins virkar á flipanum Fjarstýring.</string>
+    <string name="bind_physical_key">Tengja vélbúnaðarlykil</string>
+    <string name="press_physical_key_now">Ýttu á vélbúnaðarlykil núna…</string>
+    <string name="tap_bound_key_to_remove">Pikkaðu á tengdan lykil til að fjarlægja hann.</string>
+    <string name="rebind_physical_key_title">Endurtengja vélbúnaðarlykil?</string>
+    <string name="rebind_physical_key_message">Þessi lykill er þegar tengdur við %1$s. Viltu tengja hann við %2$s í staðinn?</string>
+    <string name="rebind">Endurtengja</string>
+    <string name="command_is_not_a_tap_command">Skipunin er ekki snertiskipun.</string>
     <string name="key_title_format">Takki: %s</string>
     <string name="fullscreen">Heilskjár</string>
     <string name="exit_fullscreen">Hætta í heilskjá</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Keyra skipun í bakgrunni</string>
     <string name="shortcut_label">Heiti flýtileiðar</string>
     <string name="connecting">Tengist…</string>
+    <string name="connected">Tengdur</string>
+    <string name="disconnected">Aftengdur</string>
     <string name="executing_command">Keyri skipun…</string>
     <string name="executing_on">Keyri á %s</string>
     <string name="sharing_to">Deili til %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Villa við að lesa hljóðstyrk. Vinsamlegast settu upp pactl.</string>
     <string name="volume_format">Hljóðstyrkur: %s</string>
     <string name="volume_muted_format">Hljóðstyrkur: %s (þaggað)</string>
+    <string name="allow_local_network_access">Leyfa aðgang að staðarneti</string>
+    <string name="local_network_access_permission_explanation">Þessi vél er á staðarnetinu þínu. Android mun nú sýna leyfisspurningu um hvort þetta forrit megi tengjast staðbundnum tækjum.\n\nPikkaðu á "Leyfa" til að halda áfram.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Til baka</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Ströng athugun á hýsillykli</string>
     <string name="allow_password_prompting">Leyfa beiðni um lykilorð</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-lyklar</string>
     <string name="ssh_key">SSH-lykill</string>
     <string name="add_ssh_key">Bæta við SSH-lykli</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Sérsniðið (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Sýna tilkynningu</string>
+    <string name="reuse_shell_channel">Endurnota skeljarrás</string>
+    <string name="reuse_shell_channel_subtitle">Bætir afköst</string>
     <string name="keep_screen_on">Halda skjánum vakandi</string>
+    <string name="show_when_locked">Sýna ofan á læsiskjá</string>
     <string name="security">Öryggi</string>
+    <string name="require_device_authentication">Krefjast lífkennaauðkenningar</string>
+    <string name="require_device_authentication_subtitle">Krefjast lífkenna í hvert sinn sem forritið er opnað eða farið aftur í það</string>
+    <string name="open_settings">Opna stillingar</string>
+    <string name="authentication_method">Auðkenningaraðferð</string>
+    <string name="authentication_method_biometric_preferred">Lífkenni æskilegt</string>
+    <string name="authentication_method_biometric_only">Eingöngu lífkenni</string>
+    <string name="authentication_method_biometric_class3_only">Eingöngu lífkenni af flokki 3 (sterkt)</string>
+    <string name="authentication_method_device_credential_only">Eingöngu PIN-númer/mynstur/lykilorð</string>
+    <string name="lock_after">Læsa eftir</string>
+    <string name="lock_after_explanation">Hversu lengi forritið má vera í bakgrunni áður en auðkenningar er krafist aftur.</string>
+    <string name="immediately">Strax</string>
+    <string name="never">Aldrei</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekúnda</item>
+        <item quantity="other">%d sekúndur</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d mínúta</item>
+        <item quantity="other">%d mínútur</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d klukkustund</item>
+        <item quantity="other">%d klukkustundir</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Sýsla með SSH-lykla fyrir auðkenningu</string>
     <string name="known_hosts">Þekktar vélar</string>
     <string name="known_hosts_subtitle">Sýsla með treysta hýsillykla og vottorð</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skanna QR-kóða til að flytja inn SSH-vottorð</string>
     <string name="qr_code_content_description">QR-kóði</string>
     <string name="import_settings_title">Flytja inn stillingar</string>
-    <string name="import_settings_text">Ef upp koma árekstrar við núverandi vélar, viltu þá uppfæra eða afrita?\n\nÞú getur líka valið Skipta út, sem mun eyða öllum núverandi vélum.</string>
+    <string name="import_settings_merge_explanation">Sameina uppfærir vélar sem passa út frá innri auðkenni. Allar aðrar innfluttar vélar verða bættar við sem nýjar vélar.</string>
+    <string name="import_settings_no_hosts_text">Þessi innflutningur inniheldur engar vélar. Aðeins stillingar og önnur gögn sem eru ekki vélar verða flutt inn.</string>
+    <string name="import_settings_no_conflicts_text">Engin þessara véla passar við núverandi vélar hjá þér.</string>
+    <string name="import_settings_replace_text">Þú getur valið Skipta út til að eyða öllum núverandi vélum áður en flutt er inn.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Þessi innflutningur inniheldur %d vél.</item>
+        <item quantity="other">Þessi innflutningur inniheldur %d vélar.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Þú átt nú þegar %d af þessum vélum.</item>
+        <item quantity="other">Þú átt nú þegar %d af þessum vélum.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Tókst að flytja inn %d vél.</item>
         <item quantity="other">Tókst að flytja inn %d vélar.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Um SSH Remote</string>
     <string name="app_version">Útgáfa forrits</string>
     <string name="author">Höfundur</string>
-    <string name="author_name">Þróað af Stefan Sundin</string>
+    <string name="author_name">Þróað af Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Styrkja</string>
     <string name="support_developer">Styðja höfundinn</string>
     <string name="license">Leyfi</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Aðgerð flýtileiðarinnar er ekki lengur studd.</string>
     <string name="shortcut_save_changes_before_using">Vinsamlegast vistaðu breytingarnar á fjarstýringunni áður en þú notar flýtileiðir.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Forrit læst</string>
+    <string name="unlock">Aflæsa</string>
+    <string name="authentication_not_configured">Lífkennaauðkenning er ekki tiltæk á þessu tæki</string>
+    <string name="authentication_mode_unavailable">Auðkenningarhamurinn %s er ekki í boði á tækinu þínu.</string>
+    <string name="authentication_request_title">Aflæsa SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Auðkenning er ekki skráð</string>
+    <string name="biometric_error_no_hardware">Auðkenningarvélbúnaður er ekki til staðar</string>
+
     <!-- Share -->
     <string name="sharing">Deiling</string>
     <string name="share_target_enabled">Virkja deilimarkmið</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Nota skipunina skrifa texta</string>
     <string name="custom_share_command">Sérsniðin deiliskipun</string>
     <string name="share_command_placeholder">%s verður skipt út fyrir deilda textann</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Velja fyrirsögn</string>
+    <string name="select_paragraph">Velja málsgrein</string>
+    <string name="select_block">Velja blokk</string>
+    <string name="select_quote">Velja tilvitnun</string>
+    <string name="select_list">Velja lista</string>
+    <string name="select_list_item">Velja listaatriði</string>
+    <string name="select_table_cell">Velja töflureit</string>
+    <string name="select_table_row">Velja töfluröð</string>
+    <string name="select_full_table">Velja alla töfluna</string>
 
 </resources>

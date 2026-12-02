@@ -8,7 +8,9 @@
     <string name="close">ปิด</string>
     <string name="error">ข้อผิดพลาด</string>
     <string name="error_format">ข้อผิดพลาด: %s</string>
+    <string name="error_code_format">รหัสข้อผิดพลาด: %d</string>
     <string name="copy">คัดลอก</string>
+    <string name="copied">คัดลอกแล้ว</string>
     <string name="share">แชร์</string>
     <string name="edit">แก้ไข</string>
     <string name="delete">ลบ</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">ชื่อ (ไม่บังคับ)</string>
     <string name="loading">กำลังโหลด…</string>
     <string name="update">อัปเดต</string>
+    <string name="merge">ผสาน</string>
     <string name="duplicate">ทำสำเนา</string>
     <string name="replace">แทนที่</string>
+    <string name="cont">ดำเนินการต่อ</string>
     <string name="permission_denied">การเข้าถึงถูกปฏิเสธ</string>
     <string name="reset">รีเซ็ต</string>
     <string name="reset_to_default">รีเซ็ตเป็นค่าเริ่มต้น</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ไม่พบผลลัพธ์</string>
     <string name="search_match_position">ผลลัพธ์ %1$d จาก %2$d</string>
     <string name="search_next_match">ผลลัพธ์ถัดไป</string>
+    <string name="retry">ลองอีกครั้ง</string>
+    <string name="check_for_updates">ตรวจสอบการอัปเดต</string>
 
     <!-- Hosts -->
     <string name="hosts_title">โฮสต์</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">ป้อนรหัสผ่านใหม่ หรือเว้นว่างเพื่อล้าง</string>
     <string name="optional_password_prompt">ไม่บังคับ หากไม่ระบุ ระบบจะถามภายหลัง</string>
     <string name="optional">ไม่บังคับ</string>
-    <string name="re_enter">ป้อนใหม่</string>
+    <string name="re_enter">ป้อนใหม่</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">เปลี่ยนหรือล้าง</string>
     <string name="unsaved_changes_title">การเปลี่ยนแปลงที่ยังไม่ได้บันทึก</string>
     <string name="unsaved_changes_text">ต้องการบันทึกโฮสต์ก่อนออกหรือไม่?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">เลือกโฮสต์</string>
     <string name="no_hosts_found">ไม่พบโฮสต์</string>
+    <string name="discover_local_ssh_server">ค้นหาเซิร์ฟเวอร์ SSH ในเครือข่ายภายใน</string>
+    <string name="discover_ssh_server">ค้นหาเซิร์ฟเวอร์ SSH</string>
+    <string name="ssh_discovery_requirements_text">เซิร์ฟเวอร์ต้องประกาศบริการ SSH ผ่าน mDNS/DNS-SD จึงจะแสดงในตัวเลือกได้\n\nบน Linux ให้ติดตั้งและตั้งค่า Avahi เพื่อประกาศ _ssh._tcp บนระบบอื่นให้ใช้ซอฟต์แวร์ค้นหาบริการที่เข้ากันได้กับ Bonjour</string>
+    <string name="choose_a_device">เลือกอุปกรณ์</string>
+    <string name="looking_for_devices">กำลังค้นหาอุปกรณ์…</string>
+    <string name="no_devices_found">ไม่พบอุปกรณ์</string>
+    <string name="bound_format">ผูกกับ %1$s แล้ว</string>
+    <string name="service_options">ตัวเลือกบริการ</string>
+    <string name="service_options_text">คุณสามารถรีเฟรชข้อมูลบริการหรือยกเลิกการผูกกับบริการได้</string>
+    <string name="unbind">ยกเลิกการผูก</string>
+    <string name="service_updated">อัปเดตบริการแล้ว</string>
+    <string name="no_change_detected">ไม่พบการเปลี่ยนแปลง</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">รีโมต</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">ลบคำสั่งแล้ว</string>
     <string name="repeat_command_while_pressed">ส่งคำสั่งซ้ำขณะกดปุ่มค้างไว้</string>
     <string name="long_press_command">คำสั่งเมื่อกดค้าง</string>
+    <string name="tap_long_press_tab">แตะ / กดค้าง</string>
+    <string name="press_release_tab">กด / ปล่อย</string>
+    <string name="press_release_mode_description">ใช้คำสั่งเหล่านี้เพื่อให้ทำงานหนึ่งอย่างเมื่อกดปุ่มลง และอีกอย่างเมื่อปล่อยปุ่ม</string>
+    <string name="press_command">คำสั่งเมื่อกด</string>
+    <string name="release_command">คำสั่งเมื่อปล่อย</string>
+    <string name="configure_physical_keys">ตั้งค่าปุ่มจริง</string>
+    <string name="physical_key_bindings_description">การผูกเหล่านี้จะทำงานเฉพาะในแท็บรีโมตเท่านั้น</string>
+    <string name="bind_physical_key">ผูกปุ่มจริง</string>
+    <string name="press_physical_key_now">กดปุ่มจริงตอนนี้…</string>
+    <string name="tap_bound_key_to_remove">แตะปุ่มที่ผูกไว้เพื่อลบ</string>
+    <string name="rebind_physical_key_title">ผูกปุ่มจริงใหม่หรือไม่?</string>
+    <string name="rebind_physical_key_message">ปุ่มนี้ถูกผูกกับ %1$s แล้ว ต้องการผูกใหม่ไปที่ %2$s แทนหรือไม่?</string>
+    <string name="rebind">ผูกใหม่</string>
+    <string name="command_is_not_a_tap_command">คำสั่งนี้ไม่ใช่คำสั่งแบบแตะ</string>
     <string name="key_title_format">ปุ่ม: %s</string>
     <string name="fullscreen">เต็มหน้าจอ</string>
     <string name="exit_fullscreen">ออกจากโหมดเต็มหน้าจอ</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">เรียกใช้คำสั่งในพื้นหลัง</string>
     <string name="shortcut_label">ป้ายชื่อชอร์ตคัต</string>
     <string name="connecting">กำลังเชื่อมต่อ…</string>
+    <string name="connected">เชื่อมต่อแล้ว</string>
+    <string name="disconnected">ตัดการเชื่อมต่อแล้ว</string>
     <string name="executing_command">กำลังเรียกใช้คำสั่ง…</string>
     <string name="executing_on">กำลังเรียกใช้บน %s</string>
     <string name="sharing_to">กำลังแชร์ไปยัง %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">เกิดข้อผิดพลาดในการอ่านระดับเสียง โปรดติดตั้ง pactl</string>
     <string name="volume_format">ระดับเสียง: %s</string>
     <string name="volume_muted_format">ระดับเสียง: %s (ปิดเสียง)</string>
+    <string name="allow_local_network_access">อนุญาตการเข้าถึงเครือข่ายภายใน</string>
+    <string name="local_network_access_permission_explanation">โฮสต์นี้อยู่ในเครือข่ายภายในของคุณ ตอนนี้ Android จะแสดงคำขออนุญาตว่าแอปนี้ควรได้รับอนุญาตให้เชื่อมต่อกับอุปกรณ์ในเครือข่ายภายในหรือไม่\n\nแตะ "Allow" เพื่อดำเนินการต่อ</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">ย้อนกลับ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ตรวจสอบคีย์โฮสต์อย่างเข้มงวด</string>
     <string name="allow_password_prompting">อนุญาตให้ถามรหัสผ่าน</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">คีย์ SSH</string>
     <string name="ssh_key">คีย์ SSH</string>
     <string name="add_ssh_key">เพิ่มคีย์ SSH</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">กำหนดเอง (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">แสดงการแจ้งเตือน</string>
+    <string name="reuse_shell_channel">ใช้ช่องเชลล์เดิมซ้ำ</string>
+    <string name="reuse_shell_channel_subtitle">ช่วยเพิ่มประสิทธิภาพ</string>
     <string name="keep_screen_on">เปิดหน้าจอค้างไว้</string>
+    <string name="show_when_locked">แสดงทับหน้าจอล็อก</string>
     <string name="security">ความปลอดภัย</string>
+    <string name="require_device_authentication">ต้องใช้การยืนยันตัวตนด้วยชีวมิติ</string>
+    <string name="require_device_authentication_subtitle">ต้องยืนยันด้วยชีวมิติทุกครั้งที่เปิดหรือกลับเข้าแอป</string>
+    <string name="open_settings">เปิดการตั้งค่า</string>
+    <string name="authentication_method">วิธีการยืนยันตัวตน</string>
+    <string name="authentication_method_biometric_preferred">ใช้ไบโอเมตริกซ์เป็นหลัก</string>
+    <string name="authentication_method_biometric_only">ไบโอเมตริกซ์เท่านั้น</string>
+    <string name="authentication_method_biometric_class3_only">ไบโอเมตริกซ์คลาส 3 (ระดับสูง) เท่านั้น</string>
+    <string name="authentication_method_device_credential_only">PIN/รูปแบบ/รหัสผ่านเท่านั้น</string>
+    <string name="lock_after">ล็อกหลังจาก</string>
+    <string name="lock_after_explanation">ระยะเวลาที่แอปอยู่เบื้องหลังได้ก่อนที่จะต้องยืนยันตัวตนอีกครั้ง</string>
+    <string name="immediately">ทันที</string>
+    <string name="never">ไม่เลย</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d วินาที</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d นาที</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ชั่วโมง</item>
+    </plurals>
     <string name="ssh_keys_subtitle">จัดการคีย์ SSH สำหรับการยืนยันตัวตน</string>
     <string name="known_hosts">โฮสต์ที่รู้จัก</string>
     <string name="known_hosts_subtitle">จัดการคีย์โฮสต์และใบรับรองที่เชื่อถือได้</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">สแกน QR code เพื่อนำเข้าใบรับรอง SSH</string>
     <string name="qr_code_content_description">QR Code</string>
     <string name="import_settings_title">นำเข้าการตั้งค่า</string>
-    <string name="import_settings_text">ในกรณีที่มีความขัดแย้งกับโฮสต์ที่มีอยู่ ต้องการอัปเดตหรือทำสำเนา?\n\nคุณยังสามารถเลือก แทนที่ ซึ่งจะลบโฮสต์ที่มีอยู่ทั้งหมดได้</string>
+    <string name="import_settings_merge_explanation">การผสานจะอัปเดตโฮสต์ที่ตรงกันตาม ID ภายใน โฮสต์ที่นำเข้าอื่นทั้งหมดจะถูกเพิ่มเป็นโฮสต์ใหม่</string>
+    <string name="import_settings_no_hosts_text">การนำเข้านี้ไม่มีโฮสต์ จะนำเข้าเฉพาะการตั้งค่าและข้อมูลอื่นที่ไม่ใช่โฮสต์เท่านั้น</string>
+    <string name="import_settings_no_conflicts_text">ไม่มีโฮสต์ใดในนี้ที่ตรงกับโฮสต์ที่มีอยู่ของคุณ</string>
+    <string name="import_settings_replace_text">คุณสามารถเลือก แทนที่ เพื่อลบโฮสต์ที่มีอยู่ทั้งหมดก่อนนำเข้าได้</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">การนำเข้านี้มี %d โฮสต์</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">คุณมีโฮสต์เหล่านี้อยู่แล้ว %d รายการ</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">นำเข้าโฮสต์ %d รายการสำเร็จ</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">เกี่ยวกับ SSH Remote</string>
     <string name="app_version">เวอร์ชันแอป</string>
     <string name="author">ผู้พัฒนา</string>
-    <string name="author_name">พัฒนาโดย Stefan Sundin</string>
+    <string name="author_name">พัฒนาโดย Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">บริจาค</string>
     <string name="support_developer">สนับสนุนนักพัฒนา</string>
     <string name="license">ใบอนุญาต</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">การทำงานของชอร์ตคัตนี้ไม่รองรับอีกต่อไป</string>
     <string name="shortcut_save_changes_before_using">โปรดบันทึกการเปลี่ยนแปลงของรีโมตคอนโทรลก่อนใช้ชอร์ตคัต</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">แอปถูกล็อก</string>
+    <string name="unlock">ปลดล็อก</string>
+    <string name="authentication_not_configured">การยืนยันตัวตนด้วยชีวมิติไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
+    <string name="authentication_mode_unavailable">โหมดการยืนยันตัวตน %s ไม่พร้อมใช้งานบนอุปกรณ์ของคุณ</string>
+    <string name="authentication_request_title">ปลดล็อก SSH Remote</string>
+    <string name="biometric_error_none_enrolled">ยังไม่ได้ลงทะเบียนตัวยืนยันตัวตน</string>
+    <string name="biometric_error_no_hardware">ไม่พบฮาร์ดแวร์ของตัวยืนยันตัวตน</string>
+
     <!-- Share -->
     <string name="sharing">การแชร์</string>
     <string name="share_target_enabled">เปิดใช้ปลายทางการแชร์</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">ใช้คำสั่งพิมพ์ข้อความของแป้นพิมพ์</string>
     <string name="custom_share_command">คำสั่งแชร์แบบกำหนดเอง</string>
     <string name="share_command_placeholder">%s จะถูกแทนที่ด้วยข้อความที่แชร์</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">เลือกหัวข้อ</string>
+    <string name="select_paragraph">เลือกย่อหน้า</string>
+    <string name="select_block">เลือกบล็อก</string>
+    <string name="select_quote">เลือกข้อความอ้างอิง</string>
+    <string name="select_list">เลือกรายการ</string>
+    <string name="select_list_item">เลือกรายการย่อย</string>
+    <string name="select_table_cell">เลือกเซลล์ตาราง</string>
+    <string name="select_table_row">เลือกแถวตาราง</string>
+    <string name="select_full_table">เลือกทั้งตาราง</string>
 
 </resources>

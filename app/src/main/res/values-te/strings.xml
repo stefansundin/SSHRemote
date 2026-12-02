@@ -8,7 +8,9 @@
     <string name="close">మూసివేయి</string>
     <string name="error">లోపం</string>
     <string name="error_format">లోపం: %s</string>
+    <string name="error_code_format">లోపం కోడ్: %d</string>
     <string name="copy">కాపీ చేయి</string>
+    <string name="copied">కాపీ అయింది</string>
     <string name="share">షేర్ చేయి</string>
     <string name="edit">సవరించు</string>
     <string name="delete">తొలగించు</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">పేరు (ఐచ్ఛికం)</string>
     <string name="loading">లోడ్ అవుతోంది…</string>
     <string name="update">అప్‌డేట్ చేయి</string>
+    <string name="merge">విలీనం చేయి</string>
     <string name="duplicate">నకలు చేయి</string>
     <string name="replace">మార్చివేయి</string>
+    <string name="cont">కొనసాగించు</string>
     <string name="permission_denied">అనుమతి నిరాకరించబడింది</string>
     <string name="reset">రీసెట్ చేయి</string>
     <string name="reset_to_default">డిఫాల్ట్‌కు రీసెట్ చేయి</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ఏ సరిపోలికలు కనబడలేదు</string>
     <string name="search_match_position">సరిపోలిక %1$d / %2$d</string>
     <string name="search_next_match">తదుపరి సరిపోలిక</string>
+    <string name="retry">మళ్లీ ప్రయత్నించు</string>
+    <string name="check_for_updates">అప్‌డేట్లను తనిఖీ చేయి</string>
 
     <!-- Hosts -->
     <string name="hosts_title">హోస్టులు</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">కొత్త పాస్‌వర్డ్ నమోదు చేయండి, లేదా తొలగించడానికి ఖాళీగా వదిలేయండి</string>
     <string name="optional_password_prompt">ఐచ్ఛికం, ఇవ్వకపోతే తరువాత అడగబడుతుంది</string>
     <string name="optional">ఐచ్ఛికం</string>
-    <string name="re_enter">మళ్లీ నమోదు చేయండి</string>
+    <string name="re_enter">మళ్లీ నమోదు చేయండి</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">మార్చు లేదా తుడిచేయి</string>
     <string name="unsaved_changes_title">సేవ్ చేయని మార్పులు</string>
     <string name="unsaved_changes_text">బయటకు వెళ్లే ముందు హోస్ట్‌ను సేవ్ చేయాలనుకుంటున్నారా?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ఒక హోస్ట్‌ను ఎంచుకోండి</string>
     <string name="no_hosts_found">ఏ హోస్టులు కనబడలేదు</string>
+    <string name="discover_local_ssh_server">లోకల్ SSH సర్వర్‌ను కనుగొను</string>
+    <string name="discover_ssh_server">SSH సర్వర్‌ను కనుగొను</string>
+    <string name="ssh_discovery_requirements_text">పికర్‌లో కనిపించాలంటే సర్వర్ mDNS/DNS-SD ద్వారా SSH సేవను ప్రకటించాలి.\n\nLinux లో _ssh._tcp ప్రకటించడానికి Avahi ను ఇన్‌స్టాల్ చేసి కాన్ఫిగర్ చేయండి. ఇతర వ్యవస్థల్లో Bonjour-సరిపడే సేవ అన్వేషణ సాఫ్ట్‌వేర్‌ను ఉపయోగించండి.</string>
+    <string name="choose_a_device">ఒక పరికరాన్ని ఎంచుకోండి</string>
+    <string name="looking_for_devices">పరికరాల కోసం చూస్తోంది…</string>
+    <string name="no_devices_found">పరికరాలు కనబడలేదు.</string>
+    <string name="bound_format">%1$s కు బంధించబడింది</string>
+    <string name="service_options">సేవ ఎంపికలు</string>
+    <string name="service_options_text">మీరు సేవ సమాచారం రిఫ్రెష్ చేయవచ్చు లేదా సేవ నుంచి బంధాన్ని తీసేయవచ్చు.</string>
+    <string name="unbind">బంధాన్ని తొలగించు</string>
+    <string name="service_updated">సేవ అప్‌డేట్ అయింది</string>
+    <string name="no_change_detected">మార్పు ఏదీ గుర్తించబడలేదు</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">రిమోట్</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">ఆదేశం తొలగించబడింది</string>
     <string name="repeat_command_while_pressed">బటన్ నొక్కి ఉంచినంతసేపూ ఆదేశాన్ని పునరావృతం చేయి</string>
     <string name="long_press_command">లాంగ్ ప్రెస్ ఆదేశం</string>
+    <string name="tap_long_press_tab">టాప్ / లాంగ్ ప్రెస్</string>
+    <string name="press_release_tab">ప్రెస్ / రిలీజ్</string>
+    <string name="press_release_mode_description">బటన్ నొక్కినప్పుడు ఒక చర్య, వదిలినప్పుడు మరో చర్య నడిచేలా ఈ ఆదేశాలను ఉపయోగించండి.</string>
+    <string name="press_command">ప్రెస్ ఆదేశం</string>
+    <string name="release_command">రిలీజ్ ఆదేశం</string>
+    <string name="configure_physical_keys">భౌతిక కీలు కాన్ఫిగర్ చేయి</string>
+    <string name="physical_key_bindings_description">ఈ బైండింగ్‌లు రిమోట్ ట్యాబ్‌లో మాత్రమే పనిచేస్తాయి.</string>
+    <string name="bind_physical_key">భౌతిక కీని బైండ్ చేయి</string>
+    <string name="press_physical_key_now">ఇప్పుడు ఒక భౌతిక కీని నొక్కండి…</string>
+    <string name="tap_bound_key_to_remove">తొలగించడానికి బైండ్ చేసిన కీపై టాప్ చేయండి.</string>
+    <string name="rebind_physical_key_title">భౌతిక కీని మళ్లీ బైండ్ చేయాలా?</string>
+    <string name="rebind_physical_key_message">ఈ కీ ఇప్పటికే %1$s కు బైండ్ అయింది. దాన్ని %2$s కు మళ్లీ బైండ్ చేయాలా?</string>
+    <string name="rebind">మళ్లీ బైండ్ చేయి</string>
+    <string name="command_is_not_a_tap_command">ఆదేశం టాప్ ఆదేశం కాదు.</string>
     <string name="key_title_format">కీ: %s</string>
     <string name="fullscreen">పూర్తి తెర</string>
     <string name="exit_fullscreen">పూర్తి తెరనుంచి నిష్క్రమించు</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">ఆదేశాన్ని నేపథ్యంలో నడపండి</string>
     <string name="shortcut_label">షార్ట్‌కట్ లేబుల్</string>
     <string name="connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="connected">కనెక్ట్ అయింది</string>
+    <string name="disconnected">డిస్‌కనెక్ట్ అయింది</string>
     <string name="executing_command">ఆదేశం అమలవుతోంది…</string>
     <string name="executing_on">%s పై అమలవుతోంది</string>
     <string name="sharing_to">%s కు షేర్ చేస్తోంది</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">వాల్యూమ్ చదవడంలో లోపం. దయచేసి pactl ను ఇన్‌స్టాల్ చేయండి.</string>
     <string name="volume_format">వాల్యూమ్: %s</string>
     <string name="volume_muted_format">వాల్యూమ్: %s (మ్యూట్ చేయబడింది)</string>
+    <string name="allow_local_network_access">లోకల్ నెట్‌వర్క్ యాక్సెస్‌ను అనుమతించు</string>
+    <string name="local_network_access_permission_explanation">ఈ హోస్ట్ మీ లోకల్ నెట్‌వర్క్‌లో ఉంది. ఇప్పుడు Android ఈ యాప్‌కు లోకల్ పరికరాలతో కనెక్షన్లు చేయడానికి అనుమతించాలా అని అనుమతి ప్రాంప్ట్ చూపిస్తుంది.\n\nకొనసాగడానికి "అనుమతించు" పై టాప్ చేయండి.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">వెనుకకు</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">కఠినమైన హోస్ట్ కీ తనిఖీ</string>
     <string name="allow_password_prompting">పాస్‌వర్డ్ అడగడాన్ని అనుమతించు</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH కీలు</string>
     <string name="ssh_key">SSH కీ</string>
     <string name="add_ssh_key">SSH కీని చేర్చు</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">అనుకూలం (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">నోటిఫికేషన్ చూపు</string>
+    <string name="reuse_shell_channel">షెల్ ఛానల్‌ను మళ్లీ ఉపయోగించు</string>
+    <string name="reuse_shell_channel_subtitle">పనితీరును మెరుగుపరుస్తుంది</string>
     <string name="keep_screen_on">స్క్రీన్ ఆన్‌గా ఉంచు</string>
+    <string name="show_when_locked">లాక్ స్క్రీన్ పై చూపు</string>
     <string name="security">భద్రత</string>
+    <string name="require_device_authentication">బయోమెట్రిక్ ధృవీకరణను తప్పనిసరి చేయి</string>
+    <string name="require_device_authentication_subtitle">యాప్ తెరిచినప్పుడో లేదా తిరిగి వచ్చినప్పుడో ప్రతిసారి బయోమెట్రిక్స్ కోరండి</string>
+    <string name="open_settings">సెట్టింగ్‌లను తెరవండి</string>
+    <string name="authentication_method">ప్రమాణీకరణ పద్ధతి</string>
+    <string name="authentication_method_biometric_preferred">బయోమెట్రిక్ ప్రాధాన్యత</string>
+    <string name="authentication_method_biometric_only">బయోమెట్రిక్ మాత్రమే</string>
+    <string name="authentication_method_biometric_class3_only">బయోమెట్రిక్ క్లాస్ 3 (బలమైన) మాత్రమే</string>
+    <string name="authentication_method_device_credential_only">PIN/ప్యాటర్న్/పాస్‌వర్డ్ మాత్రమే</string>
+    <string name="lock_after">దీనికన్నా తర్వాత లాక్ చేయి</string>
+    <string name="lock_after_explanation">మళ్లీ ప్రమాణీకరణ అవసరమయ్యే ముందు యాప్ ఎంతసేపు బ్యాక్‌గ్రౌండ్‌లో ఉండవచ్చు.</string>
+    <string name="immediately">తక్షణమే</string>
+    <string name="never">ఎప్పుడూ కాదు</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d సెకను</item>
+        <item quantity="other">%d సెకన్లు</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d నిమిషం</item>
+        <item quantity="other">%d నిమిషాలు</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d గంట</item>
+        <item quantity="other">%d గంటలు</item>
+    </plurals>
     <string name="ssh_keys_subtitle">ప్రామాణీకరణ కోసం SSH కీలను నిర్వహించండి</string>
     <string name="known_hosts">తెలిసిన హోస్టులు</string>
     <string name="known_hosts_subtitle">నమ్మకమైన హోస్ట్ కీలు మరియు సర్టిఫికేట్‌లను నిర్వహించండి</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH సర్టిఫికేట్‌ను దిగుమతి చేయడానికి QR కోడ్‌ను స్కాన్ చేయండి</string>
     <string name="qr_code_content_description">QR కోడ్</string>
     <string name="import_settings_title">సెట్టింగ్‌లను దిగుమతి చేయి</string>
-    <string name="import_settings_text">ఉన్న హోస్టులతో విరుద్ధతలు ఉంటే, మీరు అప్‌డేట్ చేయాలనుకుంటున్నారా లేదా నకలు చేయాలనుకుంటున్నారా?\n\nమీరు Replace ను కూడా ఎంచుకోవచ్చు, ఇది ఇప్పటికే ఉన్న అన్ని హోస్టులను తొలగిస్తుంది.</string>
+    <string name="import_settings_merge_explanation">విలీనం, అంతర్గత ID ద్వారా సరిపోయే హోస్టులను అప్‌డేట్ చేస్తుంది. మిగతా దిగుమతి చేసిన హోస్టులన్నీ కొత్త హోస్టులుగా జోడించబడతాయి.</string>
+    <string name="import_settings_no_hosts_text">ఈ దిగుమతిలో హోస్టులు లేవు. కేవలం సెట్టింగ్‌లు మరియు ఇతర హోస్ట్ కాని డేటానే దిగుమతి చేయబడుతుంది.</string>
+    <string name="import_settings_no_conflicts_text">ఈ హోస్టుల్లో ఏదీ మీ ఉన్న హోస్టులతో సరిపోలడం లేదు.</string>
+    <string name="import_settings_replace_text">దిగుమతి చేసే ముందు ఉన్న అన్ని హోస్టులను తొలగించడానికి Replace ను ఎంచుకోవచ్చు.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">ఈ దిగుమతిలో %d హోస్ట్ ఉంది.</item>
+        <item quantity="other">ఈ దిగుమతిలో %d హోస్టులు ఉన్నాయి.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">ఇవాటిలో %d హోస్ట్ మీకు ఇప్పటికే ఉంది.</item>
+        <item quantity="other">ఇవాటిలో %d హోస్టులు మీకు ఇప్పటికే ఉన్నాయి.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d హోస్ట్ విజయవంతంగా దిగుమతి చేయబడింది.</item>
         <item quantity="other">%d హోస్టులు విజయవంతంగా దిగుమతి చేయబడ్డాయి.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote గురించి</string>
     <string name="app_version">యాప్ వెర్షన్</string>
     <string name="author">రచయిత</string>
-    <string name="author_name">స్టెఫాన్ సండిన్ అభివృద్ధి చేశారు</string>
+    <string name="author_name">స్టెఫాన్ సండిన్ అభివృద్ధి చేశారు</string> <!-- only translate my name if it makes sense -->
     <string name="donate">విరాళం ఇవ్వండి</string>
     <string name="support_developer">డెవలపర్‌కు మద్దతు ఇవ్వండి</string>
     <string name="license">లైసెన్స్</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">షార్ట్‌కట్ చర్యకు ఇక మద్దతు లేదు.</string>
     <string name="shortcut_save_changes_before_using">షార్ట్‌కట్‌లను ఉపయోగించే ముందు దయచేసి మీ రిమోట్ నియంత్రణ మార్పులను సేవ్ చేయండి.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">యాప్ లాక్ చేయబడింది</string>
+    <string name="unlock">అన్‌లాక్ చేయండి</string>
+    <string name="authentication_not_configured">ఈ పరికరంలో బయోమెట్రిక్ ధృవీకరణ అందుబాటులో లేదు</string>
+    <string name="authentication_mode_unavailable">ప్రమాణీకరణ మోడ్ %s మీ పరికరంలో అందుబాటులో లేదు.</string>
+    <string name="authentication_request_title">SSH Remote ను అన్‌లాక్ చేయండి</string>
+    <string name="biometric_error_none_enrolled">ప్రమాణీకరణ సాధనం నమోదు కాలేదు</string>
+    <string name="biometric_error_no_hardware">ప్రమాణీకరణ సాధన హార్డ్‌వేర్ లేదు</string>
+
     <!-- Share -->
     <string name="sharing">షేరింగ్</string>
     <string name="share_target_enabled">షేర్ లక్ష్యాన్ని ప్రారంభించు</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">కీబోర్డ్ టైప్ ఆదేశాన్ని ఉపయోగించు</string>
     <string name="custom_share_command">అనుకూల షేర్ ఆదేశం</string>
     <string name="share_command_placeholder">షేర్ చేసిన పాఠ్యంతో %s మార్పు చేయబడుతుంది</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">శీర్షికను ఎంచుకోండి</string>
+    <string name="select_paragraph">పేరాను ఎంచుకోండి</string>
+    <string name="select_block">బ్లాక్‌ను ఎంచుకోండి</string>
+    <string name="select_quote">ఉద్దరణను ఎంచుకోండి</string>
+    <string name="select_list">జాబితాను ఎంచుకోండి</string>
+    <string name="select_list_item">జాబితా అంశాన్ని ఎంచుకోండి</string>
+    <string name="select_table_cell">పట్టిక సెల్‌ను ఎంచుకోండి</string>
+    <string name="select_table_row">పట్టిక వరుసను ఎంచుకోండి</string>
+    <string name="select_full_table">పూర్తి పట్టికను ఎంచుకోండి</string>
 
 </resources>

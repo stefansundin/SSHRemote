@@ -8,7 +8,9 @@
     <string name="close">Sulje</string>
     <string name="error">Virhe</string>
     <string name="error_format">Virhe: %s</string>
+    <string name="error_code_format">Virhekoodi: %d</string>
     <string name="copy">Kopioi</string>
+    <string name="copied">Kopioitu</string>
     <string name="share">Jaa</string>
     <string name="edit">Muokkaa</string>
     <string name="delete">Poista</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nimi (valinnainen)</string>
     <string name="loading">Ladataan…</string>
     <string name="update">Päivitä</string>
+    <string name="merge">Yhdistä</string>
     <string name="duplicate">Kopioi</string>
     <string name="replace">Korvaa</string>
+    <string name="cont">Jatka</string>
     <string name="permission_denied">Käyttö estetty</string>
     <string name="reset">Palauta</string>
     <string name="reset_to_default">Palauta oletusasetuksiin</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Ei osumia</string>
     <string name="search_match_position">Osuman %1$d / %2$d</string>
     <string name="search_next_match">Seuraava osuma</string>
+    <string name="retry">Yritä uudelleen</string>
+    <string name="check_for_updates">Tarkista päivitykset</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Isännät</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Syötä uusi salasana tai jätä tyhjäksi poistaaksesi sen</string>
     <string name="optional_password_prompt">Valinnainen, kysytään tarvittaessa, jos sitä ei anneta</string>
     <string name="optional">Valinnainen</string>
-    <string name="re_enter">Syötä uudelleen</string>
+    <string name="re_enter">Syötä uudelleen</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Vaihda tai tyhjennä</string>
     <string name="unsaved_changes_title">Tallentamattomia muutoksia</string>
     <string name="unsaved_changes_text">Haluatko tallentaa isännän ennen poistumista?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Valitse isäntä</string>
     <string name="no_hosts_found">Isäntiä ei löytynyt</string>
+    <string name="discover_local_ssh_server">Etsi paikallinen SSH-palvelin</string>
+    <string name="discover_ssh_server">Etsi SSH-palvelin</string>
+    <string name="ssh_discovery_requirements_text">Palvelimen on ilmoitettava SSH-palvelu mDNS/DNS-SD:n kautta, jotta se näkyy valitsimessa.\n\nLinuxissa asenna ja määritä Avahi ilmoittamaan _ssh._tcp. Muissa järjestelmissä käytä vastaavaa Bonjour-yhteensopivaa palvelunetsintäohjelmistoa.</string>
+    <string name="choose_a_device">Valitse laite</string>
+    <string name="looking_for_devices">Etsitään laitteita…</string>
+    <string name="no_devices_found">Laitteita ei löytynyt.</string>
+    <string name="bound_format">Sidottu kohteeseen %1$s</string>
+    <string name="service_options">Palvelun asetukset</string>
+    <string name="service_options_text">Voit päivittää palvelutiedot tai purkaa sidonnan palvelusta.</string>
+    <string name="unbind">Poista sidonta</string>
+    <string name="service_updated">Palvelu päivitetty</string>
+    <string name="no_change_detected">Muutoksia ei havaittu</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Kaukosäädin</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komento poistettu</string>
     <string name="repeat_command_while_pressed">Toista komentoa painikkeen ollessa painettuna</string>
     <string name="long_press_command">Pitkän painalluksen komento</string>
+    <string name="tap_long_press_tab">Napautus / pitkä painallus</string>
+    <string name="press_release_tab">Paina / vapauta</string>
+    <string name="press_release_mode_description">Näillä komennoilla voit suorittaa yhden toiminnon, kun painike painetaan alas, ja toisen, kun se vapautetaan.</string>
+    <string name="press_command">Painalluskomento</string>
+    <string name="release_command">Vapautuskomento</string>
+    <string name="configure_physical_keys">Määritä fyysiset näppäimet</string>
+    <string name="physical_key_bindings_description">Nämä sidonnat ovat aktiivisia vain Kaukosäädin-välilehdellä.</string>
+    <string name="bind_physical_key">Sido fyysinen näppäin</string>
+    <string name="press_physical_key_now">Paina fyysistä näppäintä nyt…</string>
+    <string name="tap_bound_key_to_remove">Napauta sidottua näppäintä poistaaksesi sen.</string>
+    <string name="rebind_physical_key_title">Sidotaanko fyysinen näppäin uudelleen?</string>
+    <string name="rebind_physical_key_message">Tämä näppäin on jo sidottu komentoon %1$s. Sidotaanko se sen sijaan komentoon %2$s?</string>
+    <string name="rebind">Sido uudelleen</string>
+    <string name="command_is_not_a_tap_command">Komento ei ole napautuskomento.</string>
     <string name="key_title_format">Näppäin: %s</string>
     <string name="fullscreen">Koko näyttö</string>
     <string name="exit_fullscreen">Poistu koko näytöstä</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Suorita komento taustalla</string>
     <string name="shortcut_label">Pikakuvakkeen nimi</string>
     <string name="connecting">Yhdistetään…</string>
+    <string name="connected">Yhdistetty</string>
+    <string name="disconnected">Yhteys katkaistu</string>
     <string name="executing_command">Suoritetaan komentoa…</string>
     <string name="executing_on">Suoritetaan kohteessa %s</string>
     <string name="sharing_to">Jaetaan kohteeseen %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Virhe luettaessa äänenvoimakkuutta. Asenna pactl.</string>
     <string name="volume_format">Äänenvoimakkuus: %s</string>
     <string name="volume_muted_format">Äänenvoimakkuus: %s (mykistetty)</string>
+    <string name="allow_local_network_access">Salli paikallisverkon käyttö</string>
+    <string name="local_network_access_permission_explanation">Tämä isäntä on paikallisverkossasi. Android näyttää nyt käyttöoikeuspyynnön, jossa kysytään, saako tämä sovellus muodostaa yhteyden paikallisiin laitteisiin.\n\nNapauta \"Salli\" jatkaaksesi.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Takaisin</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Tiukka isäntäavaimen tarkistus</string>
     <string name="allow_password_prompting">Salli salasanan kysyminen</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-avaimet</string>
     <string name="ssh_key">SSH-avain</string>
     <string name="add_ssh_key">Lisää SSH-avain</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Mukautettu (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Näytä ilmoitus</string>
+    <string name="reuse_shell_channel">Käytä shell-kanavaa uudelleen</string>
+    <string name="reuse_shell_channel_subtitle">Parantaa suorituskykyä</string>
     <string name="keep_screen_on">Pidä näyttö päällä</string>
+    <string name="show_when_locked">Näytä lukitusnäytön päällä</string>
     <string name="security">Tietoturva</string>
+    <string name="require_device_authentication">Vaadi biometrinen todennus</string>
+    <string name="require_device_authentication_subtitle">Vaadi biometria aina, kun sovellus avataan tai siihen palataan</string>
+    <string name="open_settings">Avaa asetukset</string>
+    <string name="authentication_method">Tunnistautumistapa</string>
+    <string name="authentication_method_biometric_preferred">Ensisijaisesti biometrinen</string>
+    <string name="authentication_method_biometric_only">Vain biometrinen</string>
+    <string name="authentication_method_biometric_class3_only">Vain biometrinen luokka 3 (vahva)</string>
+    <string name="authentication_method_device_credential_only">Vain PIN-koodi/kuvio/salasana</string>
+    <string name="lock_after">Lukitse viiveellä</string>
+    <string name="lock_after_explanation">Kuinka kauan sovellus voi olla taustalla, ennen kuin tunnistautuminen vaaditaan uudelleen.</string>
+    <string name="immediately">Heti</string>
+    <string name="never">Ei koskaan</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekunti</item>
+        <item quantity="other">%d sekuntia</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuutti</item>
+        <item quantity="other">%d minuuttia</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d tunti</item>
+        <item quantity="other">%d tuntia</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Hallitse SSH-avaimia todennusta varten</string>
     <string name="known_hosts">Tunnetut isännät</string>
     <string name="known_hosts_subtitle">Hallitse luotettuja isäntäavaimia ja varmenteita</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skannaa QR-koodi tuodaksesi SSH-varmenteen</string>
     <string name="qr_code_content_description">QR-koodi</string>
     <string name="import_settings_title">Tuo asetukset</string>
-    <string name="import_settings_text">Jos tuoduissa tiedoissa on ristiriitoja olemassa olevien isäntien kanssa, haluatko päivittää vai monistaa ne?\n\nVoit myös valita Korvaa, jolloin kaikki olemassa olevat isännät poistetaan.</string>
+    <string name="import_settings_merge_explanation">Yhdistäminen päivittää isännät, jotka vastaavat toisiaan sisäisen tunnisteen perusteella. Kaikki muut tuodut isännät lisätään uusina isäntinä.</string>
+    <string name="import_settings_no_hosts_text">Tämä tuonti ei sisällä isäntiä. Vain asetukset ja muut kuin isäntiin liittyvät tiedot tuodaan.</string>
+    <string name="import_settings_no_conflicts_text">Yksikään näistä isännistä ei vastaa nykyisiä isäntiäsi.</string>
+    <string name="import_settings_replace_text">Voit valita Korvaa poistaaksesi kaikki nykyiset isännät ennen tuontia.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Tämä tuonti sisältää %d isännän.</item>
+        <item quantity="other">Tämä tuonti sisältää %d isäntää.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Sinulla on jo %d näistä isännistä.</item>
+        <item quantity="other">Sinulla on jo %d näistä isännistä.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d isäntä tuotiin onnistuneesti.</item>
         <item quantity="other">%d isäntää tuotiin onnistuneesti.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Tietoja SSH Remotesta</string>
     <string name="app_version">Sovelluksen versio</string>
     <string name="author">Tekijä</string>
-    <string name="author_name">Kehittäjä Stefan Sundin</string>
+    <string name="author_name">Kehittäjä Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Lahjoita</string>
     <string name="support_developer">Tue kehittäjää</string>
     <string name="license">Lisenssi</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Pikakuvakkeen toimintoa ei enää tueta.</string>
     <string name="shortcut_save_changes_before_using">Tallenna kaukosäätimen muutokset ennen pikakuvakkeiden käyttöä.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Sovellus lukittu</string>
+    <string name="unlock">Avaa lukitus</string>
+    <string name="authentication_not_configured">Biometrinen todennus ei ole käytettävissä tällä laitteella</string>
+    <string name="authentication_mode_unavailable">Tunnistautumistapa %s ei ole käytettävissä laitteellasi.</string>
+    <string name="authentication_request_title">Avaa SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Tunnistinta ei ole otettu käyttöön</string>
+    <string name="biometric_error_no_hardware">Tunnistimen laitteistoa ei ole</string>
+
     <!-- Share -->
     <string name="sharing">Jakaminen</string>
     <string name="share_target_enabled">Ota jakokohde käyttöön</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Käytä näppäimistön kirjoituskomentoa</string>
     <string name="custom_share_command">Mukautettu jakokomento</string>
     <string name="share_command_placeholder">%s korvataan jaetulla tekstillä</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Valitse otsikko</string>
+    <string name="select_paragraph">Valitse kappale</string>
+    <string name="select_block">Valitse lohko</string>
+    <string name="select_quote">Valitse lainaus</string>
+    <string name="select_list">Valitse lista</string>
+    <string name="select_list_item">Valitse listan kohde</string>
+    <string name="select_table_cell">Valitse taulukon solu</string>
+    <string name="select_table_row">Valitse taulukon rivi</string>
+    <string name="select_full_table">Valitse koko taulukko</string>
 
 </resources>

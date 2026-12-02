@@ -8,7 +8,9 @@
     <string name="close">Закрити</string>
     <string name="error">Помилка</string>
     <string name="error_format">Помилка: %s</string>
+    <string name="error_code_format">Код помилки: %d</string>
     <string name="copy">Копіювати</string>
+    <string name="copied">Скопійовано</string>
     <string name="share">Поділитися</string>
     <string name="edit">Редагувати</string>
     <string name="delete">Видалити</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Назва (необов’язково)</string>
     <string name="loading">Завантаження…</string>
     <string name="update">Оновити</string>
+    <string name="merge">Обʼєднати</string>
     <string name="duplicate">Дублювати</string>
     <string name="replace">Замінити</string>
+    <string name="cont">Продовжити</string>
     <string name="permission_denied">Доступ заборонено</string>
     <string name="reset">Скинути</string>
     <string name="reset_to_default">Скинути до типових значень</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Збігів не знайдено</string>
     <string name="search_match_position">Збіг %1$d із %2$d</string>
     <string name="search_next_match">Наступний збіг</string>
+    <string name="retry">Спробувати знову</string>
+    <string name="check_for_updates">Перевірити оновлення</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Хости</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Введіть новий пароль або залиште поле порожнім, щоб очистити його</string>
     <string name="optional_password_prompt">Необов’язково; якщо не вказано, пароль буде запитано</string>
     <string name="optional">Необов’язково</string>
-    <string name="re_enter">Ввести знову</string>
+    <string name="re_enter">Ввести знову</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Змінити або очистити</string>
     <string name="unsaved_changes_title">Незбережені зміни</string>
     <string name="unsaved_changes_text">Бажаєте зберегти хост перед виходом?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s — %2$s</string>
     <string name="select_host">Виберіть хост</string>
     <string name="no_hosts_found">Хостів не знайдено</string>
+    <string name="discover_local_ssh_server">Знайти локальний SSH-сервер</string>
+    <string name="discover_ssh_server">Знайти SSH-сервер</string>
+    <string name="ssh_discovery_requirements_text">Щоб зʼявитися в списку вибору, сервер має оголошувати службу SSH через mDNS/DNS-SD.\n\nУ Linux встановіть і налаштуйте Avahi, щоб анонсувати _ssh._tcp. В інших системах використовуйте аналогічне ПЗ виявлення служб, сумісне з Bonjour.</string>
+    <string name="choose_a_device">Виберіть пристрій</string>
+    <string name="looking_for_devices">Пошук пристроїв…</string>
+    <string name="no_devices_found">Пристроїв не знайдено.</string>
+    <string name="bound_format">Привʼязано до %1$s</string>
+    <string name="service_options">Параметри служби</string>
+    <string name="service_options_text">Ви можете оновити інформацію про службу або скасувати привʼязку до служби.</string>
+    <string name="unbind">Відвʼязати</string>
+    <string name="service_updated">Службу оновлено</string>
+    <string name="no_change_detected">Змін не виявлено</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Пульт</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Команду видалено</string>
     <string name="repeat_command_while_pressed">Повторювати команду, доки кнопка натиснута</string>
     <string name="long_press_command">Команда для довгого натискання</string>
+    <string name="tap_long_press_tab">Дотик / довге натискання</string>
+    <string name="press_release_tab">Натискання / відпускання</string>
+    <string name="press_release_mode_description">Використовуйте ці команди, щоб виконувати одну дію під час натискання кнопки, а іншу — під час відпускання.</string>
+    <string name="press_command">Команда натискання</string>
+    <string name="release_command">Команда відпускання</string>
+    <string name="configure_physical_keys">Налаштувати фізичні клавіші</string>
+    <string name="physical_key_bindings_description">Ці привʼязки активні лише на вкладці «Пульт».</string>
+    <string name="bind_physical_key">Привʼязати фізичну клавішу</string>
+    <string name="press_physical_key_now">Натисніть фізичну клавішу зараз…</string>
+    <string name="tap_bound_key_to_remove">Торкніться привʼязаної клавіші, щоб видалити її.</string>
+    <string name="rebind_physical_key_title">Перепривʼязати фізичну клавішу?</string>
+    <string name="rebind_physical_key_message">Цю клавішу вже привʼязано до %1$s. Перепривʼязати її до %2$s?</string>
+    <string name="rebind">Перепривʼязати</string>
+    <string name="command_is_not_a_tap_command">Команда не є командою дотику.</string>
     <string name="key_title_format">Клавіша: %s</string>
     <string name="fullscreen">На весь екран</string>
     <string name="exit_fullscreen">Вийти з повноекранного режиму</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Виконувати команду у фоновому режимі</string>
     <string name="shortcut_label">Мітка ярлика</string>
     <string name="connecting">Підключення…</string>
+    <string name="connected">Підключено</string>
+    <string name="disconnected">Відключено</string>
     <string name="executing_command">Виконання команди…</string>
     <string name="executing_on">Виконується на %s</string>
     <string name="sharing_to">Надсилання до %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Помилка читання гучності. Будь ласка, встановіть pactl.</string>
     <string name="volume_format">Гучність: %s</string>
     <string name="volume_muted_format">Гучність: %s (вимкнено)</string>
+    <string name="allow_local_network_access">Дозволити доступ до локальної мережі</string>
+    <string name="local_network_access_permission_explanation">Цей хост перебуває у вашій локальній мережі. Android зараз покаже запит дозволу, чи дозволити цьому застосунку підключатися до локальних пристроїв.\n\nНатисніть "Дозволити", щоб продовжити.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Назад</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Сувора перевірка ключа хоста</string>
     <string name="allow_password_prompting">Дозволити запит пароля</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-ключі</string>
     <string name="ssh_key">SSH-ключ</string>
     <string name="add_ssh_key">Додати SSH-ключ</string>
@@ -275,8 +312,41 @@
     <string name="haptic_custom">Власна (%d мс)</string>
     <string name="milliseconds_abbreviation">мс</string>
     <string name="show_notification">Показувати сповіщення</string>
+    <string name="reuse_shell_channel">Повторно використовувати shell-канал</string>
+    <string name="reuse_shell_channel_subtitle">Покращує продуктивність</string>
     <string name="keep_screen_on">Не вимикати екран</string>
+    <string name="show_when_locked">Показувати поверх екрана блокування</string>
     <string name="security">Безпека</string>
+    <string name="require_device_authentication">Вимагати біометричну автентифікацію</string>
+    <string name="require_device_authentication_subtitle">Вимагати біометрію щоразу під час відкриття або повернення до застосунку</string>
+    <string name="open_settings">Відкрити налаштування</string>
+    <string name="authentication_method">Метод автентифікації</string>
+    <string name="authentication_method_biometric_preferred">Біометрія бажана</string>
+    <string name="authentication_method_biometric_only">Лише біометрія</string>
+    <string name="authentication_method_biometric_class3_only">Лише біометрія класу 3 (надійна)</string>
+    <string name="authentication_method_device_credential_only">Лише PIN-код/ключ/пароль</string>
+    <string name="lock_after">Блокувати через</string>
+    <string name="lock_after_explanation">Як довго застосунок може бути у фоновому режимі, перш ніж знову знадобиться автентифікація.</string>
+    <string name="immediately">Негайно</string>
+    <string name="never">Ніколи</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунди</item>
+        <item quantity="many">%d секунд</item>
+        <item quantity="other">%d секунди</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d хвилина</item>
+        <item quantity="few">%d хвилини</item>
+        <item quantity="many">%d хвилин</item>
+        <item quantity="other">%d хвилини</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d година</item>
+        <item quantity="few">%d години</item>
+        <item quantity="many">%d годин</item>
+        <item quantity="other">%d години</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Керування SSH-ключами для автентифікації</string>
     <string name="known_hosts">Відомі хости</string>
     <string name="known_hosts_subtitle">Керування довіреними ключами хостів і сертифікатами</string>
@@ -337,7 +407,22 @@
     <string name="scan_qr_code_certificate_prompt">Відскануйте QR-код, щоб імпортувати SSH-сертифікат</string>
     <string name="qr_code_content_description">QR-код</string>
     <string name="import_settings_title">Імпорт налаштувань</string>
-    <string name="import_settings_text">У разі конфліктів з наявними хостами бажаєте оновити чи дублювати?\n\nТакож можна вибрати «Замінити», щоб видалити всі наявні хости.</string>
+    <string name="import_settings_merge_explanation">Обʼєднання оновлює хости, що збігаються за внутрішнім ID. Усі інші імпортовані хости буде додано як нові.</string>
+    <string name="import_settings_no_hosts_text">Цей імпорт не містить жодного хоста. Буде імпортовано лише налаштування та інші дані, не повʼязані з хостами.</string>
+    <string name="import_settings_no_conflicts_text">Жоден із цих хостів не збігається з вашими наявними хостами.</string>
+    <string name="import_settings_replace_text">Ви можете вибрати «Замінити», щоб видалити всі наявні хости перед імпортом.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Цей імпорт містить %d хост.</item>
+        <item quantity="few">Цей імпорт містить %d хости.</item>
+        <item quantity="many">Цей імпорт містить %d хостів.</item>
+        <item quantity="other">Цей імпорт містить %d хоста.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">У вас уже є %d із цих хостів.</item>
+        <item quantity="few">У вас уже є %d із цих хостів.</item>
+        <item quantity="many">У вас уже є %d із цих хостів.</item>
+        <item quantity="other">У вас уже є %d із цих хостів.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Успішно імпортовано %d хост.</item>
         <item quantity="few">Успішно імпортовано %d хости.</item>
@@ -349,7 +434,7 @@
     <string name="about_app">Про SSH Remote</string>
     <string name="app_version">Версія застосунку</string>
     <string name="author">Автор</string>
-    <string name="author_name">Розроблено Stefan Sundin</string>
+    <string name="author_name">Розроблено Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Підтримати</string>
     <string name="support_developer">Підтримайте розробника</string>
     <string name="license">Ліцензія</string>
@@ -384,6 +469,15 @@
     <string name="shortcut_remote_control_key_not_found">Дію ярлика більше не підтримується.</string>
     <string name="shortcut_save_changes_before_using">Будь ласка, збережіть зміни пульта перед використанням ярликів.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Застосунок заблоковано</string>
+    <string name="unlock">Розблокувати</string>
+    <string name="authentication_not_configured">Біометрична автентифікація недоступна на цьому пристрої</string>
+    <string name="authentication_mode_unavailable">Режим автентифікації %s недоступний на вашому пристрої.</string>
+    <string name="authentication_request_title">Розблокуйте SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Автентифікатор не зареєстровано</string>
+    <string name="biometric_error_no_hardware">Апаратне забезпечення автентифікатора відсутнє</string>
+
     <!-- Share -->
     <string name="sharing">Надсилання</string>
     <string name="share_target_enabled">Увімкнути ціль надсилання</string>
@@ -397,5 +491,16 @@
     <string name="use_keyboard_type_command">Використовувати команду введення з клавіатури</string>
     <string name="custom_share_command">Власна команда надсилання</string>
     <string name="share_command_placeholder">%s буде замінено спільним текстом</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Вибрати заголовок</string>
+    <string name="select_paragraph">Вибрати абзац</string>
+    <string name="select_block">Вибрати блок</string>
+    <string name="select_quote">Вибрати цитату</string>
+    <string name="select_list">Вибрати список</string>
+    <string name="select_list_item">Вибрати елемент списку</string>
+    <string name="select_table_cell">Вибрати комірку таблиці</string>
+    <string name="select_table_row">Вибрати рядок таблиці</string>
+    <string name="select_full_table">Вибрати всю таблицю</string>
 
 </resources>

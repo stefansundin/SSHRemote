@@ -8,7 +8,9 @@
     <string name="close">වසන්න</string>
     <string name="error">දෝෂය</string>
     <string name="error_format">දෝෂය: %s</string>
+    <string name="error_code_format">දෝෂ කේතය: %d</string>
     <string name="copy">පිටපත් කරන්න</string>
+    <string name="copied">පිටපත් විය</string>
     <string name="share">බෙදාගන්න</string>
     <string name="edit">සංස්කරණය කරන්න</string>
     <string name="delete">මකන්න</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">නම (විකල්ප)</string>
     <string name="loading">පූරණය වෙමින්…</string>
     <string name="update">යාවත්කාලීන කරන්න</string>
+    <string name="merge">එකාබද්ධ කරන්න</string>
     <string name="duplicate">අනුපිටපත් කරන්න</string>
     <string name="replace">ප්‍රතිස්ථාපනය කරන්න</string>
+    <string name="cont">ඉදිරියට යන්න</string>
     <string name="permission_denied">අවසර ප්‍රතික්ෂේප විය</string>
     <string name="reset">යළි පිහිටුවන්න</string>
     <string name="reset_to_default">පෙරනිමියට යළි පිහිටුවන්න</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ගැලපීම් හමු නොවීය</string>
     <string name="search_match_position">ගැලපීම %1$d / %2$d</string>
     <string name="search_next_match">ඊළඟ ගැලපීම</string>
+    <string name="retry">නැවත උත්සාහ කරන්න</string>
+    <string name="check_for_updates">යාවත්කාලීන පරීක්ෂා කරන්න</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ධාරක</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">නව මුරපදයක් ඇතුළත් කරන්න, නැතහොත් ඉවත් කිරීමට හිස්ව තබන්න</string>
     <string name="optional_password_prompt">විකල්පය, ලබා නොදෙන ලද්දේ නම් එය ඇතුළත් කිරීමට ඔබෙන් අසනු ඇත</string>
     <string name="optional">විකල්ප</string>
-    <string name="re_enter">නැවත ඇතුළත් කරන්න</string>
+    <string name="re_enter">නැවත ඇතුළත් කරන්න</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">වෙනස් කරන්න හෝ හිස් කරන්න</string>
     <string name="unsaved_changes_title">සුරකි නොමැති වෙනස්කම්</string>
     <string name="unsaved_changes_text">පිටවීමට පෙර ධාරකය සුරැකීමට ඔබට අවශ්‍යද?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ධාරකයක් තෝරන්න</string>
     <string name="no_hosts_found">ධාරක හමු නොවීය</string>
+    <string name="discover_local_ssh_server">ස්ථානීය SSH සේවාදායකය සොයන්න</string>
+    <string name="discover_ssh_server">SSH සේවාදායකය සොයන්න</string>
+    <string name="ssh_discovery_requirements_text">තේරීමේ ලැයිස්තුවේ පෙන්වීමට සේවාදායකය mDNS/DNS-SD හරහා SSH සේවාවක් ප්‍රකාශ කළ යුතුය.\n\nLinux මත Avahi ස්ථාපනය කර _ssh._tcp ප්‍රකාශ වන ලෙස සකසන්න. වෙනත් පද්ධතිවල Bonjour අනුකූල සේවා සොයාගැනීමේ මෘදුකාංගයක් භාවිතා කරන්න.</string>
+    <string name="choose_a_device">උපාංගයක් තෝරන්න</string>
+    <string name="looking_for_devices">උපාංග සොයමින්…</string>
+    <string name="no_devices_found">උපාංග හමු නොවීය.</string>
+    <string name="bound_format">%1$s වෙත බැඳී ඇත</string>
+    <string name="service_options">සේවා විකල්ප</string>
+    <string name="service_options_text">ඔබට සේවා තොරතුරු නැවුම් කළ හැකිය, හෝ සේවයෙන් බැඳීම ඉවත් කළ හැකිය.</string>
+    <string name="unbind">බැඳීම ඉවත් කරන්න</string>
+    <string name="service_updated">සේවාව යාවත්කාලීන විය</string>
+    <string name="no_change_detected">වෙනසක් හඳුනාගැනී නොමැත</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">දුරස්ථ</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">විධානය මකා දමන ලදී</string>
     <string name="repeat_command_while_pressed">බොත්තම තද කරගෙන සිටින විට විධානය නැවත නැවත ක්‍රියාත්මක කරන්න</string>
     <string name="long_press_command">දිගු තද කිරීමේ විධානය</string>
+    <string name="tap_long_press_tab">තට්ටු කිරීම / දිගු තද කිරීම</string>
+    <string name="press_release_tab">තද කිරීම / අතහැරීම</string>
+    <string name="press_release_mode_description">බොත්තම තද කරන විට ක්‍රියාවක් සහ අතහරින විට වෙනත් ක්‍රියාවක් ධාවනය කිරීමට මෙම විධාන භාවිතා කරන්න.</string>
+    <string name="press_command">තද කිරීමේ විධානය</string>
+    <string name="release_command">අතහැරීමේ විධානය</string>
+    <string name="configure_physical_keys">භෞතික යතුරු වින්‍යාස කරන්න</string>
+    <string name="physical_key_bindings_description">මෙම බැඳීම් Remote ටැබ් තුළ පමණක් සක්‍රීය වේ.</string>
+    <string name="bind_physical_key">භෞතික යතුර බැඳන්න</string>
+    <string name="press_physical_key_now">දැන් භෞතික යතුරක් තද කරන්න…</string>
+    <string name="tap_bound_key_to_remove">ඉවත් කිරීමට බැඳී ඇති යතුර තට්ටු කරන්න.</string>
+    <string name="rebind_physical_key_title">භෞතික යතුර නැවත බැඳන්නද?</string>
+    <string name="rebind_physical_key_message">මෙම යතුර දැනටමත් %1$s වෙත බැඳී ඇත. ඒ වෙනුවට %2$s වෙත නැවත බැඳන්නද?</string>
+    <string name="rebind">නැවත බැඳන්න</string>
+    <string name="command_is_not_a_tap_command">මෙය තට්ටු විධානයක් නොවේ.</string>
     <string name="key_title_format">යතුර: %s</string>
     <string name="fullscreen">සම්පූර්ණ තිරය</string>
     <string name="exit_fullscreen">සම්පූර්ණ තිරයෙන් පිටවන්න</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">විධානය පසුබිමෙන් ක්‍රියාත්මක කරන්න</string>
     <string name="shortcut_label">කෙටිමඟ ලේබලය</string>
     <string name="connecting">සම්බන්ධ වෙමින්…</string>
+    <string name="connected">සම්බන්ධ විය</string>
+    <string name="disconnected">විසන්ධි විය</string>
     <string name="executing_command">විධානය ක්‍රියාත්මක වෙමින්…</string>
     <string name="executing_on">%s මත ක්‍රියාත්මක වෙමින්</string>
     <string name="sharing_to">%s වෙත බෙදාගනිමින්</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ශබ්ද මට්ටම කියවීමේ දෝෂය. කරුණාකර pactl ස්ථාපනය කරන්න.</string>
     <string name="volume_format">ශබ්දය: %s</string>
     <string name="volume_muted_format">ශබ්දය: %s (නිශ්ශබ්ද)</string>
+    <string name="allow_local_network_access">ස්ථානීය ජාල ප්‍රවේශය අවසර දීම්</string>
+    <string name="local_network_access_permission_explanation">මෙම host එක ඔබගේ ස්ථානීය ජාලයේ ඇත. දැන් Android මෙම යෙදුමට ස්ථානීය උපාංගවලට සම්බන්ධ වීමට අවසර දෙන්නදැයි විමසන අවසර දීමේ පෙළක් පෙන්වයි.\n\nඉදිරියට යාමට \"Allow\" තට්ටු කරන්න.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">ආපසු</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">දැඩි ධාරක යතුරු පරීක්ෂාව</string>
     <string name="allow_password_prompting">මුරපද අසන අවස්ථා ඉඩ දෙන්න</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH යතුරු</string>
     <string name="ssh_key">SSH යතුර</string>
     <string name="add_ssh_key">SSH යතුර එක් කරන්න</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">අභිරුචි (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">දැනුම්දීම පෙන්වන්න</string>
+    <string name="reuse_shell_channel">Shell channel නැවත භාවිත කරන්න</string>
+    <string name="reuse_shell_channel_subtitle">කාර්ය සාධනය වැඩි කරයි</string>
     <string name="keep_screen_on">තිරය සක්‍රීයව තබන්න</string>
+    <string name="show_when_locked">අගුලු තිරය මත පෙන්වන්න</string>
     <string name="security">ආරක්ෂාව</string>
+    <string name="require_device_authentication">ජෛවමිතික සත්‍යාපනය අනිවාර්ය කරන්න</string>
+    <string name="require_device_authentication_subtitle">යෙදුම විවෘත කරන හෝ නැවත ගෙන එන සෑම අවස්ථාවකම ජෛවමිතික සත්‍යාපනය අසන්න</string>
+    <string name="open_settings">සැකසුම් විවෘත කරන්න</string>
+    <string name="authentication_method">සත්‍යාපන ක්‍රමය</string>
+    <string name="authentication_method_biometric_preferred">ජෛවමිතික වඩාත් සුදුසුයි</string>
+    <string name="authentication_method_biometric_only">ජෛවමිතික පමණක්</string>
+    <string name="authentication_method_biometric_class3_only">ජෛවමිතික 3 වන පන්තිය (ශක්තිමත්) පමණක්</string>
+    <string name="authentication_method_device_credential_only">PIN/රටාව/මුරපදය පමණක්</string>
+    <string name="lock_after">මෙතරම් කාලයකට පසු අගුල දමන්න</string>
+    <string name="lock_after_explanation">නැවත සත්‍යාපනය අවශ්‍ය වීමට පෙර යෙදුමට පසුබිමේ සිටිය හැකි කාලය.</string>
+    <string name="immediately">වහාම</string>
+    <string name="never">කිසිදා නොවේ</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">තත්පර %d</item>
+        <item quantity="other">තත්පර %d</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">මිනිත්තු %d</item>
+        <item quantity="other">මිනිත්තු %d</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">පැය %d</item>
+        <item quantity="other">පැය %d</item>
+    </plurals>
     <string name="ssh_keys_subtitle">සත්‍යාපනය සඳහා SSH යතුරු කළමනාකරණය කරන්න</string>
     <string name="known_hosts">දන්නා ධාරක</string>
     <string name="known_hosts_subtitle">විශ්වාසනීය ධාරක යතුරු සහ සහතික කළමනාකරණය කරන්න</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH සහතිකය ආයාත කිරීමට QR කේතය ස්කෑන් කරන්න</string>
     <string name="qr_code_content_description">QR කේතය</string>
     <string name="import_settings_title">සැකසුම් ආයාත කරන්න</string>
-    <string name="import_settings_text">පවතින ධාරකයන් සමඟ ගැටුම් ඇති වුවහොත්, ඔබට යාවත්කාලීන කිරීමටද නැත්නම් අනුපිටපත් කිරීමටද අවශ්‍යද?\n\nඔබට Replace තෝරා ගෙන පවතින සියලුම ධාරක මකා දැමියද හැක.</string>
+    <string name="import_settings_merge_explanation">Merge කරන විට අභ්‍යන්තර ID අනුව ගැළපෙන host යාවත්කාලීන වේ. අනෙක් සියලු ආයාත host නව host ලෙස එක් වේ.</string>
+    <string name="import_settings_no_hosts_text">මෙම ආයාතයට host ඇතුළත් නොවේ. settings සහ host නොවන වෙනත් දත්ත පමණක් ආයාත වේ.</string>
+    <string name="import_settings_no_conflicts_text">මෙම host කිසිවක් ඔබගේ පවතින host සමඟ ගැළපෙන්නේ නැත.</string>
+    <string name="import_settings_replace_text">ආයාත කිරීමට පෙර පවතින host සියල්ල මකා දැමීමට Replace තෝරාගත හැක.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">මෙම ආයාතයේ host %dක් ඇත.</item>
+        <item quantity="other">මෙම ආයාතයේ host %dක් ඇත.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">ඔබට දැනටමත් මේවායින් %dක් ඇත.</item>
+        <item quantity="other">ඔබට දැනටමත් මේවායින් %dක් ඇත.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">ධාරක %dක් සාර්ථකව ආයාත කරන ලදී.</item>
         <item quantity="other">ධාරක %dක් සාර්ථකව ආයාත කරන ලදී.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote ගැන</string>
     <string name="app_version">යෙදුම් අනුවාදය</string>
     <string name="author">කර්තෘ</string>
-    <string name="author_name">Stefan Sundin විසින් සංවර්ධනය කරන ලදී</string>
+    <string name="author_name">Stefan Sundin විසින් සංවර්ධනය කරන ලදී</string> <!-- only translate my name if it makes sense -->
     <string name="donate">පරිත්‍යාග කරන්න</string>
     <string name="support_developer">සංවර්ධකයාට සහය වන්න</string>
     <string name="license">බලපත්‍රය</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">කෙටිමඟ ක්‍රියාව තවදුරටත් සහය නොදක්වයි.</string>
     <string name="shortcut_save_changes_before_using">කෙටිමං භාවිත කිරීමට පෙර කරුණාකර ඔබගේ දුරස්ථ පාලක වෙනස්කම් සුරකින්න.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">යෙදුම අගුලු දමා ඇත</string>
+    <string name="unlock">අගුල හරින්න</string>
+    <string name="authentication_not_configured">සහාය දක්වන උපාංග සත්‍යාපනයක් නොමැත. උපාංග සැකසුම්වල PIN එකක් සකසා බලන්න.</string>
+    <string name="authentication_mode_unavailable">%s සත්‍යාපන ප්‍රකාරය ඔබගේ උපාංගයේ නොමැත.</string>
+    <string name="authentication_request_title">SSH Remote අගුල විවෘත කරන්න</string>
+    <string name="biometric_error_none_enrolled">සත්‍යාපකය ලියාපදිංචි කර නැත</string>
+    <string name="biometric_error_no_hardware">සත්‍යාපක දෘඪාංග නොමැත</string>
+
     <!-- Share -->
     <string name="sharing">බෙදාගැනීම</string>
     <string name="share_target_enabled">බෙදාගැනීමේ ඉලක්කය සක්‍රීය කරන්න</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">keyboard type විධානය භාවිත කරන්න</string>
     <string name="custom_share_command">අභිරුචි බෙදාගැනීමේ විධානය</string>
     <string name="share_command_placeholder">%s බෙදාගත් පෙළ මඟින් ප්‍රතිස්ථාපනය කරනු ලැබේ</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">ශීර්ෂය තෝරන්න</string>
+    <string name="select_paragraph">ඡේදය තෝරන්න</string>
+    <string name="select_block">බ්ලොක් එක තෝරන්න</string>
+    <string name="select_quote">උපුටාදැක්වීම තෝරන්න</string>
+    <string name="select_list">ලැයිස්තුව තෝරන්න</string>
+    <string name="select_list_item">ලැයිස්තු අයිතමය තෝරන්න</string>
+    <string name="select_table_cell">වගු කොටුව තෝරන්න</string>
+    <string name="select_table_row">වගු පේළිය තෝරන්න</string>
+    <string name="select_full_table">සම්පූර්ණ වගුව තෝරන්න</string>
 
 </resources>

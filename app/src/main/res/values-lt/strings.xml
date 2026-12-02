@@ -8,7 +8,9 @@
     <string name="close">Uždaryti</string>
     <string name="error">Klaida</string>
     <string name="error_format">Klaida: %s</string>
+    <string name="error_code_format">Klaidos kodas: %d</string>
     <string name="copy">Kopijuoti</string>
+    <string name="copied">Nukopijuota</string>
     <string name="share">Bendrinti</string>
     <string name="edit">Redaguoti</string>
     <string name="delete">Ištrinti</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Pavadinimas (nebūtina)</string>
     <string name="loading">Įkeliama…</string>
     <string name="update">Atnaujinti</string>
+    <string name="merge">Sulieti</string>
     <string name="duplicate">Dubliuoti</string>
     <string name="replace">Pakeisti</string>
+    <string name="cont">Tęsti</string>
     <string name="permission_denied">Prieiga uždrausta</string>
     <string name="reset">Atkurti</string>
     <string name="reset_to_default">Atkurti numatytąsias reikšmes</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Atitikmenų nerasta</string>
     <string name="search_match_position">Atitikmuo %1$d iš %2$d</string>
     <string name="search_next_match">Kitas atitikmuo</string>
+    <string name="retry">Bandyti dar kartą</string>
+    <string name="check_for_updates">Tikrinti atnaujinimus</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Kompiuteriai</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Įveskite naują slaptažodį arba palikite lauką tuščią, kad jį išvalytumėte</string>
     <string name="optional_password_prompt">Nebūtina, jei nenurodysite, jo bus paprašyta vėliau</string>
     <string name="optional">Nebūtina</string>
-    <string name="re_enter">Įveskite iš naujo</string>
+    <string name="re_enter">Įveskite iš naujo</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Pakeisti arba išvalyti</string>
     <string name="unsaved_changes_title">Neišsaugoti pakeitimai</string>
     <string name="unsaved_changes_text">Ar norite išsaugoti kompiuterį prieš išeidami?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s – %2$s</string>
     <string name="select_host">Pasirinkite kompiuterį</string>
     <string name="no_hosts_found">Kompiuterių nerasta</string>
+    <string name="discover_local_ssh_server">Aptikti vietinį SSH serverį</string>
+    <string name="discover_ssh_server">Aptikti SSH serverį</string>
+    <string name="ssh_discovery_requirements_text">Kad serveris būtų rodomas pasirinkimo lange, jis turi skelbti SSH paslaugą per mDNS/DNS-SD.\n\nLinux sistemoje įdiekite ir sukonfigūruokite Avahi, kad būtų skelbiamas _ssh._tcp. Kitose sistemose naudokite lygiavertę su Bonjour suderinamą paslaugų aptikimo programinę įrangą.</string>
+    <string name="choose_a_device">Pasirinkite įrenginį</string>
+    <string name="looking_for_devices">Ieškoma įrenginių…</string>
+    <string name="no_devices_found">Įrenginių nerasta.</string>
+    <string name="bound_format">Susieta su %1$s</string>
+    <string name="service_options">Paslaugos parinktys</string>
+    <string name="service_options_text">Galite atnaujinti paslaugos informaciją arba atsieti nuo paslaugos.</string>
+    <string name="unbind">Atsieti</string>
+    <string name="service_updated">Paslauga atnaujinta</string>
+    <string name="no_change_detected">Pokyčių neaptikta</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Pultas</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komanda ištrinta</string>
     <string name="repeat_command_while_pressed">Kartoti komandą, kol mygtukas laikomas nuspaustas</string>
     <string name="long_press_command">Ilgo paspaudimo komanda</string>
+    <string name="tap_long_press_tab">Bakstelėjimas / ilgas paspaudimas</string>
+    <string name="press_release_tab">Paspaudimas / atleidimas</string>
+    <string name="press_release_mode_description">Naudokite šias komandas, kad vienas veiksmas būtų vykdomas nuspaudus mygtuką, o kitas - jį atleidus.</string>
+    <string name="press_command">Paspaudimo komanda</string>
+    <string name="release_command">Atleidimo komanda</string>
+    <string name="configure_physical_keys">Konfigūruoti fizinius klavišus</string>
+    <string name="physical_key_bindings_description">Šie susiejimai aktyvūs tik kortelėje „Pultas“.</string>
+    <string name="bind_physical_key">Susieti fizinį klavišą</string>
+    <string name="press_physical_key_now">Dabar paspauskite fizinį klavišą…</string>
+    <string name="tap_bound_key_to_remove">Bakstelėkite susietą klavišą, kad jį pašalintumėte.</string>
+    <string name="rebind_physical_key_title">Perpriskirti fizinį klavišą?</string>
+    <string name="rebind_physical_key_message">Šis klavišas jau susietas su %1$s. Perpriskirti jį %2$s?</string>
+    <string name="rebind">Perpriskirti</string>
+    <string name="command_is_not_a_tap_command">Komanda nėra bakstelėjimo komanda.</string>
     <string name="key_title_format">Mygtukas: %s</string>
     <string name="fullscreen">Visas ekranas</string>
     <string name="exit_fullscreen">Išeiti iš viso ekrano</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Vykdyti komandą fone</string>
     <string name="shortcut_label">Trumpinio žyma</string>
     <string name="connecting">Jungiamasi…</string>
+    <string name="connected">Prisijungta</string>
+    <string name="disconnected">Atsijungta</string>
     <string name="executing_command">Vykdoma komanda…</string>
     <string name="executing_on">Vykdoma kompiuteryje %s</string>
     <string name="sharing_to">Bendrinama su %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Klaida skaitant garsumo lygį. Įdiekite pactl.</string>
     <string name="volume_format">Garsumas: %s</string>
     <string name="volume_muted_format">Garsumas: %s (nutildyta)</string>
+    <string name="allow_local_network_access">Leisti prieigą prie vietinio tinklo</string>
+    <string name="local_network_access_permission_explanation">Šis kompiuteris yra jūsų vietiniame tinkle. Dabar „Android“ parodys leidimo užklausą, ar šiai programai leisti jungtis prie vietinių įrenginių.\n\nNorėdami tęsti, bakstelėkite „Leisti“.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Atgal</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Griežtas pagrindinio kompiuterio rakto tikrinimas</string>
     <string name="allow_password_prompting">Leisti slaptažodžio užklausas</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH raktai</string>
     <string name="ssh_key">SSH raktas</string>
     <string name="add_ssh_key">Pridėti SSH raktą</string>
@@ -275,8 +312,41 @@
     <string name="haptic_custom">Pasirinktinė (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Rodyti pranešimą</string>
+    <string name="reuse_shell_channel">Pakartotinai naudoti shell kanalą</string>
+    <string name="reuse_shell_channel_subtitle">Pagerina našumą</string>
     <string name="keep_screen_on">Neleisti ekranui išsijungti</string>
+    <string name="show_when_locked">Rodyti virš užrakinto ekrano</string>
     <string name="security">Saugumas</string>
+    <string name="require_device_authentication">Reikalauti biometrinio autentifikavimo</string>
+    <string name="require_device_authentication_subtitle">Reikalauti biometrinių duomenų kiekvieną kartą atidarius programą arba į ją sugrįžus</string>
+    <string name="open_settings">Atidaryti nustatymus</string>
+    <string name="authentication_method">Autentifikavimo metodas</string>
+    <string name="authentication_method_biometric_preferred">Pageidautina biometrija</string>
+    <string name="authentication_method_biometric_only">Tik biometrija</string>
+    <string name="authentication_method_biometric_class3_only">Tik 3 klasės (stipri) biometrija</string>
+    <string name="authentication_method_device_credential_only">Tik PIN kodas / piešinys / slaptažodis</string>
+    <string name="lock_after">Užrakinti po</string>
+    <string name="lock_after_explanation">Kiek laiko programa gali būti fone, kol vėl reikės autentifikuotis.</string>
+    <string name="immediately">Iškart</string>
+    <string name="never">Niekada</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekundė</item>
+        <item quantity="few">%d sekundės</item>
+        <item quantity="many">%d sekundės</item>
+        <item quantity="other">%d sekundžių</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minutė</item>
+        <item quantity="few">%d minutės</item>
+        <item quantity="many">%d minutės</item>
+        <item quantity="other">%d minučių</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d valanda</item>
+        <item quantity="few">%d valandos</item>
+        <item quantity="many">%d valandos</item>
+        <item quantity="other">%d valandų</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Tvarkykite SSH raktus autentifikavimui</string>
     <string name="known_hosts">Žinomi kompiuteriai</string>
     <string name="known_hosts_subtitle">Tvarkykite patikimus pagrindinių kompiuterių raktus ir sertifikatus</string>
@@ -337,7 +407,22 @@
     <string name="scan_qr_code_certificate_prompt">Nuskaitykite QR kodą, kad importuotumėte SSH sertifikatą</string>
     <string name="qr_code_content_description">QR kodas</string>
     <string name="import_settings_title">Importuoti nustatymus</string>
-    <string name="import_settings_text">Jei kyla konfliktų su esamais kompiuteriais, ar norite juos atnaujinti, ar dubliuoti?\n\nTaip pat galite pasirinkti „Pakeisti“, kuris ištrins visus esamus kompiuterius.</string>
+    <string name="import_settings_merge_explanation">Suliejimo režimu atnaujinami kompiuteriai, kurie atitinka pagal vidinį ID. Visi kiti importuoti kompiuteriai bus pridėti kaip nauji.</string>
+    <string name="import_settings_no_hosts_text">Šiame importe nėra jokių kompiuterių. Bus importuoti tik nustatymai ir kiti ne su kompiuteriais susiję duomenys.</string>
+    <string name="import_settings_no_conflicts_text">Nė vienas iš šių kompiuterių neatitinka jūsų esamų kompiuterių.</string>
+    <string name="import_settings_replace_text">Galite pasirinkti „Pakeisti“, kad prieš importavimą būtų ištrinti visi esami kompiuteriai.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Šiame importe yra %d kompiuteris.</item>
+        <item quantity="few">Šiame importe yra %d kompiuteriai.</item>
+        <item quantity="many">Šiame importe yra %d kompiuterio.</item>
+        <item quantity="other">Šiame importe yra %d kompiuterių.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Jau turite %d iš šių kompiuterių.</item>
+        <item quantity="few">Jau turite %d iš šių kompiuterių.</item>
+        <item quantity="many">Jau turite %d iš šių kompiuterių.</item>
+        <item quantity="other">Jau turite %d iš šių kompiuterių.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Sėkmingai importuotas %d kompiuteris.</item>
         <item quantity="few">Sėkmingai importuoti %d kompiuteriai.</item>
@@ -349,7 +434,7 @@
     <string name="about_app">Apie SSH Remote</string>
     <string name="app_version">Programos versija</string>
     <string name="author">Autorius</string>
-    <string name="author_name">Sukūrė Stefan Sundin</string>
+    <string name="author_name">Sukūrė Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Paaukoti</string>
     <string name="support_developer">Palaikykite kūrėją</string>
     <string name="license">Licencija</string>
@@ -384,6 +469,15 @@
     <string name="shortcut_remote_control_key_not_found">Trumpinio veiksmas nebepalaikomas.</string>
     <string name="shortcut_save_changes_before_using">Prieš naudodami sparčiuosius klavišus, išsaugokite nuotolinio valdymo pulto pakeitimus.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Programa užrakinta</string>
+    <string name="unlock">Atrakinti</string>
+    <string name="authentication_not_configured">Biometrinis autentifikavimas šiame įrenginyje nepasiekiamas</string>
+    <string name="authentication_mode_unavailable">Autentifikavimo režimas %s jūsų įrenginyje nepasiekiamas.</string>
+    <string name="authentication_request_title">Atrakinti SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentifikatorius neužregistruotas</string>
+    <string name="biometric_error_no_hardware">Nėra autentifikatoriaus aparatinės įrangos</string>
+
     <!-- Share -->
     <string name="sharing">Bendrinimas</string>
     <string name="share_target_enabled">Įjungti bendrinimo taikinį</string>
@@ -397,5 +491,16 @@
     <string name="use_keyboard_type_command">Naudoti klaviatūros teksto įvedimo komandą</string>
     <string name="custom_share_command">Pasirinktinė bendrinimo komanda</string>
     <string name="share_command_placeholder">%s bus pakeista bendrinamu tekstu</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Pasirinkti antraštę</string>
+    <string name="select_paragraph">Pasirinkti pastraipą</string>
+    <string name="select_block">Pasirinkti bloką</string>
+    <string name="select_quote">Pasirinkti citatą</string>
+    <string name="select_list">Pasirinkti sąrašą</string>
+    <string name="select_list_item">Pasirinkti sąrašo elementą</string>
+    <string name="select_table_cell">Pasirinkti lentelės langelį</string>
+    <string name="select_table_row">Pasirinkti lentelės eilutę</string>
+    <string name="select_full_table">Pasirinkti visą lentelę</string>
 
 </resources>

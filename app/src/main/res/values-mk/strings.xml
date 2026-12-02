@@ -8,7 +8,9 @@
     <string name="close">Затвори</string>
     <string name="error">Грешка</string>
     <string name="error_format">Грешка: %s</string>
+    <string name="error_code_format">Код на грешка: %d</string>
     <string name="copy">Копирај</string>
+    <string name="copied">Копирано</string>
     <string name="share">Сподели</string>
     <string name="edit">Уреди</string>
     <string name="delete">Избриши</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Име (изборно)</string>
     <string name="loading">Се вчитува…</string>
     <string name="update">Ажурирај</string>
+    <string name="merge">Спои</string>
     <string name="duplicate">Дуплирај</string>
     <string name="replace">Замени</string>
+    <string name="cont">Продолжи</string>
     <string name="permission_denied">Дозволата е одбиена</string>
     <string name="reset">Ресетирај</string>
     <string name="reset_to_default">Ресетирај на стандардно</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Не се пронајдени совпаѓања</string>
     <string name="search_match_position">Совпаѓање %1$d од %2$d</string>
     <string name="search_next_match">Следно совпаѓање</string>
+    <string name="retry">Обиди се повторно</string>
+    <string name="check_for_updates">Провери за ажурирања</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Хостови</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Внесете нова лозинка или оставете празно за да ја исчистите</string>
     <string name="optional_password_prompt">Изборно, ќе биде побарана ако не е внесена</string>
     <string name="optional">Изборно</string>
-    <string name="re_enter">Внеси повторно</string>
+    <string name="re_enter">Внеси повторно</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Промени или исчисти</string>
     <string name="unsaved_changes_title">Незачувани промени</string>
     <string name="unsaved_changes_text">Дали сакате да го зачувате хостот пред да заминете?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Изберете хост</string>
     <string name="no_hosts_found">Не се пронајдени хостови</string>
+    <string name="discover_local_ssh_server">Откриј локален SSH сервер</string>
+    <string name="discover_ssh_server">Откриј SSH сервер</string>
+    <string name="ssh_discovery_requirements_text">Серверот мора да објавува SSH услуга преку mDNS/DNS-SD за да се прикаже во изборникот.\n\nНа Linux, инсталирајте и конфигурирајте Avahi за да се објавува _ssh._tcp. На други системи, користете еквивалентен софтвер за откривање услуги компатибилен со Bonjour.</string>
+    <string name="choose_a_device">Изберете уред</string>
+    <string name="looking_for_devices">Се бараат уреди…</string>
+    <string name="no_devices_found">Не се пронајдени уреди.</string>
+    <string name="bound_format">Поврзано со %1$s</string>
+    <string name="service_options">Опции за услуга</string>
+    <string name="service_options_text">Може да ги освежите информациите за услугата или да ја одврзете услугата.</string>
+    <string name="unbind">Одврзи</string>
+    <string name="service_updated">Услугата е ажурирана</string>
+    <string name="no_change_detected">Не е откриена промена</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Далечински</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Командата е избришана</string>
     <string name="repeat_command_while_pressed">Повторувај ја командата додека копчето е притиснато</string>
     <string name="long_press_command">Команда при долго притискање</string>
+    <string name="tap_long_press_tab">Допир / долго притискање</string>
+    <string name="press_release_tab">Притисни / пушти</string>
+    <string name="press_release_mode_description">Користете ги овие команди за да се изврши едно дејство кога копчето се притиска и друго кога се пушта.</string>
+    <string name="press_command">Команда при притисок</string>
+    <string name="release_command">Команда при пуштање</string>
+    <string name="configure_physical_keys">Конфигурирај физички копчиња</string>
+    <string name="physical_key_bindings_description">Овие врзувања се активни само во јазичето „Далечински“.</string>
+    <string name="bind_physical_key">Врзи физичко копче</string>
+    <string name="press_physical_key_now">Притиснете физичко копче сега…</string>
+    <string name="tap_bound_key_to_remove">Допрете врзано копче за да го отстраните.</string>
+    <string name="rebind_physical_key_title">Повторно врзување на физичко копче?</string>
+    <string name="rebind_physical_key_message">Ова копче е веќе врзано за %1$s. Да се врзе повторно за %2$s?</string>
+    <string name="rebind">Повторно врзи</string>
+    <string name="command_is_not_a_tap_command">Командата не е команда за допир.</string>
     <string name="key_title_format">Копче: %s</string>
     <string name="fullscreen">Цел екран</string>
     <string name="exit_fullscreen">Излези од цел екран</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Изврши команда во позадина</string>
     <string name="shortcut_label">Ознака на кратенка</string>
     <string name="connecting">Се поврзува…</string>
+    <string name="connected">Поврзан</string>
+    <string name="disconnected">Исклучен</string>
     <string name="executing_command">Се извршува команда…</string>
     <string name="executing_on">Се извршува на %s</string>
     <string name="sharing_to">Се споделува на %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Грешка при читање на јачината на звукот. Ве молиме инсталирајте pactl.</string>
     <string name="volume_format">Јачина на звук: %s</string>
     <string name="volume_muted_format">Јачина на звук: %s (исклучен)</string>
+    <string name="allow_local_network_access">Дозволи пристап до локална мрежа</string>
+    <string name="local_network_access_permission_explanation">Овој хост е на вашата локална мрежа. Android сега ќе прикаже барање за дозвола дали на оваа апликација да и се дозволи поврзување со локални уреди.\n\nДопрете „Дозволи“ за да продолжите.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Назад</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Строга проверка на клуч на хост</string>
     <string name="allow_password_prompting">Дозволи барање лозинка</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH клучеви</string>
     <string name="ssh_key">SSH клуч</string>
     <string name="add_ssh_key">Додај SSH клуч</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Прилагодено (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Прикажи известување</string>
+    <string name="reuse_shell_channel">Повторно користи shell канал</string>
+    <string name="reuse_shell_channel_subtitle">Ги подобрува перформансите</string>
     <string name="keep_screen_on">Задржи го екранот вклучен</string>
+    <string name="show_when_locked">Прикажи над заклучен екран</string>
     <string name="security">Безбедност</string>
+    <string name="require_device_authentication">Барај биометриска автентикација</string>
+    <string name="require_device_authentication_subtitle">Барај биометрија секогаш кога апликацијата се отвора или кога се враќате во неа</string>
+    <string name="open_settings">Отвори поставки</string>
+    <string name="authentication_method">Метод на автентикација</string>
+    <string name="authentication_method_biometric_preferred">Претпочитана биометрија</string>
+    <string name="authentication_method_biometric_only">Само биометрија</string>
+    <string name="authentication_method_biometric_class3_only">Само биометрија од класа 3 (силна)</string>
+    <string name="authentication_method_device_credential_only">Само PIN/шема/лозинка</string>
+    <string name="lock_after">Заклучи по</string>
+    <string name="lock_after_explanation">Колку долго апликацијата може да биде во позадина пред повторно да се бара автентикација.</string>
+    <string name="immediately">Веднаш</string>
+    <string name="never">Никогаш</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d секунда</item>
+        <item quantity="other">%d секунди</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="other">%d минути</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d час</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Управувај со SSH клучи за автентикација</string>
     <string name="known_hosts">Познати хостови</string>
     <string name="known_hosts_subtitle">Управувај со доверливи клучеви и сертификати на хостови</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Скенирај QR-код за увоз на SSH сертификат</string>
     <string name="qr_code_content_description">QR-код</string>
     <string name="import_settings_title">Увези поставки</string>
-    <string name="import_settings_text">Во случај на судир со постојните хостови, дали сакате да ажурирате или да дуплирате?\n\nМоже да изберете и Замени, што ќе ги избрише сите постојни хостови.</string>
+    <string name="import_settings_merge_explanation">Спојувањето ги ажурира хостовите што се совпаѓаат според внатрешниот ID. Сите други увезени хостови ќе бидат додадени како нови.</string>
+    <string name="import_settings_no_hosts_text">Овој увоз не содржи хостови. Ќе се увезат само поставки и други податоци што не се хостови.</string>
+    <string name="import_settings_no_conflicts_text">Ниту еден од овие хостови не се совпаѓа со вашите постоечки хостови.</string>
+    <string name="import_settings_replace_text">Може да изберете „Замени“ за да ги избришете сите постоечки хостови пред увоз.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Овој увоз содржи %d хост.</item>
+        <item quantity="other">Овој увоз содржи %d хостови.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Веќе имате %d од овие хостови.</item>
+        <item quantity="other">Веќе имате %d од овие хостови.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Успешно е увезен %d хост.</item>
         <item quantity="other">Успешно се увезени %d хостови.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">За SSH Remote</string>
     <string name="app_version">Верзија на апликацијата</string>
     <string name="author">Автор</string>
-    <string name="author_name">Развиено од Stefan Sundin</string>
+    <string name="author_name">Развиено од Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Донирај</string>
     <string name="support_developer">Поддржете го развивачот</string>
     <string name="license">Лиценца</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Дејството на кратенката повеќе не е поддржано.</string>
     <string name="shortcut_save_changes_before_using">Ве молиме зачувајте ги промените на далечинскиот управувач пред да користите кратенки.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Апликацијата е заклучена</string>
+    <string name="unlock">Отклучи</string>
+    <string name="authentication_not_configured">Биометриската автентикација не е достапна на овој уред</string>
+    <string name="authentication_mode_unavailable">Режимот на автентикација %s не е достапен на вашиот уред.</string>
+    <string name="authentication_request_title">Отклучи SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Автентикаторот не е регистриран</string>
+    <string name="biometric_error_no_hardware">Хардверот за автентикација не е присутен</string>
+
     <!-- Share -->
     <string name="sharing">Споделување</string>
     <string name="share_target_enabled">Овозможи цел за споделување</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Користи команда за внесување текст од тастатура</string>
     <string name="custom_share_command">Прилагодена команда за споделување</string>
     <string name="share_command_placeholder">%s ќе биде заменето со споделениот текст</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Избери наслов</string>
+    <string name="select_paragraph">Избери пасус</string>
+    <string name="select_block">Избери блок</string>
+    <string name="select_quote">Избери цитат</string>
+    <string name="select_list">Избери листа</string>
+    <string name="select_list_item">Избери ставка од листа</string>
+    <string name="select_table_cell">Избери ќелија од табела</string>
+    <string name="select_table_row">Избери ред од табела</string>
+    <string name="select_full_table">Избери цела табела</string>
 
 </resources>

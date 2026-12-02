@@ -8,7 +8,9 @@
     <string name="close">Sluiten</string>
     <string name="error">Fout</string>
     <string name="error_format">Fout: %s</string>
+    <string name="error_code_format">Foutcode: %d</string>
     <string name="copy">Kopiëren</string>
+    <string name="copied">Gekopieerd</string>
     <string name="share">Delen</string>
     <string name="edit">Bewerken</string>
     <string name="delete">Verwijderen</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Naam (optioneel)</string>
     <string name="loading">Laden…</string>
     <string name="update">Bijwerken</string>
+    <string name="merge">Samenvoegen</string>
     <string name="duplicate">Dupliceren</string>
     <string name="replace">Vervangen</string>
+    <string name="cont">Doorgaan</string>
     <string name="permission_denied">Toegang geweigerd</string>
     <string name="reset">Resetten</string>
     <string name="reset_to_default">Terugzetten naar standaard</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Geen overeenkomsten gevonden</string>
     <string name="search_match_position">Overeenkomst %1$d van %2$d</string>
     <string name="search_next_match">Volgende overeenkomst</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="check_for_updates">Controleren op updates</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosts</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Voer een nieuw wachtwoord in, of laat het leeg om het te wissen</string>
     <string name="optional_password_prompt">Optioneel, er wordt om gevraagd als je niets invult</string>
     <string name="optional">Optioneel</string>
-    <string name="re_enter">Opnieuw invoeren</string>
+    <string name="re_enter">Opnieuw invoeren</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Wijzigen of wissen</string>
     <string name="unsaved_changes_title">Niet-opgeslagen wijzigingen</string>
     <string name="unsaved_changes_text">Wil je de host opslaan voordat je weggaat?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Selecteer een host</string>
     <string name="no_hosts_found">Geen hosts gevonden</string>
+    <string name="discover_local_ssh_server">Lokale SSH-server ontdekken</string>
+    <string name="discover_ssh_server">SSH-server ontdekken</string>
+    <string name="ssh_discovery_requirements_text">De server moet een SSH-service via mDNS/DNS-SD adverteren om in de kiezer te verschijnen.\n\nInstalleer en configureer op Linux Avahi zodat _ssh._tcp wordt aangekondigd. Gebruik op andere systemen vergelijkbare Bonjour-compatibele software voor servicedetectie.</string>
+    <string name="choose_a_device">Kies een apparaat</string>
+    <string name="looking_for_devices">Apparaten zoeken…</string>
+    <string name="no_devices_found">Geen apparaten gevonden.</string>
+    <string name="bound_format">Gekoppeld aan %1$s</string>
+    <string name="service_options">Serviceopties</string>
+    <string name="service_options_text">Je kunt service-informatie vernieuwen of de koppeling met de service opheffen.</string>
+    <string name="unbind">Koppeling opheffen</string>
+    <string name="service_updated">Service bijgewerkt</string>
+    <string name="no_change_detected">Geen wijziging gedetecteerd</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Afstandsbediening</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Commando verwijderd</string>
     <string name="repeat_command_while_pressed">Commando herhalen terwijl de knop ingedrukt is</string>
     <string name="long_press_command">Commando voor lang indrukken</string>
+    <string name="tap_long_press_tab">Tik / lang indrukken</string>
+    <string name="press_release_tab">Indrukken / loslaten</string>
+    <string name="press_release_mode_description">Gebruik deze opdrachten om een actie uit te voeren bij indrukken en een andere bij loslaten van de knop.</string>
+    <string name="press_command">Indrukopdracht</string>
+    <string name="release_command">Loslaatopdracht</string>
+    <string name="configure_physical_keys">Fysieke toetsen configureren</string>
+    <string name="physical_key_bindings_description">Deze koppelingen zijn alleen actief op het tabblad Afstandsbediening.</string>
+    <string name="bind_physical_key">Fysieke toets koppelen</string>
+    <string name="press_physical_key_now">Druk nu op een fysieke toets…</string>
+    <string name="tap_bound_key_to_remove">Tik op een gekoppelde toets om deze te verwijderen.</string>
+    <string name="rebind_physical_key_title">Fysieke toets opnieuw koppelen?</string>
+    <string name="rebind_physical_key_message">Deze toets is al gekoppeld aan %1$s. Opnieuw koppelen aan %2$s?</string>
+    <string name="rebind">Opnieuw koppelen</string>
+    <string name="command_is_not_a_tap_command">Opdracht is geen tikopdracht.</string>
     <string name="key_title_format">Toets: %s</string>
     <string name="fullscreen">Volledig scherm</string>
     <string name="exit_fullscreen">Volledig scherm afsluiten</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Commando op de achtergrond uitvoeren</string>
     <string name="shortcut_label">Snelkoppelingslabel</string>
     <string name="connecting">Verbinden…</string>
+    <string name="connected">Verbonden</string>
+    <string name="disconnected">Verbinding verbroken</string>
     <string name="executing_command">Commando uitvoeren…</string>
     <string name="executing_on">Uitvoeren op %s</string>
     <string name="sharing_to">Delen naar %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Fout bij het lezen van het volume. Installeer pactl.</string>
     <string name="volume_format">Volume: %s</string>
     <string name="volume_muted_format">Volume: %s (gedempt)</string>
+    <string name="allow_local_network_access">Toegang tot lokaal netwerk toestaan</string>
+    <string name="local_network_access_permission_explanation">Deze host bevindt zich op je lokale netwerk. Android toont nu een toestemmingsvraag of deze app verbinding mag maken met lokale apparaten.\n\nTik op "Toestaan" om door te gaan.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Terug</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Strikte controle van hostsleutels</string>
     <string name="allow_password_prompting">Wachtwoordprompt toestaan</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-sleutels</string>
     <string name="ssh_key">SSH-sleutel</string>
     <string name="add_ssh_key">SSH-sleutel toevoegen</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Aangepast (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Melding tonen</string>
+    <string name="reuse_shell_channel">Shellkanaal hergebruiken</string>
+    <string name="reuse_shell_channel_subtitle">Verbetert prestaties</string>
     <string name="keep_screen_on">Scherm ingeschakeld houden</string>
+    <string name="show_when_locked">Boven vergrendelscherm tonen</string>
     <string name="security">Beveiliging</string>
+    <string name="require_device_authentication">Biometrische verificatie vereisen</string>
+    <string name="require_device_authentication_subtitle">Vereis biometrie telkens wanneer de app wordt geopend of hervat</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="authentication_method">Authenticatiemethode</string>
+    <string name="authentication_method_biometric_preferred">Biometrie bij voorkeur</string>
+    <string name="authentication_method_biometric_only">Alleen biometrie</string>
+    <string name="authentication_method_biometric_class3_only">Alleen biometrie klasse 3 (sterk)</string>
+    <string name="authentication_method_device_credential_only">Alleen pincode/patroon/wachtwoord</string>
+    <string name="lock_after">Vergrendelen na</string>
+    <string name="lock_after_explanation">Hoelang de app op de achtergrond kan blijven voordat opnieuw authenticatie vereist is.</string>
+    <string name="immediately">Onmiddellijk</string>
+    <string name="never">Nooit</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d seconde</item>
+        <item quantity="other">%d seconden</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuut</item>
+        <item quantity="other">%d minuten</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d uur</item>
+        <item quantity="other">%d uur</item>
+    </plurals>
     <string name="ssh_keys_subtitle">SSH-sleutels beheren voor authenticatie</string>
     <string name="known_hosts">Bekende hosts</string>
     <string name="known_hosts_subtitle">Vertrouwde hostsleutels en certificaten beheren</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Scan een QR-code om een SSH-certificaat te importeren</string>
     <string name="qr_code_content_description">QR-code</string>
     <string name="import_settings_title">Instellingen importeren</string>
-    <string name="import_settings_text">Bij conflicten met bestaande hosts, wil je dan bijwerken of dupliceren?\n\nJe kunt ook Vervangen kiezen; dan worden alle bestaande hosts verwijderd.</string>
+    <string name="import_settings_merge_explanation">Samenvoegen werkt hosts bij die overeenkomen op interne ID. Alle andere geïmporteerde hosts worden als nieuwe hosts toegevoegd.</string>
+    <string name="import_settings_no_hosts_text">Deze import bevat geen hosts. Alleen instellingen en andere niet-hostgegevens worden geïmporteerd.</string>
+    <string name="import_settings_no_conflicts_text">Geen van deze hosts komt overeen met je bestaande hosts.</string>
+    <string name="import_settings_replace_text">Je kunt Vervangen kiezen om alle bestaande hosts te verwijderen vóór het importeren.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Deze import bevat %d host.</item>
+        <item quantity="other">Deze import bevat %d hosts.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Je hebt al %d van deze hosts.</item>
+        <item quantity="other">Je hebt al %d van deze hosts.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d host succesvol geïmporteerd.</item>
         <item quantity="other">%d hosts succesvol geïmporteerd.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Over SSH Remote</string>
     <string name="app_version">Appversie</string>
     <string name="author">Auteur</string>
-    <string name="author_name">Ontwikkeld door Stefan Sundin</string>
+    <string name="author_name">Ontwikkeld door Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Doneren</string>
     <string name="support_developer">Ondersteun de ontwikkelaar</string>
     <string name="license">Licentie</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Snelkoppelingsactie wordt niet meer ondersteund.</string>
     <string name="shortcut_save_changes_before_using">Sla eerst je wijzigingen aan de afstandsbediening op voordat je snelkoppelingen gebruikt.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App vergrendeld</string>
+    <string name="unlock">Ontgrendelen</string>
+    <string name="authentication_not_configured">Biometrische verificatie is niet beschikbaar op dit apparaat</string>
+    <string name="authentication_mode_unavailable">Authenticatiemodus %s is niet beschikbaar op je apparaat.</string>
+    <string name="authentication_request_title">SSH Remote ontgrendelen</string>
+    <string name="biometric_error_none_enrolled">Authenticator is niet geregistreerd</string>
+    <string name="biometric_error_no_hardware">Authenticatorhardware niet aanwezig</string>
+
     <!-- Share -->
     <string name="sharing">Delen</string>
     <string name="share_target_enabled">Deeldoel inschakelen</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Commando voor tekst typen gebruiken</string>
     <string name="custom_share_command">Aangepast deelcommando</string>
     <string name="share_command_placeholder">%s wordt vervangen door de gedeelde tekst</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Kop selecteren</string>
+    <string name="select_paragraph">Alinea selecteren</string>
+    <string name="select_block">Blok selecteren</string>
+    <string name="select_quote">Citaat selecteren</string>
+    <string name="select_list">Lijst selecteren</string>
+    <string name="select_list_item">Lijstitem selecteren</string>
+    <string name="select_table_cell">Tabelcel selecteren</string>
+    <string name="select_table_row">Tabelrij selecteren</string>
+    <string name="select_full_table">Volledige tabel selecteren</string>
 
 </resources>

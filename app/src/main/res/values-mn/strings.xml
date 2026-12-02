@@ -8,7 +8,9 @@
     <string name="close">Хаах</string>
     <string name="error">Алдаа</string>
     <string name="error_format">Алдаа: %s</string>
+    <string name="error_code_format">Алдааны код: %d</string>
     <string name="copy">Хуулах</string>
+    <string name="copied">Хууллаа</string>
     <string name="share">Хуваалцах</string>
     <string name="edit">Засах</string>
     <string name="delete">Устгах</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Нэр (заавал биш)</string>
     <string name="loading">Ачаалж байна…</string>
     <string name="update">Шинэчлэх</string>
+    <string name="merge">Нэгтгэх</string>
     <string name="duplicate">Хуулбарлах</string>
     <string name="replace">Солих</string>
+    <string name="cont">Үргэлжлүүлэх</string>
     <string name="permission_denied">Зөвшөөрөл олгогдсонгүй</string>
     <string name="reset">Дахин тохируулах</string>
     <string name="reset_to_default">Өгөгдмөлд дахин тохируулах</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Тохирох зүйл олдсонгүй</string>
     <string name="search_match_position">Тохирол %1$d / %2$d</string>
     <string name="search_next_match">Дараагийн тохирол</string>
+    <string name="retry">Дахин оролдох</string>
+    <string name="check_for_updates">Шинэчлэл шалгах</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Хостууд</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Шинэ нууц үг оруулна уу, эсвэл арилгах бол хоосон орхи</string>
     <string name="optional_password_prompt">Заавал биш, оруулаагүй бол дараа нь асууна</string>
     <string name="optional">Заавал биш</string>
-    <string name="re_enter">Дахин оруулах</string>
+    <string name="re_enter">Дахин оруулах</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Өөрчлөх эсвэл арилгах</string>
     <string name="unsaved_changes_title">Хадгалагдаагүй өөрчлөлтүүд</string>
     <string name="unsaved_changes_text">Гарахаасаа өмнө энэ хостыг хадгалах уу?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Хост сонгоно уу</string>
     <string name="no_hosts_found">Хост олдсонгүй</string>
+    <string name="discover_local_ssh_server">Дотоод сүлжээний SSH сервер илрүүлэх</string>
+    <string name="discover_ssh_server">SSH сервер илрүүлэх</string>
+    <string name="ssh_discovery_requirements_text">Сонгогчид харагдахын тулд сервер нь mDNS/DNS-SD-ээр SSH үйлчилгээгээ зарлаж байх ёстой.\n\nLinux дээр _ssh._tcp-ийг зарлуулахын тулд Avahi-г суулгаж тохируулна уу. Бусад систем дээр Bonjour-тэй нийцтэй ижил төрлийн үйлчилгээ илрүүлэх програм ашиглана уу.</string>
+    <string name="choose_a_device">Төхөөрөмж сонгоно уу</string>
+    <string name="looking_for_devices">Төхөөрөмж хайж байна…</string>
+    <string name="no_devices_found">Төхөөрөмж олдсонгүй.</string>
+    <string name="bound_format">%1$s-тэй холбосон</string>
+    <string name="service_options">Үйлчилгээний сонголтууд</string>
+    <string name="service_options_text">Та үйлчилгээний мэдээллийг шинэчлэх эсвэл үйлчилгээнээс салгаж болно.</string>
+    <string name="unbind">Холболтыг салгах</string>
+    <string name="service_updated">Үйлчилгээ шинэчлэгдлээ</string>
+    <string name="no_change_detected">Өөрчлөлт илрээгүй</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Удирдлага</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Тушаал устгагдлаа</string>
     <string name="repeat_command_while_pressed">Товч дараастай байх үед тушаалыг давтах</string>
     <string name="long_press_command">Удаан даралтын тушаал</string>
+    <string name="tap_long_press_tab">Товших / удаан дарах</string>
+    <string name="press_release_tab">Дарах / тавих</string>
+    <string name="press_release_mode_description">Эдгээр тушаалыг ашиглан товч дарахад нэг үйлдэл, товч тавихад өөр үйлдэл ажиллуулна.</string>
+    <string name="press_command">Дарах үеийн тушаал</string>
+    <string name="release_command">Тавих үеийн тушаал</string>
+    <string name="configure_physical_keys">Физик товчлууруудыг тохируулах</string>
+    <string name="physical_key_bindings_description">Эдгээр холболт зөвхөн Удирдлага таб дээр идэвхтэй.</string>
+    <string name="bind_physical_key">Физик товч холбох</string>
+    <string name="press_physical_key_now">Одоо физик товч дарна уу…</string>
+    <string name="tap_bound_key_to_remove">Устгахын тулд холбосон товчийг товшино уу.</string>
+    <string name="rebind_physical_key_title">Физик товчийг дахин холбох уу?</string>
+    <string name="rebind_physical_key_message">Энэ товч аль хэдийн %1$s-д холбогдсон байна. Оронд нь %2$s-д дахин холбох уу?</string>
+    <string name="rebind">Дахин холбох</string>
+    <string name="command_is_not_a_tap_command">Энэ тушаал товших төрлийн тушаал биш байна.</string>
     <string name="key_title_format">Товч: %s</string>
     <string name="fullscreen">Бүтэн дэлгэц</string>
     <string name="exit_fullscreen">Бүтэн дэлгэцээс гарах</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Тушаалыг арын төлөвт ажиллуулах</string>
     <string name="shortcut_label">Товчлолын шошго</string>
     <string name="connecting">Холбогдож байна…</string>
+    <string name="connected">Холбогдсон</string>
+    <string name="disconnected">Салсан</string>
     <string name="executing_command">Тушаалыг ажиллуулж байна…</string>
     <string name="executing_on">%s дээр ажиллуулж байна</string>
     <string name="sharing_to">%s руу хуваалцаж байна</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Дууны түвшин уншихад алдаа гарлаа. pactl-г суулгана уу.</string>
     <string name="volume_format">Дууны түвшин: %s</string>
     <string name="volume_muted_format">Дууны түвшин: %s (чимээгүй)</string>
+    <string name="allow_local_network_access">Дотоод сүлжээний хандалтыг зөвшөөрөх</string>
+    <string name="local_network_access_permission_explanation">Энэ хост таны дотоод сүлжээнд байна. Android одоо энэ аппыг дотоод төхөөрөмжүүдтэй холбогдохыг зөвшөөрөх эсэхийг асуух зөвшөөрлийн цонх харуулна.\n\nҮргэлжлүүлэхийн тулд "Зөвшөөрөх" дээр дарна уу.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Буцах</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Хост түлхүүрийг хатуу шалгах</string>
     <string name="allow_password_prompting">Нууц үг асуухыг зөвшөөрөх</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH түлхүүрүүд</string>
     <string name="ssh_key">SSH түлхүүр</string>
     <string name="add_ssh_key">SSH түлхүүр нэмэх</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Захиалгат (%d мс)</string>
     <string name="milliseconds_abbreviation">мс</string>
     <string name="show_notification">Мэдэгдэл харуулах</string>
+    <string name="reuse_shell_channel">Shell сувгийг дахин ашиглах</string>
+    <string name="reuse_shell_channel_subtitle">Гүйцэтгэлийг сайжруулна</string>
     <string name="keep_screen_on">Дэлгэцийг асаалттай байлгах</string>
+    <string name="show_when_locked">Түгжээтэй үед дээр нь харуулах</string>
     <string name="security">Аюулгүй байдал</string>
+    <string name="require_device_authentication">Биометр баталгаажуулалт шаардах</string>
+    <string name="require_device_authentication_subtitle">Апп нээх эсвэл дахин апп руу буцах болгонд биометр шаардах</string>
+    <string name="open_settings">Тохиргоог нээх</string>
+    <string name="authentication_method">Баталгаажуулалтын арга</string>
+    <string name="authentication_method_biometric_preferred">Биометрийг эрхэмлэх</string>
+    <string name="authentication_method_biometric_only">Зөвхөн биометр</string>
+    <string name="authentication_method_biometric_class3_only">Зөвхөн 3-р ангиллын (хүчтэй) биометр</string>
+    <string name="authentication_method_device_credential_only">Зөвхөн PIN/хээ/нууц үг</string>
+    <string name="lock_after">Дараах хугацааны дараа түгжих</string>
+    <string name="lock_after_explanation">Дахин баталгаажуулалт шаардагдахаас өмнө апп дэвсгэрт хэр удаан байж болох вэ.</string>
+    <string name="immediately">Нэн даруй</string>
+    <string name="never">Хэзээ ч үгүй</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d секунд</item>
+        <item quantity="other">%d секунд</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d минут</item>
+        <item quantity="other">%d минут</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d цаг</item>
+        <item quantity="other">%d цаг</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Нэвтрэлтэд ашиглах SSH түлхүүрүүдийг удирдах</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">Итгэмжлэгдсэн хост түлхүүрүүд болон сертификатуудыг удирдах</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH сертификат импортлохын тулд QR код уншуулна уу</string>
     <string name="qr_code_content_description">QR код</string>
     <string name="import_settings_title">Тохиргоо импортлох</string>
-    <string name="import_settings_text">Одоо байгаа хостуудтай зөрчилдвөл шинэчлэх үү эсвэл хуулбарлах уу?\n\nМөн Replace-г сонговол одоо байгаа бүх хост устах болно.</string>
+    <string name="import_settings_merge_explanation">Нэгтгэх үед дотоод ID-аар таарсан хостууд шинэчлэгдэнэ. Бусад бүх импортолсон хостууд шинэ хост байдлаар нэмэгдэнэ.</string>
+    <string name="import_settings_no_hosts_text">Энэ импортод хост алга. Зөвхөн тохиргоо болон хостоос бусад өгөгдөл импортлогдоно.</string>
+    <string name="import_settings_no_conflicts_text">Эдгээр хостуудаас аль нь ч таны одоогийн хостуудтай таарахгүй байна.</string>
+    <string name="import_settings_replace_text">Импортлохоос өмнө бүх одоогийн хостыг устгахын тулд "Солих"-ыг сонгож болно.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Энэ импорт %d хост агуулж байна.</item>
+        <item quantity="other">Энэ импорт %d хост агуулж байна.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Эдгээрээс %d хост танд аль хэдийн байна.</item>
+        <item quantity="other">Эдгээрээс %d хост танд аль хэдийн байна.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d хостыг амжилттай импортлов.</item>
         <item quantity="other">%d хостыг амжилттай импортлов.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote-ийн тухай</string>
     <string name="app_version">Аппын хувилбар</string>
     <string name="author">Зохиогч</string>
-    <string name="author_name">Stefan Sundin-ийн хөгжүүлсэн</string>
+    <string name="author_name">Stefan Sundin-ийн хөгжүүлсэн</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Хандив өгөх</string>
     <string name="support_developer">Хөгжүүлэгчийг дэмжих</string>
     <string name="license">Лиценз</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Товчлолын үйлдлийг дахин дэмжихгүй болсон байна.</string>
     <string name="shortcut_save_changes_before_using">Товчлол ашиглахаасаа өмнө алсын удирдлагын өөрчлөлтүүдээ хадгална уу.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Апп түгжигдсэн байна</string>
+    <string name="unlock">Түгжээг тайлах</string>
+    <string name="authentication_not_configured">Энэ төхөөрөмж дээр биометрийн баталгаажуулалт боломжгүй байна</string>
+    <string name="authentication_mode_unavailable">%s баталгаажуулалтын горим таны төхөөрөмж дээр боломжгүй байна.</string>
+    <string name="authentication_request_title">SSH Remote-ийг тайлах</string>
+    <string name="biometric_error_none_enrolled">Баталгаажуулагч бүртгэгдээгүй байна</string>
+    <string name="biometric_error_no_hardware">Баталгаажуулагчийн техник хангамж байхгүй байна</string>
+
     <!-- Share -->
     <string name="sharing">Хуваалцах</string>
     <string name="share_target_enabled">Хуваалцах зорилтыг идэвхжүүлэх</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Keyboard type тушаалыг ашиглах</string>
     <string name="custom_share_command">Захиалгат хуваалцах тушаал</string>
     <string name="share_command_placeholder">%s нь хуваалцсан текстээр солигдоно</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Гарчиг сонгох</string>
+    <string name="select_paragraph">Догол мөр сонгох</string>
+    <string name="select_block">Блок сонгох</string>
+    <string name="select_quote">Ишлэл сонгох</string>
+    <string name="select_list">Жагсаалт сонгох</string>
+    <string name="select_list_item">Жагсаалтын мөр сонгох</string>
+    <string name="select_table_cell">Хүснэгтийн нүд сонгох</string>
+    <string name="select_table_row">Хүснэгтийн мөр сонгох</string>
+    <string name="select_full_table">Хүснэгтийг бүхэлд нь сонгох</string>
 
 </resources>

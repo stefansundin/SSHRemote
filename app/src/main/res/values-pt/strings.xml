@@ -8,7 +8,9 @@
     <string name="close">Fechar</string>
     <string name="error">Erro</string>
     <string name="error_format">Erro: %s</string>
+    <string name="error_code_format">Código de erro: %d</string>
     <string name="copy">Copiar</string>
+    <string name="copied">Copiado</string>
     <string name="share">Compartilhar</string>
     <string name="edit">Editar</string>
     <string name="delete">Excluir</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nome (opcional)</string>
     <string name="loading">Carregando…</string>
     <string name="update">Atualizar</string>
+    <string name="merge">Mesclar</string>
     <string name="duplicate">Duplicar</string>
     <string name="replace">Substituir</string>
+    <string name="cont">Continuar</string>
     <string name="permission_denied">Permissão negada</string>
     <string name="reset">Redefinir</string>
     <string name="reset_to_default">Redefinir para o padrão</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Nenhuma correspondência encontrada</string>
     <string name="search_match_position">Correspondência %1$d de %2$d</string>
     <string name="search_next_match">Próxima correspondência</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="check_for_updates">Verificar atualizações</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosts</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Digite uma nova senha ou deixe em branco para removê-la</string>
     <string name="optional_password_prompt">Opcional; será solicitada se não for fornecida</string>
     <string name="optional">Opcional</string>
-    <string name="re_enter">Inserir novamente</string>
+    <string name="re_enter">Inserir novamente</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Alterar ou limpar</string>
     <string name="unsaved_changes_title">Alterações não salvas</string>
     <string name="unsaved_changes_text">Deseja salvar o host antes de sair?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Selecione um host</string>
     <string name="no_hosts_found">Nenhum host encontrado</string>
+    <string name="discover_local_ssh_server">Descobrir servidor SSH local</string>
+    <string name="discover_ssh_server">Descobrir servidor SSH</string>
+    <string name="ssh_discovery_requirements_text">O servidor precisa anunciar um serviço SSH via mDNS/DNS-SD para aparecer no seletor.\n\nNo Linux, instale e configure o Avahi para anunciar _ssh._tcp. Em outros sistemas, use software equivalente de descoberta de serviços compatível com Bonjour.</string>
+    <string name="choose_a_device">Escolha um dispositivo</string>
+    <string name="looking_for_devices">Procurando dispositivos…</string>
+    <string name="no_devices_found">Nenhum dispositivo encontrado.</string>
+    <string name="bound_format">Vinculado a %1$s</string>
+    <string name="service_options">Opções do serviço</string>
+    <string name="service_options_text">Você pode atualizar as informações do serviço ou desvincular do serviço.</string>
+    <string name="unbind">Desvincular</string>
+    <string name="service_updated">Serviço atualizado</string>
+    <string name="no_change_detected">Nenhuma alteração detectada</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Controle</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Comando excluído</string>
     <string name="repeat_command_while_pressed">Repetir comando enquanto o botão estiver pressionado</string>
     <string name="long_press_command">Comando de toque longo</string>
+    <string name="tap_long_press_tab">Toque / toque longo</string>
+    <string name="press_release_tab">Pressionar / soltar</string>
+    <string name="press_release_mode_description">Use estes comandos para executar uma ação ao pressionar o botão e outra ao soltá-lo.</string>
+    <string name="press_command">Comando ao pressionar</string>
+    <string name="release_command">Comando ao soltar</string>
+    <string name="configure_physical_keys">Configurar teclas físicas</string>
+    <string name="physical_key_bindings_description">Esses vínculos só ficam ativos na aba Controle.</string>
+    <string name="bind_physical_key">Vincular tecla física</string>
+    <string name="press_physical_key_now">Pressione uma tecla física agora…</string>
+    <string name="tap_bound_key_to_remove">Toque em uma tecla vinculada para removê-la.</string>
+    <string name="rebind_physical_key_title">Vincular tecla física novamente?</string>
+    <string name="rebind_physical_key_message">Esta tecla já está vinculada a %1$s. Vincular novamente para %2$s?</string>
+    <string name="rebind">Vincular novamente</string>
+    <string name="command_is_not_a_tap_command">O comando não é um comando de toque.</string>
     <string name="key_title_format">Tecla: %s</string>
     <string name="fullscreen">Tela cheia</string>
     <string name="exit_fullscreen">Sair da tela cheia</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Executar comando em segundo plano</string>
     <string name="shortcut_label">Rótulo do atalho</string>
     <string name="connecting">Conectando…</string>
+    <string name="connected">Conectado</string>
+    <string name="disconnected">Desconectado</string>
     <string name="executing_command">Executando comando…</string>
     <string name="executing_on">Executando em %s</string>
     <string name="sharing_to">Compartilhando com %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Erro ao ler o volume. Instale o pactl.</string>
     <string name="volume_format">Volume: %s</string>
     <string name="volume_muted_format">Volume: %s (mudo)</string>
+    <string name="allow_local_network_access">Permitir acesso à rede local</string>
+    <string name="local_network_access_permission_explanation">Este host está na sua rede local. O Android agora mostrará uma solicitação de permissão perguntando se este app pode fazer conexões com dispositivos locais.\n\nToque em "Allow" para continuar.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Voltar</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Verificação rigorosa da chave do host</string>
     <string name="allow_password_prompting">Permitir solicitação de senha</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Chaves SSH</string>
     <string name="ssh_key">Chave SSH</string>
     <string name="add_ssh_key">Adicionar chave SSH</string>
@@ -274,8 +311,38 @@
     <string name="haptic_custom">Personalizado (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Mostrar notificação</string>
+    <string name="reuse_shell_channel">Reutilizar canal de shell</string>
+    <string name="reuse_shell_channel_subtitle">Melhora o desempenho</string>
     <string name="keep_screen_on">Manter a tela ligada</string>
+    <string name="show_when_locked">Mostrar sobre a tela de bloqueio</string>
     <string name="security">Segurança</string>
+    <string name="require_device_authentication">Exigir autenticação biométrica</string>
+    <string name="require_device_authentication_subtitle">Exigir biometria sempre que o app for aberto ou retomado</string>
+    <string name="open_settings">Abrir configurações</string>
+    <string name="authentication_method">Método de autenticação</string>
+    <string name="authentication_method_biometric_preferred">Biometria preferencial</string>
+    <string name="authentication_method_biometric_only">Somente biometria</string>
+    <string name="authentication_method_biometric_class3_only">Somente biometria classe 3 (forte)</string>
+    <string name="authentication_method_device_credential_only">Somente PIN/padrão/senha</string>
+    <string name="lock_after">Bloquear após</string>
+    <string name="lock_after_explanation">Por quanto tempo o app pode ficar em segundo plano antes que a autenticação seja exigida novamente.</string>
+    <string name="immediately">Imediatamente</string>
+    <string name="never">Nunca</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d segundo</item>
+        <item quantity="many">%d segundos</item>
+        <item quantity="other">%d segundos</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minutos</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hora</item>
+        <item quantity="many">%d horas</item>
+        <item quantity="other">%d horas</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Gerencie chaves SSH para autenticação</string>
     <string name="known_hosts">Hosts conhecidos</string>
     <string name="known_hosts_subtitle">Gerencie chaves e certificados de host confiáveis</string>
@@ -336,7 +403,20 @@
     <string name="scan_qr_code_certificate_prompt">Escaneie um código QR para importar certificado SSH</string>
     <string name="qr_code_content_description">Código QR</string>
     <string name="import_settings_title">Importar configurações</string>
-    <string name="import_settings_text">Em caso de conflitos com hosts existentes, deseja atualizar ou duplicar?\n\nVocê também pode escolher Substituir, que excluirá todos os hosts existentes.</string>
+    <string name="import_settings_merge_explanation">Mesclar atualiza hosts que correspondem pelo ID interno. Todos os outros hosts importados serão adicionados como novos hosts.</string>
+    <string name="import_settings_no_hosts_text">Esta importação não contém hosts. Apenas configurações e outros dados não relacionados a hosts serão importados.</string>
+    <string name="import_settings_no_conflicts_text">Nenhum desses hosts corresponde aos seus hosts existentes.</string>
+    <string name="import_settings_replace_text">Você pode escolher Substituir para excluir todos os hosts existentes antes de importar.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Esta importação contém %d host.</item>
+        <item quantity="many">Esta importação contém %d hosts.</item>
+        <item quantity="other">Esta importação contém %d hosts.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Você já tem %d desses hosts.</item>
+        <item quantity="many">Você já tem %d desses hosts.</item>
+        <item quantity="other">Você já tem %d desses hosts.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d host importado com sucesso.</item>
         <item quantity="many">%d hosts importados com sucesso.</item>
@@ -347,7 +427,7 @@
     <string name="about_app">Sobre o SSH Remote</string>
     <string name="app_version">Versão do app</string>
     <string name="author">Autor</string>
-    <string name="author_name">Desenvolvido por Stefan Sundin</string>
+    <string name="author_name">Desenvolvido por Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Doar</string>
     <string name="support_developer">Apoie o desenvolvedor</string>
     <string name="license">Licença</string>
@@ -382,6 +462,15 @@
     <string name="shortcut_remote_control_key_not_found">A ação do atalho não é mais compatível.</string>
     <string name="shortcut_save_changes_before_using">Salve suas alterações no controle remoto antes de usar atalhos.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App bloqueado</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="authentication_not_configured">Nenhuma autenticação de dispositivo compatível está disponível. Tente configurar um PIN nas configurações do dispositivo.</string>
+    <string name="authentication_mode_unavailable">O modo de autenticação %s não está disponível no seu dispositivo.</string>
+    <string name="authentication_request_title">Desbloquear SSH Remote</string>
+    <string name="biometric_error_none_enrolled">O autenticador não está cadastrado</string>
+    <string name="biometric_error_no_hardware">Hardware do autenticador não presente</string>
+
     <!-- Share -->
     <string name="sharing">Compartilhamento</string>
     <string name="share_target_enabled">Ativar destino de compartilhamento</string>
@@ -395,5 +484,16 @@
     <string name="use_keyboard_type_command">Usar comando de digitação do teclado</string>
     <string name="custom_share_command">Comando de compartilhamento personalizado</string>
     <string name="share_command_placeholder">%s será substituído pelo texto compartilhado</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Selecionar título</string>
+    <string name="select_paragraph">Selecionar parágrafo</string>
+    <string name="select_block">Selecionar bloco</string>
+    <string name="select_quote">Selecionar citação</string>
+    <string name="select_list">Selecionar lista</string>
+    <string name="select_list_item">Selecionar item da lista</string>
+    <string name="select_table_cell">Selecionar célula da tabela</string>
+    <string name="select_table_row">Selecionar linha da tabela</string>
+    <string name="select_full_table">Selecionar tabela completa</string>
 
 </resources>

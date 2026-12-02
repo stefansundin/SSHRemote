@@ -8,7 +8,9 @@
     <string name="close">Zapri</string>
     <string name="error">Napaka</string>
     <string name="error_format">Napaka: %s</string>
+    <string name="error_code_format">Koda napake: %d</string>
     <string name="copy">Kopiraj</string>
+    <string name="copied">Kopirano</string>
     <string name="share">Deli</string>
     <string name="edit">Uredi</string>
     <string name="delete">Izbriši</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Ime (neobvezno)</string>
     <string name="loading">Nalaganje…</string>
     <string name="update">Posodobi</string>
+    <string name="merge">Združi</string>
     <string name="duplicate">Podvoji</string>
     <string name="replace">Zamenjaj</string>
+    <string name="cont">Nadaljuj</string>
     <string name="permission_denied">Dovoljenje zavrnjeno</string>
     <string name="reset">Ponastavi</string>
     <string name="reset_to_default">Ponastavi na privzeto</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Ni najdenih zadetkov</string>
     <string name="search_match_position">Zadetek %1$d od %2$d</string>
     <string name="search_next_match">Naslednji zadetek</string>
+    <string name="retry">Poskusi znova</string>
+    <string name="check_for_updates">Preveri posodobitve</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Gostitelji</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Vnesite novo geslo ali pustite prazno, da ga počistite</string>
     <string name="optional_password_prompt">Neobvezno; če ni podano, boste pozvani k vnosu</string>
     <string name="optional">Neobvezno</string>
-    <string name="re_enter">Ponovno vnesi</string>
+    <string name="re_enter">Ponovno vnesi</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Spremeni ali počisti</string>
     <string name="unsaved_changes_title">Neshranjene spremembe</string>
     <string name="unsaved_changes_text">Ali želite gostitelja shraniti, preden zapustite stran?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Izberite gostitelja</string>
     <string name="no_hosts_found">Ni najdenih gostiteljev</string>
+    <string name="discover_local_ssh_server">Poišči lokalni strežnik SSH</string>
+    <string name="discover_ssh_server">Poišči strežnik SSH</string>
+    <string name="ssh_discovery_requirements_text">Strežnik mora oglaševati storitev SSH prek mDNS/DNS-SD, da se prikaže v izbirniku.\n\nV Linuxu namestite in nastavite Avahi, da se oglašuje _ssh._tcp. V drugih sistemih uporabite enakovredno programsko opremo za odkrivanje storitev, združljivo z Bonjour.</string>
+    <string name="choose_a_device">Izberite napravo</string>
+    <string name="looking_for_devices">Iskanje naprav…</string>
+    <string name="no_devices_found">Ni najdenih naprav.</string>
+    <string name="bound_format">Povezano z %1$s</string>
+    <string name="service_options">Možnosti storitve</string>
+    <string name="service_options_text">Lahko osvežite podatke o storitvi ali prekinete povezavo s storitvijo.</string>
+    <string name="unbind">Prekini povezavo</string>
+    <string name="service_updated">Storitev posodobljena</string>
+    <string name="no_change_detected">Spremembe niso zaznane</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Daljinec</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Ukaz izbrisan</string>
     <string name="repeat_command_while_pressed">Ponavljaj ukaz, dokler je gumb pritisnjen</string>
     <string name="long_press_command">Ukaz za dolg pritisk</string>
+    <string name="tap_long_press_tab">Tap / dolg pritisk</string>
+    <string name="press_release_tab">Pritisk / spust</string>
+    <string name="press_release_mode_description">S temi ukazi izvedete eno dejanje ob pritisku gumba in drugo ob spustu.</string>
+    <string name="press_command">Ukaz ob pritisku</string>
+    <string name="release_command">Ukaz ob spustu</string>
+    <string name="configure_physical_keys">Nastavi fizične tipke</string>
+    <string name="physical_key_bindings_description">Te vezave so aktivne samo na zavihku Daljinec.</string>
+    <string name="bind_physical_key">Veži fizično tipko</string>
+    <string name="press_physical_key_now">Zdaj pritisnite fizično tipko…</string>
+    <string name="tap_bound_key_to_remove">Tapnite vezano tipko, da jo odstranite.</string>
+    <string name="rebind_physical_key_title">Ponovno vezati fizično tipko?</string>
+    <string name="rebind_physical_key_message">Ta tipka je že vezana na %1$s. Jo želite namesto tega vezati na %2$s?</string>
+    <string name="rebind">Ponovno veži</string>
+    <string name="command_is_not_a_tap_command">Ukaz ni ukaz za tap.</string>
     <string name="key_title_format">Tipka: %s</string>
     <string name="fullscreen">Celozaslonski način</string>
     <string name="exit_fullscreen">Izhod iz celozaslonskega načina</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Zaženi ukaz v ozadju</string>
     <string name="shortcut_label">Oznaka bližnjice</string>
     <string name="connecting">Povezovanje…</string>
+    <string name="connected">Povezano</string>
+    <string name="disconnected">Prekinjeno</string>
     <string name="executing_command">Izvajanje ukaza…</string>
     <string name="executing_on">Izvajanje na %s</string>
     <string name="sharing_to">Deljenje z %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Napaka pri branju glasnosti. Namestite pactl.</string>
     <string name="volume_format">Glasnost: %s</string>
     <string name="volume_muted_format">Glasnost: %s (utišano)</string>
+    <string name="allow_local_network_access">Dovoli dostop do lokalnega omrežja</string>
+    <string name="local_network_access_permission_explanation">Ta gostitelj je v vašem lokalnem omrežju. Android bo zdaj prikazal dovoljenje, ali naj ta aplikacija sme vzpostavljati povezave z lokalnimi napravami.\n\nZa nadaljevanje tapnite \"Dovoli\".</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Nazaj</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Strogo preverjanje ključa gostitelja</string>
     <string name="allow_password_prompting">Dovoli poziv za geslo</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Ključi SSH</string>
     <string name="ssh_key">Ključ SSH</string>
     <string name="add_ssh_key">Dodaj ključ SSH</string>
@@ -275,8 +312,41 @@
     <string name="haptic_custom">Po meri (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Pokaži obvestilo</string>
+    <string name="reuse_shell_channel">Ponovno uporabi kanal lupine</string>
+    <string name="reuse_shell_channel_subtitle">Izboljša zmogljivost</string>
     <string name="keep_screen_on">Ohrani zaslon vklopljen</string>
+    <string name="show_when_locked">Prikaži nad zaklenjenim zaslonom</string>
     <string name="security">Varnost</string>
+    <string name="require_device_authentication">Zahtevaj biometrično preverjanje</string>
+    <string name="require_device_authentication_subtitle">Zahtevaj biometrijo ob vsakem odprtju aplikacije ali vrnitvi vanjo</string>
+    <string name="open_settings">Odpri nastavitve</string>
+    <string name="authentication_method">Način preverjanja pristnosti</string>
+    <string name="authentication_method_biometric_preferred">Prednostno biometrija</string>
+    <string name="authentication_method_biometric_only">Samo biometrija</string>
+    <string name="authentication_method_biometric_class3_only">Samo biometrija razreda 3 (močna)</string>
+    <string name="authentication_method_device_credential_only">Samo PIN/vzorec/geslo</string>
+    <string name="lock_after">Zakleni po</string>
+    <string name="lock_after_explanation">Kako dolgo lahko aplikacija ostane v ozadju, preden je spet zahtevano preverjanje pristnosti.</string>
+    <string name="immediately">Takoj</string>
+    <string name="never">Nikoli</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekunda</item>
+        <item quantity="two">%d sekundi</item>
+        <item quantity="few">%d sekunde</item>
+        <item quantity="other">%d sekund</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="two">%d minuti</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ura</item>
+        <item quantity="two">%d uri</item>
+        <item quantity="few">%d ure</item>
+        <item quantity="other">%d ur</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Upravljajte ključe SSH za overjanje</string>
     <string name="known_hosts">Znani gostitelji</string>
     <string name="known_hosts_subtitle">Upravljajte zaupanja vredne ključe in potrdila gostiteljev</string>
@@ -337,7 +407,22 @@
     <string name="scan_qr_code_certificate_prompt">Skenirajte kodo QR za uvoz potrdila SSH</string>
     <string name="qr_code_content_description">Koda QR</string>
     <string name="import_settings_title">Uvozi nastavitve</string>
-    <string name="import_settings_text">Če pride do sporov z obstoječimi gostitelji, ali jih želite posodobiti ali podvojiti?\n\nIzberete lahko tudi Zamenjaj, kar bo izbrisalo vse obstoječe gostitelje.</string>
+    <string name="import_settings_merge_explanation">Združevanje posodobi gostitelje, ki se ujemajo po internem ID-ju. Vsi ostali uvoženi gostitelji bodo dodani kot novi.</string>
+    <string name="import_settings_no_hosts_text">Ta uvoz ne vsebuje nobenih gostiteljev. Uvožene bodo samo nastavitve in drugi podatki, ki niso gostitelji.</string>
+    <string name="import_settings_no_conflicts_text">Noben od teh gostiteljev se ne ujema z vašimi obstoječimi gostitelji.</string>
+    <string name="import_settings_replace_text">Izberete lahko Zamenjaj in pred uvozom izbrišete vse obstoječe gostitelje.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Ta uvoz vsebuje %d gostitelja.</item>
+        <item quantity="two">Ta uvoz vsebuje %d gostitelja.</item>
+        <item quantity="few">Ta uvoz vsebuje %d gostitelje.</item>
+        <item quantity="other">Ta uvoz vsebuje %d gostiteljev.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">%d od teh gostiteljev že imate.</item>
+        <item quantity="two">%d od teh gostiteljev že imate.</item>
+        <item quantity="few">%d od teh gostiteljev že imate.</item>
+        <item quantity="other">%d od teh gostiteljev že imate.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Uspešno uvožen %d gostitelj.</item>
         <item quantity="two">Uspešno uvožena %d gostitelja.</item>
@@ -349,7 +434,7 @@
     <string name="about_app">O aplikaciji SSH Remote</string>
     <string name="app_version">Različica aplikacije</string>
     <string name="author">Avtor</string>
-    <string name="author_name">Razvil Stefan Sundin</string>
+    <string name="author_name">Razvil Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Doniraj</string>
     <string name="support_developer">Podprite razvijalca</string>
     <string name="license">Licenca</string>
@@ -384,6 +469,15 @@
     <string name="shortcut_remote_control_key_not_found">Dejanje bližnjice ni več podprto.</string>
     <string name="shortcut_save_changes_before_using">Pred uporabo bližnjic najprej shranite spremembe daljinca.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplikacija zaklenjena</string>
+    <string name="unlock">Odkleni</string>
+    <string name="authentication_not_configured">Podprto preverjanje pristnosti naprave ni na voljo. Poskusite nastaviti PIN v nastavitvah naprave.</string>
+    <string name="authentication_mode_unavailable">Način preverjanja pristnosti %s na vaši napravi ni na voljo.</string>
+    <string name="authentication_request_title">Odkleni SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Overitelj ni vpisan</string>
+    <string name="biometric_error_no_hardware">Strojna oprema overitelja ni prisotna</string>
+
     <!-- Share -->
     <string name="sharing">Deljenje</string>
     <string name="share_target_enabled">Omogoči cilj za deljenje</string>
@@ -397,5 +491,16 @@
     <string name="use_keyboard_type_command">Uporabi ukaz za tipkanje s tipkovnico</string>
     <string name="custom_share_command">Ukaz za deljenje po meri</string>
     <string name="share_command_placeholder">%s bo zamenjan z deljenim besedilom</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Izberi naslov</string>
+    <string name="select_paragraph">Izberi odstavek</string>
+    <string name="select_block">Izberi blok</string>
+    <string name="select_quote">Izberi citat</string>
+    <string name="select_list">Izberi seznam</string>
+    <string name="select_list_item">Izberi element seznama</string>
+    <string name="select_table_cell">Izberi celico tabele</string>
+    <string name="select_table_row">Izberi vrstico tabele</string>
+    <string name="select_full_table">Izberi celotno tabelo</string>
 
 </resources>

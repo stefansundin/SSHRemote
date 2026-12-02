@@ -8,7 +8,9 @@
     <string name="close">閉じる</string>
     <string name="error">エラー</string>
     <string name="error_format">エラー: %s</string>
+    <string name="error_code_format">エラーコード: %d</string>
     <string name="copy">コピー</string>
+    <string name="copied">コピーしました</string>
     <string name="share">共有</string>
     <string name="edit">編集</string>
     <string name="delete">削除</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">名前（任意）</string>
     <string name="loading">読み込み中…</string>
     <string name="update">更新</string>
+    <string name="merge">マージ</string>
     <string name="duplicate">複製</string>
     <string name="replace">置き換え</string>
+    <string name="cont">続行</string>
     <string name="permission_denied">権限が拒否されました</string>
     <string name="reset">リセット</string>
     <string name="reset_to_default">デフォルトにリセット</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">一致するものが見つかりません</string>
     <string name="search_match_position">%2$d 件中 %1$d 件目</string>
     <string name="search_next_match">次の一致</string>
+    <string name="retry">再試行</string>
+    <string name="check_for_updates">更新を確認</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ホスト</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">新しいパスワードを入力するか、空欄のままにして削除してください</string>
     <string name="optional_password_prompt">任意。指定しない場合は後で入力を求められます</string>
     <string name="optional">任意</string>
-    <string name="re_enter">再入力</string>
+    <string name="re_enter">再入力</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">変更またはクリア</string>
     <string name="unsaved_changes_title">未保存の変更</string>
     <string name="unsaved_changes_text">移動する前にこのホストを保存しますか？</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ホストを選択</string>
     <string name="no_hosts_found">ホストが見つかりません</string>
+    <string name="discover_local_ssh_server">ローカルの SSH サーバーを検出</string>
+    <string name="discover_ssh_server">SSH サーバーを検出</string>
+    <string name="ssh_discovery_requirements_text">一覧に表示されるには、サーバーが mDNS/DNS-SD で SSH サービスを広告している必要があります。\n\nLinux では Avahi をインストールして設定し、_ssh._tcp が通知されるようにしてください。他のシステムでは、同等の Bonjour 互換サービス検出ソフトウェアを使用してください。</string>
+    <string name="choose_a_device">デバイスを選択</string>
+    <string name="looking_for_devices">デバイスを検索中…</string>
+    <string name="no_devices_found">デバイスが見つかりません。</string>
+    <string name="bound_format">%1$s にバインド済み</string>
+    <string name="service_options">サービスオプション</string>
+    <string name="service_options_text">サービス情報を更新したり、サービスとのバインドを解除したりできます。</string>
+    <string name="unbind">バインド解除</string>
+    <string name="service_updated">サービス情報を更新しました</string>
+    <string name="no_change_detected">変更は検出されませんでした</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">リモート</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">コマンドを削除しました</string>
     <string name="repeat_command_while_pressed">ボタンを押している間コマンドを繰り返す</string>
     <string name="long_press_command">長押しコマンド</string>
+    <string name="tap_long_press_tab">タップ / 長押し</string>
+    <string name="press_release_tab">押下 / 解放</string>
+    <string name="press_release_mode_description">ボタンを押したときと離したときに別々の操作を実行します。</string>
+    <string name="press_command">押下コマンド</string>
+    <string name="release_command">解放コマンド</string>
+    <string name="configure_physical_keys">物理キーを設定</string>
+    <string name="physical_key_bindings_description">これらの割り当てはリモートタブでのみ有効です。</string>
+    <string name="bind_physical_key">物理キーを割り当て</string>
+    <string name="press_physical_key_now">物理キーを押してください…</string>
+    <string name="tap_bound_key_to_remove">割り当て済みキーをタップして削除します。</string>
+    <string name="rebind_physical_key_title">物理キーを再割り当てしますか？</string>
+    <string name="rebind_physical_key_message">このキーはすでに %1$s に割り当てられています。代わりに %2$s に再割り当てしますか？</string>
+    <string name="rebind">再割り当て</string>
+    <string name="command_is_not_a_tap_command">このコマンドはタップ用コマンドではありません。</string>
     <string name="key_title_format">キー: %s</string>
     <string name="fullscreen">全画面</string>
     <string name="exit_fullscreen">全画面を終了</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">バックグラウンドでコマンドを実行</string>
     <string name="shortcut_label">ショートカットラベル</string>
     <string name="connecting">接続中…</string>
+    <string name="connected">接続しました</string>
+    <string name="disconnected">切断しました</string>
     <string name="executing_command">コマンドを実行中…</string>
     <string name="executing_on">%s で実行中</string>
     <string name="sharing_to">%s に共有中</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">音量の読み取りエラーです。pactl をインストールしてください。</string>
     <string name="volume_format">音量: %s</string>
     <string name="volume_muted_format">音量: %s（ミュート）</string>
+    <string name="allow_local_network_access">ローカルネットワークへのアクセスを許可</string>
+    <string name="local_network_access_permission_explanation">このホストはローカルネットワーク上にあります。Android は、このアプリにローカルデバイスへの接続を許可するかどうかを確認する権限ダイアログを表示します。\n\n続行するには「許可」をタップしてください。</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">戻る</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">厳格なホスト鍵チェック</string>
     <string name="allow_password_prompting">パスワード入力の要求を許可</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH 鍵</string>
     <string name="ssh_key">SSH 鍵</string>
     <string name="add_ssh_key">SSH 鍵を追加</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">カスタム（%d ms）</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">通知を表示</string>
+    <string name="reuse_shell_channel">シェルチャネルを再利用</string>
+    <string name="reuse_shell_channel_subtitle">パフォーマンスを向上</string>
     <string name="keep_screen_on">画面を常にオンにする</string>
+    <string name="show_when_locked">ロック画面の上に表示</string>
     <string name="security">セキュリティ</string>
+    <string name="require_device_authentication">生体認証を必須にする</string>
+    <string name="require_device_authentication_subtitle">アプリを開いたときや戻ったときに毎回生体認証を要求</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="authentication_method">認証方法</string>
+    <string name="authentication_method_biometric_preferred">生体認証を優先</string>
+    <string name="authentication_method_biometric_only">生体認証のみ</string>
+    <string name="authentication_method_biometric_class3_only">生体認証クラス3（強）のみ</string>
+    <string name="authentication_method_device_credential_only">PIN/パターン/パスワードのみ</string>
+    <string name="lock_after">次の時間でロック</string>
+    <string name="lock_after_explanation">再び認証が必要になるまでに、アプリをバックグラウンドに置いておける時間です。</string>
+    <string name="immediately">すぐに</string>
+    <string name="never">しない</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
     <string name="ssh_keys_subtitle">認証用の SSH 鍵を管理</string>
     <string name="known_hosts">既知のホスト</string>
     <string name="known_hosts_subtitle">信頼するホスト鍵と証明書を管理</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">QR コードをスキャンして SSH 証明書をインポート</string>
     <string name="qr_code_content_description">QR コード</string>
     <string name="import_settings_title">設定をインポート</string>
-    <string name="import_settings_text">既存のホストと競合する場合、更新しますか、それとも複製しますか？\n\n置き換えを選ぶと、既存のすべてのホストが削除されます。</string>
+    <string name="import_settings_merge_explanation">マージでは、内部 ID が一致するホストを更新します。それ以外のインポートされたホストは新しいホストとして追加されます。</string>
+    <string name="import_settings_no_hosts_text">このインポートにはホストが含まれていません。設定やその他のホスト以外のデータのみがインポートされます。</string>
+    <string name="import_settings_no_conflicts_text">これらのホストはいずれも既存のホストと一致しません。</string>
+    <string name="import_settings_replace_text">置き換えを選ぶと、インポート前に既存のホストをすべて削除できます。</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">このインポートには %d 個のホストが含まれています。</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">これらのホストのうち %d 個はすでに存在します。</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">%d 個のホストを正常にインポートしました。</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">SSH Remote について</string>
     <string name="app_version">アプリのバージョン</string>
     <string name="author">作者</string>
-    <string name="author_name">開発者: Stefan Sundin</string>
+    <string name="author_name">開発者: Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">寄付</string>
     <string name="support_developer">開発者を支援</string>
     <string name="license">ライセンス</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">ショートカットの操作は現在サポートされていません。</string>
     <string name="shortcut_save_changes_before_using">ショートカットを使う前に、リモートコントロールの変更を保存してください。</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">アプリはロックされています</string>
+    <string name="unlock">ロック解除</string>
+    <string name="authentication_not_configured">このデバイスでは生体認証を利用できません</string>
+    <string name="authentication_mode_unavailable">認証モード %s はお使いのデバイスでは利用できません。</string>
+    <string name="authentication_request_title">SSH Remote のロックを解除</string>
+    <string name="biometric_error_none_enrolled">認証システムが登録されていません</string>
+    <string name="biometric_error_no_hardware">認証用ハードウェアがありません</string>
+
     <!-- Share -->
     <string name="sharing">共有</string>
     <string name="share_target_enabled">共有ターゲットを有効にする</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">キーボード入力コマンドを使用</string>
     <string name="custom_share_command">カスタム共有コマンド</string>
     <string name="share_command_placeholder">%s は共有されたテキストに置き換えられます</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">見出しを選択</string>
+    <string name="select_paragraph">段落を選択</string>
+    <string name="select_block">ブロックを選択</string>
+    <string name="select_quote">引用を選択</string>
+    <string name="select_list">リストを選択</string>
+    <string name="select_list_item">リスト項目を選択</string>
+    <string name="select_table_cell">表のセルを選択</string>
+    <string name="select_table_row">表の行を選択</string>
+    <string name="select_full_table">表全体を選択</string>
 
 </resources>

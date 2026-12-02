@@ -8,7 +8,9 @@
     <string name="close">Funga</string>
     <string name="error">Hitilafu</string>
     <string name="error_format">Hitilafu: %s</string>
+    <string name="error_code_format">Msimbo wa hitilafu: %d</string>
     <string name="copy">Nakili</string>
+    <string name="copied">Imenakiliwa</string>
     <string name="share">Shiriki</string>
     <string name="edit">Hariri</string>
     <string name="delete">Futa</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Jina (si lazima)</string>
     <string name="loading">Inapakia…</string>
     <string name="update">Sasisha</string>
+    <string name="merge">Unganisha</string>
     <string name="duplicate">Nakili mara mbili</string>
     <string name="replace">Badilisha</string>
+    <string name="cont">Endelea</string>
     <string name="permission_denied">Ruhusa imekataliwa</string>
     <string name="reset">Weka upya</string>
     <string name="reset_to_default">Rudisha kwenye chaguomsingi</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Hakuna matokeo yaliyopatikana</string>
     <string name="search_match_position">Matokeo %1$d ya %2$d</string>
     <string name="search_next_match">Matokeo yanayofuata</string>
+    <string name="retry">Jaribu tena</string>
+    <string name="check_for_updates">Angalia masasisho</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosti</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Weka nenosiri jipya, au acha tupu ili kuliondoa</string>
     <string name="optional_password_prompt">Si lazima, utaombwa baadaye kama halijatolewa</string>
     <string name="optional">Si lazima</string>
-    <string name="re_enter">Weka tena</string>
+    <string name="re_enter">Weka tena</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Badilisha au Ondoa</string>
     <string name="unsaved_changes_title">Mabadiliko ambayo hayajahifadhiwa</string>
     <string name="unsaved_changes_text">Unataka kuhifadhi hosti kabla ya kuondoka?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Chagua hosti</string>
     <string name="no_hosts_found">Hakuna hosti zilizopatikana</string>
+    <string name="discover_local_ssh_server">Gundua seva ya SSH ya ndani</string>
+    <string name="discover_ssh_server">Gundua seva ya SSH</string>
+    <string name="ssh_discovery_requirements_text">Seva lazima itangaze huduma ya SSH kupitia mDNS/DNS-SD ili ionekane kwenye kiteuzi.\n\nKwenye Linux, sakinisha na usanidi Avahi ili _ssh._tcp itangazwe. Kwenye mifumo mingine, tumia programu inayolingana ya ugunduzi wa huduma inayooana na Bonjour.</string>
+    <string name="choose_a_device">Chagua kifaa</string>
+    <string name="looking_for_devices">Inatafuta vifaa…</string>
+    <string name="no_devices_found">Hakuna vifaa vilivyopatikana.</string>
+    <string name="bound_format">Imefungwa kwa %1$s</string>
+    <string name="service_options">Chaguo za huduma</string>
+    <string name="service_options_text">Unaweza kuonyesha upya taarifa za huduma au kufungua muunganisho wa huduma.</string>
+    <string name="unbind">Fungua muunganisho</string>
+    <string name="service_updated">Huduma imesasishwa</string>
+    <string name="no_change_detected">Hakuna mabadiliko yaliyogunduliwa</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Kidhibiti</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Amri imefutwa</string>
     <string name="repeat_command_while_pressed">Rudia amri huku kitufe kimebanwa</string>
     <string name="long_press_command">Amri ya kubonyeza kwa muda mrefu</string>
+    <string name="tap_long_press_tab">Gusa / bonyeza kwa muda mrefu</string>
+    <string name="press_release_tab">Bonyeza / achia</string>
+    <string name="press_release_mode_description">Tumia amri hizi kuendesha kitendo kimoja kitufe kinapobanwa na kingine kinapoachiwa.</string>
+    <string name="press_command">Amri ya kubonyeza</string>
+    <string name="release_command">Amri ya kuachia</string>
+    <string name="configure_physical_keys">Sanidi vitufe vya kimwili</string>
+    <string name="physical_key_bindings_description">Mifungamanisho hii inafanya kazi kwenye kichupo cha Kidhibiti pekee.</string>
+    <string name="bind_physical_key">Fungamanisha kitufe cha kimwili</string>
+    <string name="press_physical_key_now">Bonyeza kitufe cha kimwili sasa…</string>
+    <string name="tap_bound_key_to_remove">Gusa kitufe kilichofungamanishwa ili kukiondoa.</string>
+    <string name="rebind_physical_key_title">Fungamanisha upya kitufe cha kimwili?</string>
+    <string name="rebind_physical_key_message">Kitufe hiki tayari kimefungamanishwa na %1$s. Ungependa kukifungamanisha upya kwa %2$s badala yake?</string>
+    <string name="rebind">Fungamanisha upya</string>
+    <string name="command_is_not_a_tap_command">Amri si amri ya kugusa.</string>
     <string name="key_title_format">Kitufe: %s</string>
     <string name="fullscreen">Skrini nzima</string>
     <string name="exit_fullscreen">Toka kwenye skrini nzima</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Endesha amri chinichini</string>
     <string name="shortcut_label">Lebo ya njia ya mkato</string>
     <string name="connecting">Inaunganisha…</string>
+    <string name="connected">Imeunganishwa</string>
+    <string name="disconnected">Imetenganishwa</string>
     <string name="executing_command">Inatekeleza amri…</string>
     <string name="executing_on">Inatekeleza kwenye %s</string>
     <string name="sharing_to">Inashiriki kwa %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Hitilafu ya kusoma sauti. Tafadhali sakinisha pactl.</string>
     <string name="volume_format">Sauti: %s</string>
     <string name="volume_muted_format">Sauti: %s (imenyamazishwa)</string>
+    <string name="allow_local_network_access">Ruhusu ufikiaji wa mtandao wa ndani</string>
+    <string name="local_network_access_permission_explanation">Hosti hii iko kwenye mtandao wako wa ndani. Android sasa itaonyesha ombi la ruhusa ikiuliza kama programu hii iruhusiwe kuunganisha kwenye vifaa vya ndani.\n\nGusa \"Ruhusu\" ili kuendelea.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Rudi</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Ukaguzi mkali wa ufunguo wa hosti</string>
     <string name="allow_password_prompting">Ruhusu kuombwa nenosiri</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Funguo za SSH</string>
     <string name="ssh_key">Ufunguo wa SSH</string>
     <string name="add_ssh_key">Ongeza Ufunguo wa SSH</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Maalum (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Onyesha arifa</string>
+    <string name="reuse_shell_channel">Tumia tena chaneli ya shell</string>
+    <string name="reuse_shell_channel_subtitle">Huboresha utendaji</string>
     <string name="keep_screen_on">Weka skrini iendelee kuwaka</string>
+    <string name="show_when_locked">Onyesha juu ya skrini iliyofungwa</string>
     <string name="security">Usalama</string>
+    <string name="require_device_authentication">Hitaji uthibitishaji wa bayometriki</string>
+    <string name="require_device_authentication_subtitle">Hitaji bayometriki kila mara programu inapofunguliwa au kurejeshwa</string>
+    <string name="open_settings">Fungua mipangilio</string>
+    <string name="authentication_method">Njia ya uthibitishaji</string>
+    <string name="authentication_method_biometric_preferred">Bayometriki inapendekezwa</string>
+    <string name="authentication_method_biometric_only">Bayometriki pekee</string>
+    <string name="authentication_method_biometric_class3_only">Bayometriki daraja la 3 (imara) pekee</string>
+    <string name="authentication_method_device_credential_only">PIN/mchoro/nenosiri pekee</string>
+    <string name="lock_after">Funga baada ya</string>
+    <string name="lock_after_explanation">Muda ambao programu inaweza kuwa chinichini kabla uthibitishaji kuhitajika tena.</string>
+    <string name="immediately">Mara moja</string>
+    <string name="never">Kamwe</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">Sekunde %d</item>
+        <item quantity="other">Sekunde %d</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">Dakika %d</item>
+        <item quantity="other">Dakika %d</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">Saa %d</item>
+        <item quantity="other">Saa %d</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Dhibiti funguo za SSH kwa uthibitishaji</string>
     <string name="known_hosts">Hosti Zinazojulikana</string>
     <string name="known_hosts_subtitle">Dhibiti funguo na vyeti vya hosti vinavyoaminika</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skani msimbo wa QR ili kuingiza cheti cha SSH</string>
     <string name="qr_code_content_description">Msimbo wa QR</string>
     <string name="import_settings_title">Ingiza mipangilio</string>
-    <string name="import_settings_text">Ikiwa kuna migongano na hosti zilizopo, unataka kusasisha au kunakili mara mbili?\n\nPia unaweza kuchagua Badilisha, jambo ambalo litafuta hosti zote zilizopo.</string>
+    <string name="import_settings_merge_explanation">Kuunganisha husasisha hosti zinazolingana kwa kitambulisho cha ndani. Hosti zote nyingine zilizoingizwa zitaongezwa kama hosti mpya.</string>
+    <string name="import_settings_no_hosts_text">Uingizaji huu hauna hosti zozote. Ni mipangilio na data nyingine zisizo za hosti pekee zitakazoingizwa.</string>
+    <string name="import_settings_no_conflicts_text">Hakuna kati ya hosti hizi zinazolingana na hosti zako zilizopo.</string>
+    <string name="import_settings_replace_text">Unaweza kuchagua Badilisha ili kufuta hosti zote zilizopo kabla ya kuingiza.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Uingizaji huu una hosti %d.</item>
+        <item quantity="other">Uingizaji huu una hosti %d.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Tayari una %d ya hosti hizi.</item>
+        <item quantity="other">Tayari una %d ya hosti hizi.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Hosti %d imeingizwa kwa mafanikio.</item>
         <item quantity="other">Hosti %d zimeingizwa kwa mafanikio.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Kuhusu SSH Remote</string>
     <string name="app_version">Toleo la programu</string>
     <string name="author">Mwandishi</string>
-    <string name="author_name">Imetengenezwa na Stefan Sundin</string>
+    <string name="author_name">Imetengenezwa na Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Changia</string>
     <string name="support_developer">Muunge mkono msanidi</string>
     <string name="license">Leseni</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Kitendo cha njia ya mkato hakitumiki tena.</string>
     <string name="shortcut_save_changes_before_using">Tafadhali hifadhi mabadiliko ya kidhibiti cha mbali kabla ya kutumia njia za mkato.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Programu imefungwa</string>
+    <string name="unlock">Fungua</string>
+    <string name="authentication_not_configured">Uthibitishaji wa bayometriki haupatikani kwenye kifaa hiki</string>
+    <string name="authentication_mode_unavailable">Hali ya uthibitishaji %s haipatikani kwenye kifaa chako.</string>
+    <string name="authentication_request_title">Fungua SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Kithibitishaji hakijasajiliwa</string>
+    <string name="biometric_error_no_hardware">Vifaa vya kithibitishaji havipo</string>
+
     <!-- Share -->
     <string name="sharing">Kushiriki</string>
     <string name="share_target_enabled">Washa lengwa la kushiriki</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Tumia amri ya kibodi ya kuandika maandishi</string>
     <string name="custom_share_command">Amri maalum ya kushiriki</string>
     <string name="share_command_placeholder">%s itabadilishwa na maandishi yaliyoshirikiwa</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Chagua kichwa</string>
+    <string name="select_paragraph">Chagua aya</string>
+    <string name="select_block">Chagua blok</string>
+    <string name="select_quote">Chagua nukuu</string>
+    <string name="select_list">Chagua orodha</string>
+    <string name="select_list_item">Chagua kipengee cha orodha</string>
+    <string name="select_table_cell">Chagua kisanduku cha jedwali</string>
+    <string name="select_table_row">Chagua mstari wa jedwali</string>
+    <string name="select_full_table">Chagua jedwali lote</string>
 
 </resources>

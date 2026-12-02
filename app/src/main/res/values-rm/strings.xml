@@ -8,7 +8,9 @@
     <string name="close">Serrar</string>
     <string name="error">Errur</string>
     <string name="error_format">Errur: %s</string>
+    <string name="error_code_format">Code d\'errur: %d</string>
     <string name="copy">Copiar</string>
+    <string name="copied">Copià</string>
     <string name="share">Partir</string>
     <string name="edit">Modifitgar</string>
     <string name="delete">Stizzar</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Num (facultativ)</string>
     <string name="loading">Chargiar…</string>
     <string name="update">Actualisar</string>
+    <string name="merge">Fusiunar</string>
     <string name="duplicate">Duplicar</string>
     <string name="replace">Remplazzar</string>
+    <string name="cont">Cuntinuar</string>
     <string name="permission_denied">Permissiun refusada</string>
     <string name="reset">Redefinir</string>
     <string name="reset_to_default">Redefinir al standard</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Naginas concordanzas chattadas</string>
     <string name="search_match_position">Concordanza %1$d da %2$d</string>
     <string name="search_next_match">Proxima concordanza</string>
+    <string name="retry">Empruvar danovamain</string>
+    <string name="check_for_updates">Controllar novitads</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosts</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Endatescha in nov pled-clav, u lascha vid per al svidar</string>
     <string name="optional_password_prompt">Facultativ, vegn dumandà sche betg inditgà</string>
     <string name="optional">Facultativ</string>
-    <string name="re_enter">Endateschar danovamain</string>
+    <string name="re_enter">Endateschar danovamain</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Midar u svidar</string>
     <string name="unsaved_changes_title">Midadas betg memorisadas</string>
     <string name="unsaved_changes_text">Vuls ti memorisar il host avant che bandunar?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Tscherner in host</string>
     <string name="no_hosts_found">Nagins hosts chattads</string>
+    <string name="discover_local_ssh_server">Scuvrir server SSH local</string>
+    <string name="discover_ssh_server">Scuvrir server SSH</string>
+    <string name="ssh_discovery_requirements_text">Per cumparair en il selectur sto il server annunziar in servetsch SSH via mDNS/DNS-SD.\n\nSin Linux installescha e configurescha Avahi uschia che _ssh._tcp vegn annunzià. Sin auters sistems dovra software equivalent da scuverta da servetschs cumpatibel cun Bonjour.</string>
+    <string name="choose_a_device">Tscherner in apparat</string>
+    <string name="looking_for_devices">Tschertgar apparats…</string>
+    <string name="no_devices_found">Nagins apparats chattads.</string>
+    <string name="bound_format">Collià cun %1$s</string>
+    <string name="service_options">Opziuns dal servetsch</string>
+    <string name="service_options_text">Ti pos actualisar infurmaziuns dal servetsch u schliar la colliaziun cun il servetsch.</string>
+    <string name="unbind">Schliar colliaziun</string>
+    <string name="service_updated">Servetsch actualisà</string>
+    <string name="no_change_detected">Nagina midada detectada</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Telecomonda</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Cumond stizzà</string>
     <string name="repeat_command_while_pressed">Repeter il cumond durant che il buttun vegn tegnì premì</string>
     <string name="long_press_command">Cumond per premida lunga</string>
+    <string name="tap_long_press_tab">Toccar / premida lunga</string>
+    <string name="press_release_tab">Premair / schluppentar</string>
+    <string name="press_release_mode_description">Dovra quests cumonds per exequir in\'acziun cura che il buttun vegn premì ed in\'autra cura ch\'el vegn schluppentà.</string>
+    <string name="press_command">Cumond da premida</string>
+    <string name="release_command">Cumond da schluppentar</string>
+    <string name="configure_physical_keys">Configurar tastas fisicas</string>
+    <string name="physical_key_bindings_description">Questas attribuziuns èn activas mo en il tab Telecomonda.</string>
+    <string name="bind_physical_key">Attribuir tasta fisica</string>
+    <string name="press_physical_key_now">Prema ussa ina tasta fisica…</string>
+    <string name="tap_bound_key_to_remove">Tocca ina tasta attribuida per allontanar ella.</string>
+    <string name="rebind_physical_key_title">Reattribuir tasta fisica?</string>
+    <string name="rebind_physical_key_message">Questa tasta è gia attribuida a %1$s. Reattribuir ella a %2$s?</string>
+    <string name="rebind">Reattribuir</string>
+    <string name="command_is_not_a_tap_command">Il cumond n\'è betg in cumond da tocar.</string>
     <string name="key_title_format">Tasta: %s</string>
     <string name="fullscreen">Maletg entir</string>
     <string name="exit_fullscreen">Bandunar il maletg entir</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Exequir il cumond en il fundal</string>
     <string name="shortcut_label">Etichetta da la scursanida</string>
     <string name="connecting">Connectar…</string>
+    <string name="connected">Connectà</string>
+    <string name="disconnected">Deconnectà</string>
     <string name="executing_command">Exequir il cumond…</string>
     <string name="executing_on">Exequir sin %s</string>
     <string name="sharing_to">Partir cun %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Errur tar leger il volumen. Per plaschair installescha pactl.</string>
     <string name="volume_format">Volumen: %s</string>
     <string name="volume_muted_format">Volumen: %s (silenzià)</string>
+    <string name="allow_local_network_access">Permetter access a la rait locala</string>
+    <string name="local_network_access_permission_explanation">Quest host è en tia rait locala. Android mussa ussa ina dumonda da permissiun sche questa app dastga far colliaziuns cun apparats locals.\n\nTocca \"Permetter\" per cuntinuar.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Enavos</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Controlla stricta da la clav dal host</string>
     <string name="allow_password_prompting">Lubir da dumandar il pled-clav</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Clavs SSH</string>
     <string name="ssh_key">Clav SSH</string>
     <string name="add_ssh_key">Agiuntar clav SSH</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Persunalisà (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Mussar novitads</string>
+    <string name="reuse_shell_channel">Reutilisar il channel shell</string>
+    <string name="reuse_shell_channel_subtitle">Megliurescha la prestaziun</string>
     <string name="keep_screen_on">Laschar il visur envidà</string>
+    <string name="show_when_locked">Mussar sur il lockscreen</string>
     <string name="security">Segirezza</string>
+    <string name="require_device_authentication">Pretender autentificaziun biometrica</string>
+    <string name="require_device_authentication_subtitle">Pretender biometria mintga giada che l\'app vegn averta u returnada</string>
+    <string name="open_settings">Avrir las configuraziuns</string>
+    <string name="authentication_method">Metoda d\'autentificaziun</string>
+    <string name="authentication_method_biometric_preferred">Biometria preferida</string>
+    <string name="authentication_method_biometric_only">Mo biometria</string>
+    <string name="authentication_method_biometric_class3_only">Mo biometria da la classa 3 (ferma)</string>
+    <string name="authentication_method_device_credential_only">Mo PIN/model/pled-clav</string>
+    <string name="lock_after">Blocar suenter</string>
+    <string name="lock_after_explanation">Quant ditg che l\'app po esser en il fund davant che l\'autentificaziun è dumandada danovamain.</string>
+    <string name="immediately">Subit</string>
+    <string name="never">Mai</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d secunda</item>
+        <item quantity="other">%d secundas</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="other">%d minutas</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ura</item>
+        <item quantity="other">%d uras</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Administrar clavs SSH per l\'autentificaziun</string>
     <string name="known_hosts">Hosts enconuschents</string>
     <string name="known_hosts_subtitle">Administrar clavs e certificats da host confidads</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Scannar code QR per importar certificat SSH</string>
     <string name="qr_code_content_description">Code QR</string>
     <string name="import_settings_title">Importar parameters</string>
-    <string name="import_settings_text">En cas da conflicts cun hosts existents, vuls ti novitads actualisar u duplicar?\n\nTi pos era tscherner Remplazzar, quai che stizza tut ils hosts existents.</string>
+    <string name="import_settings_merge_explanation">Fusiunar actualisescha hosts che correspundan tenor ID intern. Tut ils auters hosts importads vegnan agiuntads sco novs hosts.</string>
+    <string name="import_settings_no_hosts_text">Quest import na cuntegna nagins hosts. Mo parameters ed autras datas senza hosts vegnan importadas.</string>
+    <string name="import_settings_no_conflicts_text">Nagin da quests hosts na correspunda cun tes hosts existents.</string>
+    <string name="import_settings_replace_text">Ti pos tscherner Remplazzar per stizzar tut ils hosts existents avant l\'import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Quest import cuntegna %d host.</item>
+        <item quantity="other">Quest import cuntegna %d hosts.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Ti has gia %d da quests hosts.</item>
+        <item quantity="other">Ti has gia %d da quests hosts.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d host importà cun success.</item>
         <item quantity="other">%d hosts importads cun success.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Davart SSH Remote</string>
     <string name="app_version">Versiun da l\'app</string>
     <string name="author">Autur</string>
-    <string name="author_name">Sviluppà da Stefan Sundin</string>
+    <string name="author_name">Sviluppà da Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Far ina donaziun</string>
     <string name="support_developer">Sustegnair il sviluppader</string>
     <string name="license">Licenza</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">L\'acziun da la scursanida na vegn betg pli sustegnida.</string>
     <string name="shortcut_save_changes_before_using">Per plaschair memorisescha tias midadas da la telecomonda avant che duvrar scursanidas.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App bloccada</string>
+    <string name="unlock">Debloccar</string>
+    <string name="authentication_not_configured">Nagina autentificaziun dad apparat sustegnida n\'è disponibla. Emprova da configurar in PIN en las configuraziuns da l\'apparat.</string>
+    <string name="authentication_mode_unavailable">Il modus d\'autentificaziun %s n\'è betg disponibel sin tes apparat.</string>
+    <string name="authentication_request_title">Debloccar SSH Remote</string>
+    <string name="biometric_error_none_enrolled">L\'autentificatur n\'è betg registrà</string>
+    <string name="biometric_error_no_hardware">Hardware da l\'autentificatur n\'è betg preschent</string>
+
     <!-- Share -->
     <string name="sharing">Partir</string>
     <string name="share_target_enabled">Activar la destinaziun da spartiziun</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Duvrar il cumond keyboard type</string>
     <string name="custom_share_command">Cumond da spartiziun persunalisà</string>
     <string name="share_command_placeholder">%s vegn remplazzà cun il text partì</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Tscherner tetel</string>
+    <string name="select_paragraph">Tscherner paragraf</string>
+    <string name="select_block">Tscherner bloc</string>
+    <string name="select_quote">Tscherner citat</string>
+    <string name="select_list">Tscherner glista</string>
+    <string name="select_list_item">Tscherner element da glista</string>
+    <string name="select_table_cell">Tscherner cella da tabella</string>
+    <string name="select_table_row">Tscherner lingia da tabella</string>
+    <string name="select_full_table">Tscherner tabella cumpletta</string>
 
 </resources>

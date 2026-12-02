@@ -8,7 +8,9 @@
     <string name="close">അടയ്ക്കുക</string>
     <string name="error">പിശക്</string>
     <string name="error_format">പിശക്: %s</string>
+    <string name="error_code_format">പിശക് കോഡ്: %d</string>
     <string name="copy">പകർത്തുക</string>
+    <string name="copied">പകർത്തി</string>
     <string name="share">പങ്കിടുക</string>
     <string name="edit">തിരുത്തുക</string>
     <string name="delete">ഇല്ലാതാക്കുക</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">പേര് (ഐച്ഛികം)</string>
     <string name="loading">ലോഡ് ചെയ്യുന്നു…</string>
     <string name="update">അപ്‌ഡേറ്റ്</string>
+    <string name="merge">ലയിപ്പിക്കുക</string>
     <string name="duplicate">പകർപ്പ് സൃഷ്ടിക്കുക</string>
     <string name="replace">പകരം വയ്ക്കുക</string>
+    <string name="cont">തുടരുക</string>
     <string name="permission_denied">അനുമതി നിഷേധിച്ചു</string>
     <string name="reset">പുനഃസജ്ജമാക്കുക</string>
     <string name="reset_to_default">ഡിഫോൾട്ടിലേക്ക് പുനഃസജ്ജമാക്കുക</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ഒന്നും കണ്ടെത്തിയില്ല</string>
     <string name="search_match_position">പൊരുത്തം %1$d / %2$d</string>
     <string name="search_next_match">അടുത്ത പൊരുത്തം</string>
+    <string name="retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="check_for_updates">അപ്‌ഡേറ്റുകൾ പരിശോധിക്കുക</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ഹോസ്റ്റുകൾ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">പുതിയ പാസ്‌വേഡ് നൽകുക, അല്ലെങ്കിൽ നീക്കാൻ ശൂന്യമായി വിടുക</string>
     <string name="optional_password_prompt">ഐച്ഛികം, നൽകാത്ത പക്ഷം പിന്നീട് ചോദിക്കും</string>
     <string name="optional">ഐച്ഛികം</string>
-    <string name="re_enter">വീണ്ടും നൽകുക</string>
+    <string name="re_enter">വീണ്ടും നൽകുക</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">മാറ്റുക അല്ലെങ്കിൽ മായ്ക്കുക</string>
     <string name="unsaved_changes_title">സംരക്ഷിക്കാത്ത മാറ്റങ്ങൾ</string>
     <string name="unsaved_changes_text">പുറത്തുകടക്കുന്നതിന് മുമ്പ് ഹോസ്റ്റ് സംരക്ഷിക്കണോ?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ഒരു ഹോസ്റ്റ് തിരഞ്ഞെടുക്കുക</string>
     <string name="no_hosts_found">ഹോസ്റ്റുകൾ കണ്ടെത്തിയില്ല</string>
+    <string name="discover_local_ssh_server">ലോക്കൽ SSH സർവർ കണ്ടെത്തുക</string>
+    <string name="discover_ssh_server">SSH സർവർ കണ്ടെത്തുക</string>
+    <string name="ssh_discovery_requirements_text">പിക്കറിൽ കാണിക്കാൻ സർവർ mDNS/DNS-SD വഴി SSH സർവീസ് അറിയിച്ചിരിക്കണം.\n\nLinux-ൽ _ssh._tcp അറിയിക്കാൻ Avahi ഇൻസ്റ്റാൾ ചെയ്ത് ക്രമീകരിക്കുക. മറ്റു സിസ്റ്റങ്ങളിലെങ്കിൽ Bonjour-ന് ഒത്തുതീരുന്ന സമാന service discovery സോഫ്റ്റ്‌വെയർ ഉപയോഗിക്കുക.</string>
+    <string name="choose_a_device">ഒരു ഉപകരണം തിരഞ്ഞെടുക്കുക</string>
+    <string name="looking_for_devices">ഉപകരണങ്ങൾ തിരയുന്നു…</string>
+    <string name="no_devices_found">ഉപകരണങ്ങൾ കണ്ടെത്തിയില്ല.</string>
+    <string name="bound_format">%1$s-നോട് ബന്ധിപ്പിച്ചു</string>
+    <string name="service_options">സർവീസ് ഓപ്ഷനുകൾ</string>
+    <string name="service_options_text">സർവീസ് വിവരങ്ങൾ റിഫ്രെഷ് ചെയ്യാനോ സർവീസിൽ നിന്ന് ബന്ധം നീക്കാനോ കഴിയും.</string>
+    <string name="unbind">ബന്ധം നീക്കുക</string>
+    <string name="service_updated">സർവീസ് അപ്‌ഡേറ്റ് ചെയ്തു</string>
+    <string name="no_change_detected">മാറ്റമൊന്നും കണ്ടെത്തിയില്ല</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">റിമോട്ട്</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">കമാൻഡ് ഇല്ലാതാക്കി</string>
     <string name="repeat_command_while_pressed">ബട്ടൺ അമർത്തി നിൽക്കുമ്പോൾ കമാൻഡ് ആവർത്തിക്കുക</string>
     <string name="long_press_command">ലോങ്ങ്-പ്രസ് കമാൻഡ്</string>
+    <string name="tap_long_press_tab">ടാപ്പ് / ലോംഗ് പ്രസ്</string>
+    <string name="press_release_tab">പ്രസ് / റിലീസ്</string>
+    <string name="press_release_mode_description">ബട്ടൺ അമർത്തുമ്പോൾ ഒരു പ്രവർത്തനവും, വിട്ടപ്പോൾ മറ്റൊരു പ്രവർത്തനവും നടത്താൻ ഈ കമാൻഡുകൾ ഉപയോഗിക്കുക.</string>
+    <string name="press_command">പ്രസ് കമാൻഡ്</string>
+    <string name="release_command">റിലീസ് കമാൻഡ്</string>
+    <string name="configure_physical_keys">ഫിസിക്കൽ കീകൾ ക്രമീകരിക്കുക</string>
+    <string name="physical_key_bindings_description">ഈ binding-കൾ Remote ടാബിൽ മാത്രം പ്രവർത്തിക്കും.</string>
+    <string name="bind_physical_key">ഫിസിക്കൽ കീ ബന്ധിപ്പിക്കുക</string>
+    <string name="press_physical_key_now">ഇപ്പോൾ ഒരു ഫിസിക്കൽ കീ അമർത്തുക…</string>
+    <string name="tap_bound_key_to_remove">നീക്കാൻ ബന്ധിപ്പിച്ച കീയിൽ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="rebind_physical_key_title">ഫിസിക്കൽ കീ വീണ്ടും ബന്ധിപ്പിക്കണോ?</string>
+    <string name="rebind_physical_key_message">ഈ കീ ഇതിനകം %1$s-നോട് ബന്ധിപ്പിച്ചിരിക്കുന്നു. പകരം %2$s-നോട് വീണ്ടും ബന്ധിപ്പിക്കണോ?</string>
+    <string name="rebind">വീണ്ടും ബന്ധിപ്പിക്കുക</string>
+    <string name="command_is_not_a_tap_command">ഇത് ടാപ്പ് കമാൻഡ് അല്ല.</string>
     <string name="key_title_format">കീ: %s</string>
     <string name="fullscreen">പൂർണ്ണസ്ക്രീൻ</string>
     <string name="exit_fullscreen">പൂർണ്ണസ്ക്രീനിൽ നിന്ന് പുറത്തുകടക്കുക</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">കമാൻഡ് പശ്ചാത്തലത്തിൽ പ്രവർത്തിപ്പിക്കുക</string>
     <string name="shortcut_label">ഷോർട്ട്‌കട്ട് ലേബൽ</string>
     <string name="connecting">കണക്റ്റ് ചെയ്യുന്നു…</string>
+    <string name="connected">കണക്റ്റുചെയ്‌തു</string>
+    <string name="disconnected">ഡിസ്‌കണക്റ്റുചെയ്‌തു</string>
     <string name="executing_command">കമാൻഡ് നടപ്പിലാക്കുന്നു…</string>
     <string name="executing_on">%s-ൽ നടപ്പിലാക്കുന്നു</string>
     <string name="sharing_to">%s-ലേക്ക് പങ്കിടുന്നു</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">വോള്യം വായിക്കുന്നതിൽ പിശക്. ദയവായി pactl ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
     <string name="volume_format">വോള്യം: %s</string>
     <string name="volume_muted_format">വോള്യം: %s (മ്യൂട്ട് ചെയ്തിരിക്കുന്നു)</string>
+    <string name="allow_local_network_access">ലോക്കൽ നെറ്റ്‌വർക്ക് ആക്‌സസ് അനുവദിക്കുക</string>
+    <string name="local_network_access_permission_explanation">ഈ ഹോസ്റ്റ് നിങ്ങളുടെ ലോക്കൽ നെറ്റ്‌വർക്കിലാണ്. ഇപ്പോൾ Android ഈ ആപ്പിന് ലോക്കൽ ഉപകരണങ്ങളിലേക്ക് കണക്ഷൻ ഉണ്ടാക്കാമോ എന്ന് ചോദിക്കുന്ന ഒരു അനുമതി പ്രോംപ്റ്റ് കാണിക്കും.\n\nതുടരാൻ "Allow" ടാപ്പ് ചെയ്യുക.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">പിന്നിലേക്ക്</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">കടുപ്പമായ ഹോസ്റ്റ് കീ പരിശോധന</string>
     <string name="allow_password_prompting">പാസ്‌വേഡ് ചോദിക്കൽ അനുവദിക്കുക</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH കീകൾ</string>
     <string name="ssh_key">SSH കീ</string>
     <string name="add_ssh_key">SSH കീ ചേർക്കുക</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">ഇഷ്ടാനുസൃതം (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">അറിയിപ്പ് കാണിക്കുക</string>
+    <string name="reuse_shell_channel">shell ചാനൽ വീണ്ടും ഉപയോഗിക്കുക</string>
+    <string name="reuse_shell_channel_subtitle">പ്രവർത്തനക്ഷമത മെച്ചപ്പെടുത്തുന്നു</string>
     <string name="keep_screen_on">സ്ക്രീൻ ഓണാക്കി വയ്ക്കുക</string>
+    <string name="show_when_locked">ലോക്ക് സ്ക്രീനിന് മുകളിലായി കാണിക്കുക</string>
     <string name="security">സുരക്ഷ</string>
+    <string name="require_device_authentication">ബയോമെട്രിക് സ്ഥിരീകരണം ആവശ്യമാണ്</string>
+    <string name="require_device_authentication_subtitle">ആപ്പ് തുറക്കുമ്പോഴും ആപ്പിലേക്ക് തിരികെ വരുമ്പോഴും ബയോമെട്രിക്സ് ആവശ്യപ്പെടുക</string>
+    <string name="open_settings">ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="authentication_method">ഓതന്റിക്കേഷൻ രീതി</string>
+    <string name="authentication_method_biometric_preferred">ബയോമെട്രിക് മുൻഗണന</string>
+    <string name="authentication_method_biometric_only">ബയോമെട്രിക് മാത്രം</string>
+    <string name="authentication_method_biometric_class3_only">ബയോമെട്രിക് ക്ലാസ് 3 (ശക്തം) മാത്രം</string>
+    <string name="authentication_method_device_credential_only">PIN/പാറ്റേൺ/പാസ്‌വേഡ് മാത്രം</string>
+    <string name="lock_after">ഇതിനുശേഷം ലോക്ക് ചെയ്യുക</string>
+    <string name="lock_after_explanation">വീണ്ടും ഓതന്റിക്കേഷൻ ആവശ്യമാകുന്നതിന് മുമ്പ് ആപ്പിന് എത്ര സമയം പശ്ചാത്തലത്തിൽ തുടരാം.</string>
+    <string name="immediately">ഉടൻ</string>
+    <string name="never">ഒരിക്കലും വേണ്ട</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d സെക്കൻഡ്</item>
+        <item quantity="other">%d സെക്കൻഡ്</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d മിനിറ്റ്</item>
+        <item quantity="other">%d മിനിറ്റ്</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d മണിക്കൂർ</item>
+        <item quantity="other">%d മണിക്കൂർ</item>
+    </plurals>
     <string name="ssh_keys_subtitle">പ്രാമാണീകരണത്തിനായി SSH കീകൾ നിയന്ത്രിക്കുക</string>
     <string name="known_hosts">അറിയപ്പെടുന്ന ഹോസ്റ്റുകൾ</string>
     <string name="known_hosts_subtitle">വിശ്വസനീയമായ ഹോസ്റ്റ് കീകളും സർട്ടിഫിക്കറ്റുകളും നിയന്ത്രിക്കുക</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH സർട്ടിഫിക്കറ്റ് ഇറക്കുമതി ചെയ്യാൻ QR കോഡ് സ്കാൻ ചെയ്യുക</string>
     <string name="qr_code_content_description">QR കോഡ്</string>
     <string name="import_settings_title">ക്രമീകരണങ്ങൾ ഇറക്കുമതി ചെയ്യുക</string>
-    <string name="import_settings_text">നിലവിലുള്ള ഹോസ്റ്റുകളുമായി വൈരുദ്ധ്യം ഉണ്ടെങ്കിൽ, അപ്‌ഡേറ്റ് ചെയ്യണോ അല്ലെങ്കിൽ പകർപ്പ് സൃഷ്ടിക്കണോ?\n\nനിങ്ങൾക്ക് Replace തിരഞ്ഞെടുക്കാനും കഴിയും; അത് നിലവിലുള്ള എല്ലാ ഹോസ്റ്റുകളെയും ഇല്ലാതാക്കും.</string>
+    <string name="import_settings_merge_explanation">ആന്തരിക ID പൊരുത്തപ്പെടുന്ന ഹോസ്റ്റുകൾ Merge വഴി അപ്‌ഡേറ്റ് ചെയ്യും. മറ്റു എല്ലാ ഇമ്പോർട്ട് ചെയ്ത ഹോസ്റ്റുകളും പുതിയ ഹോസ്റ്റുകളായി ചേർക്കപ്പെടും.</string>
+    <string name="import_settings_no_hosts_text">ഈ ഇമ്പോർട്ടിൽ ഹോസ്റ്റുകളൊന്നുമില്ല. ക്രമീകരണങ്ങളും മറ്റുള്ള non-host ഡാറ്റയും മാത്രം ഇമ്പോർട്ട് ചെയ്യും.</string>
+    <string name="import_settings_no_conflicts_text">ഈ ഹോസ്റ്റുകളിലൊന്നും നിങ്ങളുടെ നിലവിലുള്ള ഹോസ്റ്റുകളുമായി പൊരുത്തപ്പെടുന്നില്ല.</string>
+    <string name="import_settings_replace_text">ഇമ്പോർട്ടിന് മുമ്പ് എല്ലാ നിലവിലുള്ള ഹോസ്റ്റുകളും ഇല്ലാതാക്കാൻ Replace തിരഞ്ഞെടുക്കാം.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">ഈ ഇമ്പോർട്ടിൽ %d ഹോസ്റ്റ് ഉണ്ട്.</item>
+        <item quantity="other">ഈ ഇമ്പോർട്ടിൽ %d ഹോസ്റ്റുകൾ ഉണ്ട്.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">ഈ ഹോസ്റ്റുകളിൽ %d എണ്ണം നിങ്ങൾക്കിത്‌ക്കും ഉണ്ടായിരുന്നു.</item>
+        <item quantity="other">ഈ ഹോസ്റ്റുകളിൽ %d എണ്ണം നിങ്ങൾക്കിത്‌ക്കും ഉണ്ടായിരുന്നു.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d ഹോസ്റ്റ് വിജയകരമായി ഇറക്കുമതി ചെയ്തു.</item>
         <item quantity="other">%d ഹോസ്റ്റുകൾ വിജയകരമായി ഇറക്കുമതി ചെയ്തു.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote സംബന്ധിച്ച്</string>
     <string name="app_version">ആപ്പ് പതിപ്പ്</string>
     <string name="author">രചയിതാവ്</string>
-    <string name="author_name">Stefan Sundin വികസിപ്പിച്ചത്</string>
+    <string name="author_name">Stefan Sundin വികസിപ്പിച്ചത്</string> <!-- only translate my name if it makes sense -->
     <string name="donate">സംഭാവന ചെയ്യുക</string>
     <string name="support_developer">ഡെവലപ്പറെ പിന്തുണയ്ക്കുക</string>
     <string name="license">ലൈസൻസ്</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">ഷോർട്ട്‌കട്ട് പ്രവർത്തനം ഇനി പിന്തുണയ്ക്കുന്നില്ല.</string>
     <string name="shortcut_save_changes_before_using">ഷോർട്ട്‌കട്ടുകൾ ഉപയോഗിക്കുന്നതിന് മുമ്പ് നിങ്ങളുടെ റിമോട്ട് നിയന്ത്രണ മാറ്റങ്ങൾ സംരക്ഷിക്കുക.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">ആപ്പ് ലോക്ക് ചെയ്തിരിക്കുന്നു</string>
+    <string name="unlock">അൺലോക്ക് ചെയ്യുക</string>
+    <string name="authentication_not_configured">ഈ ഉപകരണത്തിൽ ബയോമെട്രിക് സ്ഥിരീകരണം ലഭ്യമല്ല</string>
+    <string name="authentication_mode_unavailable">%s ഓതന്റിക്കേഷൻ മോഡ് നിങ്ങളുടെ ഉപകരണത്തിൽ ലഭ്യമല്ല.</string>
+    <string name="authentication_request_title">SSH Remote അൺലോക്ക് ചെയ്യുക</string>
+    <string name="biometric_error_none_enrolled">ഓതന്റിക്കേറ്റർ എൻറോൾ ചെയ്തിട്ടില്ല</string>
+    <string name="biometric_error_no_hardware">ഓതന്റിക്കേറ്റർ ഹാർഡ്‌വെയർ ഇല്ല</string>
+
     <!-- Share -->
     <string name="sharing">പങ്കിടൽ</string>
     <string name="share_target_enabled">പങ്കിടൽ ലക്ഷ്യം സജീവമാക്കുക</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">keyboard type command ഉപയോഗിക്കുക</string>
     <string name="custom_share_command">ഇഷ്ടാനുസൃത പങ്കിടൽ കമാൻഡ്</string>
     <string name="share_command_placeholder">പങ്കിട്ട ടെക്സ്റ്റ് ഉപയോഗിച്ച് %s പകരം വയ്ക്കപ്പെടും</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">തലക്കെട്ട് തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_paragraph">പരഗ്രാഫ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_block">ബ്ലോക്ക് തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_quote">ഉദ്ധരണം തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_list">പട്ടിക തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_list_item">പട്ടിക ഇനം തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_table_cell">ടേബിൾ സെൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_table_row">ടേബിൾ വരി തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_full_table">മുഴുവൻ ടേബിൾ തിരഞ്ഞെടുക്കുക</string>
 
 </resources>

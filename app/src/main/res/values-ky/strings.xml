@@ -8,7 +8,9 @@
     <string name="close">Жабуу</string>
     <string name="error">Ката</string>
     <string name="error_format">Ката: %s</string>
+    <string name="error_code_format">Ката коду: %d</string>
     <string name="copy">Көчүрүү</string>
+    <string name="copied">Көчүрүлдү</string>
     <string name="share">Бөлүшүү</string>
     <string name="edit">Түзөтүү</string>
     <string name="delete">Өчүрүү</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Аталышы (милдеттүү эмес)</string>
     <string name="loading">Жүктөлүүдө…</string>
     <string name="update">Жаңыртуу</string>
+    <string name="merge">Бириктирүү</string>
     <string name="duplicate">Көчүрмөсүн түзүү</string>
     <string name="replace">Алмаштыруу</string>
+    <string name="cont">Улантуу</string>
     <string name="permission_denied">Уруксат берилген жок</string>
     <string name="reset">Баштапкы абалга келтирүү</string>
     <string name="reset_to_default">Демейкиге кайтаруу</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Дал келүүлөр табылган жок</string>
     <string name="search_match_position">Дал келүү %1$d / %2$d</string>
     <string name="search_next_match">Кийинки дал келүү</string>
+    <string name="retry">Кайра аракет кылуу</string>
+    <string name="check_for_updates">Жаңыртууларды текшерүү</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Хосттор</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Жаңы сырсөз киргизиңиз, же тазалоо үчүн бош калтырыңыз</string>
     <string name="optional_password_prompt">Милдеттүү эмес, эгер берилбесе кийин суралат</string>
     <string name="optional">Милдеттүү эмес</string>
-    <string name="re_enter">Кайра киргизүү</string>
+    <string name="re_enter">Кайра киргизүү</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Өзгөртүү же тазалоо</string>
     <string name="unsaved_changes_title">Сакталбаган өзгөртүүлөр</string>
     <string name="unsaved_changes_text">Чыгаардан мурун хостту сактагыңыз келеби?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Хост тандаңыз</string>
     <string name="no_hosts_found">Хосттор табылган жок</string>
+    <string name="discover_local_ssh_server">Жергиликтүү SSH серверин табуу</string>
+    <string name="discover_ssh_server">SSH серверин табуу</string>
+    <string name="ssh_discovery_requirements_text">Тизмеде көрүнүшү үчүн сервер mDNS/DNS-SD аркылуу SSH кызматын жарыялоого тийиш.\n\nLinux\'та _ssh._tcp жарыяланышы үчүн Avahi\'ни орнотуп, тууралаңыз. Башка системаларда Bonjour менен шайкеш ушуга окшош кызмат табуу программасын колдонуңуз.</string>
+    <string name="choose_a_device">Түзмөк тандаңыз</string>
+    <string name="looking_for_devices">Түзмөктөр изделүүдө…</string>
+    <string name="no_devices_found">Түзмөктөр табылган жок.</string>
+    <string name="bound_format">%1$s менен байланыштырылган</string>
+    <string name="service_options">Кызмат параметрлери</string>
+    <string name="service_options_text">Кызмат маалыматын жаңырта аласыз же кызматтан байланышты ажырата аласыз.</string>
+    <string name="unbind">Байланышты ажыратуу</string>
+    <string name="service_updated">Кызмат жаңыртылды</string>
+    <string name="no_change_detected">Өзгөрүү аныкталган жок</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Пульт</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Буйрук өчүрүлдү</string>
     <string name="repeat_command_while_pressed">Баскыч басылып турганда буйрукту кайталоо</string>
     <string name="long_press_command">Узак басуу буйругу</string>
+    <string name="tap_long_press_tab">Таптоо / узак басуу</string>
+    <string name="press_release_tab">Басуу / кое берүү</string>
+    <string name="press_release_mode_description">Бул буйруктарды баскыч басылганда бир аракетти, ал эми коё берилгенде башка аракетти аткаруу үчүн колдонуңуз.</string>
+    <string name="press_command">Басуу буйругу</string>
+    <string name="release_command">Кое берүү буйругу</string>
+    <string name="configure_physical_keys">Физикалык баскычтарды конфигурациялоо</string>
+    <string name="physical_key_bindings_description">Бул байланышуулар Пульт өтмөгүндө гана активдүү.</string>
+    <string name="bind_physical_key">Физикалык баскычты байлоо</string>
+    <string name="press_physical_key_now">Эми физикалык баскычты басыңыз…</string>
+    <string name="tap_bound_key_to_remove">Өчүрүү үчүн байланган баскычты таптаңыз.</string>
+    <string name="rebind_physical_key_title">Физикалык баскыч кайра байлансынбы?</string>
+    <string name="rebind_physical_key_message">Бул баскыч буга чейин %1$s үчүн байланган. Аны %2$s үчүн кайра байлоону каалайсызбы?</string>
+    <string name="rebind">Кайра байлоо</string>
+    <string name="command_is_not_a_tap_command">Буйрук таптоо буйругу эмес.</string>
     <string name="key_title_format">Баскыч: %s</string>
     <string name="fullscreen">Толук экран</string>
     <string name="exit_fullscreen">Толук экрандан чыгуу</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Буйрукту фондо аткаруу</string>
     <string name="shortcut_label">Жарлык белгиси</string>
     <string name="connecting">Туташууда…</string>
+    <string name="connected">Туташты</string>
+    <string name="disconnected">Ажыратылды</string>
     <string name="executing_command">Буйрук аткарылууда…</string>
     <string name="executing_on">%s түзмөгүндө аткарылууда</string>
     <string name="sharing_to">%s менен бөлүшүү</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Үндү окууда ката кетти. Сураныч, pactl орнотуңуз.</string>
     <string name="volume_format">Үн: %s</string>
     <string name="volume_muted_format">Үн: %s (үнсүз)</string>
+    <string name="allow_local_network_access">Жергиликтүү тармакка жетүүгө уруксат берүү</string>
+    <string name="local_network_access_permission_explanation">Бул хост сиздин жергиликтүү тармакта жайгашкан. Android азыр бул колдонмого жергиликтүү түзмөктөргө туташууга уруксат берүүнү сураган уруксат терезесин көрсөтөт.\n\nУлантуу үчүн "Allow" дегенди таптаңыз.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Артка</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Хост ачкычын катуу текшерүү</string>
     <string name="allow_password_prompting">Сырсөз суроого уруксат берүү</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH ачкычтары</string>
     <string name="ssh_key">SSH ачкычы</string>
     <string name="add_ssh_key">SSH ачкычын кошуу</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Ыңгайлаштырылган (%d мс)</string>
     <string name="milliseconds_abbreviation">мс</string>
     <string name="show_notification">Билдирмени көрсөтүү</string>
+    <string name="reuse_shell_channel">Shell каналын кайра колдонуу</string>
+    <string name="reuse_shell_channel_subtitle">Иш өндүрүмдүүлүгүн жакшыртат</string>
     <string name="keep_screen_on">Экранды күйүк бойдон кармоо</string>
+    <string name="show_when_locked">Кулпуланган экрандын үстүндө көрсөтүү</string>
     <string name="security">Коопсуздук</string>
+    <string name="require_device_authentication">Биометрикалык ырастоону талап кылуу</string>
+    <string name="require_device_authentication_subtitle">Колдонмо ачылганда же ага кайра кайтканыңызда биометриканы талап кылуу</string>
+    <string name="open_settings">Жөндөөлөрдү ачуу</string>
+    <string name="authentication_method">Аутентификация ыкмасы</string>
+    <string name="authentication_method_biometric_preferred">Биометрика артыкчылыктуу</string>
+    <string name="authentication_method_biometric_only">Биометрика гана</string>
+    <string name="authentication_method_biometric_class3_only">3-класстагы (күчтүү) биометрика гана</string>
+    <string name="authentication_method_device_credential_only">PIN/графикалык ачкыч/сырсөз гана</string>
+    <string name="lock_after">Кулпулоо убактысы</string>
+    <string name="lock_after_explanation">Аутентификация кайра талап кылынганга чейин колдонмо фондо канча убакыт турушу мүмкүн.</string>
+    <string name="immediately">Дароо</string>
+    <string name="never">Эч качан</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d секунд</item>
+        <item quantity="other">%d секунд</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d мүнөт</item>
+        <item quantity="other">%d мүнөт</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d саат</item>
+        <item quantity="other">%d саат</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Аныктоо үчүн SSH ачкычтарын башкаруу</string>
     <string name="known_hosts">Белгилүү хосттор</string>
     <string name="known_hosts_subtitle">Ишенимдүү хост ачкычтарын жана сертификаттарды башкаруу</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH сертификатын импорттоо үчүн QR кодду скандаңыз</string>
     <string name="qr_code_content_description">QR код</string>
     <string name="import_settings_title">Жөндөөлөрдү импорттоо</string>
-    <string name="import_settings_text">Учурдагы хосттор менен кагылышуулар болсо, жаңыртууну каалайсызбы же көчүрмөсүн түзгүңүз келеби?\n\nМындан тышкары, Алмаштырууну тандасаңыз, бардык учурдагы хосттор өчүрүлөт.</string>
+    <string name="import_settings_merge_explanation">Merge ички ID боюнча дал келген хостторду жаңыртат. Калган бардык импорттолгон хосттор жаңы хост катары кошулат.</string>
+    <string name="import_settings_no_hosts_text">Бул импортто хосттор жок. Жөндөөлөр жана хост эмес башка маалыматтар гана импорттолот.</string>
+    <string name="import_settings_no_conflicts_text">Бул хосттордун эч бири сиздеги хосттор менен дал келбейт.</string>
+    <string name="import_settings_replace_text">Импорттоодон мурун бардык учурдагы хостторду өчүрүү үчүн Replace тандасаңыз болот.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Бул импортто %d хост бар.</item>
+        <item quantity="other">Бул импортто %d хост бар.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Бул хосттордун %d даанасы сизде мурунтан бар.</item>
+        <item quantity="other">Бул хосттордун %d даанасы сизде мурунтан бар.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d хост ийгиликтүү импорттолду.</item>
         <item quantity="other">%d хост ийгиликтүү импорттолду.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote жөнүндө</string>
     <string name="app_version">Тиркеме версиясы</string>
     <string name="author">Автор</string>
-    <string name="author_name">Stefan Sundin тарабынан иштелип чыккан</string>
+    <string name="author_name">Stefan Sundin тарабынан иштелип чыккан</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Кайрымдуулук кылуу</string>
     <string name="support_developer">Иштеп чыгуучуну колдоо</string>
     <string name="license">Лицензия</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Жарлык аракети мындан ары колдоого алынбайт.</string>
     <string name="shortcut_save_changes_before_using">Жарлыктарды колдонордон мурун пульттагы өзгөртүүлөрдү сактаңыз.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Колдонмо кулпуланды</string>
+    <string name="unlock">Кулпусун ачуу</string>
+    <string name="authentication_not_configured">Бул түзмөктө биометрикалык ырастоо жеткиликсиз</string>
+    <string name="authentication_mode_unavailable">%s аутентификация режими түзмөгүңүздө жеткиликсиз.</string>
+    <string name="authentication_request_title">SSH Remote\'ту ачуу</string>
+    <string name="biometric_error_none_enrolled">Аутентификатор катталган эмес</string>
+    <string name="biometric_error_no_hardware">Аутентификатордун аппараттык каражаты жок</string>
+
     <!-- Share -->
     <string name="sharing">Бөлүшүү</string>
     <string name="share_target_enabled">Бөлүшүү максатын иштетүү</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Баскычтоп менен терүү буйругун колдонуу</string>
     <string name="custom_share_command">Ыңгайлаштырылган бөлүшүү буйругу</string>
     <string name="share_command_placeholder">%s бөлүшүлгөн текст менен алмаштырылат</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Аталышты тандоо</string>
+    <string name="select_paragraph">Абзацты тандоо</string>
+    <string name="select_block">Блокту тандоо</string>
+    <string name="select_quote">Цитатаны тандоо</string>
+    <string name="select_list">Тизмени тандоо</string>
+    <string name="select_list_item">Тизме элементин тандоо</string>
+    <string name="select_table_cell">Таблица уячасын тандоо</string>
+    <string name="select_table_row">Таблица сабын тандоо</string>
+    <string name="select_full_table">Толук таблицаны тандоо</string>
 
 </resources>

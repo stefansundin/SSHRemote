@@ -8,7 +8,9 @@
     <string name="close">Κλείσιμο</string>
     <string name="error">Σφάλμα</string>
     <string name="error_format">Σφάλμα: %s</string>
+    <string name="error_code_format">Κωδικός σφάλματος: %d</string>
     <string name="copy">Αντιγραφή</string>
+    <string name="copied">Αντιγράφηκε</string>
     <string name="share">Κοινοποίηση</string>
     <string name="edit">Επεξεργασία</string>
     <string name="delete">Διαγραφή</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Όνομα (προαιρετικό)</string>
     <string name="loading">Φόρτωση…</string>
     <string name="update">Ενημέρωση</string>
+    <string name="merge">Συγχώνευση</string>
     <string name="duplicate">Διπλότυπο</string>
     <string name="replace">Αντικατάσταση</string>
+    <string name="cont">Συνέχεια</string>
     <string name="permission_denied">Δεν επιτρέπεται</string>
     <string name="reset">Επαναφορά</string>
     <string name="reset_to_default">Επαναφορά στις προεπιλογές</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Δεν βρέθηκαν αντιστοιχίες</string>
     <string name="search_match_position">Αντιστοιχία %1$d από %2$d</string>
     <string name="search_next_match">Επόμενη αντιστοιχία</string>
+    <string name="retry">Προσπαθήστε ξανά</string>
+    <string name="check_for_updates">Έλεγχος για ενημερώσεις</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Κεντρικοί υπολογιστές</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Εισαγάγετε νέο κωδικό πρόσβασης ή αφήστε το κενό για εκκαθάριση</string>
     <string name="optional_password_prompt">Προαιρετικό, θα ζητηθεί αν δεν δοθεί</string>
     <string name="optional">Προαιρετικό</string>
-    <string name="re_enter">Εισαγωγή ξανά</string>
+    <string name="re_enter">Εισαγωγή ξανά</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Αλλαγή ή εκκαθάριση</string>
     <string name="unsaved_changes_title">Μη αποθηκευμένες αλλαγές</string>
     <string name="unsaved_changes_text">Θέλετε να αποθηκεύσετε τον κεντρικό υπολογιστή πριν φύγετε;</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Επιλέξτε κεντρικό υπολογιστή</string>
     <string name="no_hosts_found">Δεν βρέθηκαν κεντρικοί υπολογιστές</string>
+    <string name="discover_local_ssh_server">Εντοπισμός τοπικού διακομιστή SSH</string>
+    <string name="discover_ssh_server">Εντοπισμός διακομιστή SSH</string>
+    <string name="ssh_discovery_requirements_text">Ο διακομιστής πρέπει να ανακοινώνει μια υπηρεσία SSH μέσω mDNS/DNS-SD για να εμφανιστεί στον επιλογέα.\n\nΣτο Linux, εγκαταστήστε και ρυθμίστε το Avahi ώστε να ανακοινώνεται το _ssh._tcp. Σε άλλα συστήματα, χρησιμοποιήστε ισοδύναμο λογισμικό ανακάλυψης υπηρεσιών συμβατό με Bonjour.</string>
+    <string name="choose_a_device">Επιλέξτε μια συσκευή</string>
+    <string name="looking_for_devices">Αναζήτηση συσκευών…</string>
+    <string name="no_devices_found">Δεν βρέθηκαν συσκευές.</string>
+    <string name="bound_format">Δεσμευμένο σε %1$s</string>
+    <string name="service_options">Επιλογές υπηρεσίας</string>
+    <string name="service_options_text">Μπορείτε να ανανεώσετε τις πληροφορίες υπηρεσίας ή να αποδεσμευτείτε από την υπηρεσία.</string>
+    <string name="unbind">Αποδέσμευση</string>
+    <string name="service_updated">Η υπηρεσία ενημερώθηκε</string>
+    <string name="no_change_detected">Δεν εντοπίστηκε αλλαγή</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Τηλεχειριστήριο</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Η εντολή διαγράφηκε</string>
     <string name="repeat_command_while_pressed">Επανάληψη εντολής όσο το κουμπί παραμένει πατημένο</string>
     <string name="long_press_command">Εντολή παρατεταμένου πατήματος</string>
+    <string name="tap_long_press_tab">Πάτημα / παρατεταμένο πάτημα</string>
+    <string name="press_release_tab">Πάτημα / απελευθέρωση</string>
+    <string name="press_release_mode_description">Χρησιμοποιήστε αυτές τις εντολές για να εκτελείται μία ενέργεια όταν πατιέται το κουμπί και άλλη μία όταν αφήνεται.</string>
+    <string name="press_command">Εντολή πατήματος</string>
+    <string name="release_command">Εντολή απελευθέρωσης</string>
+    <string name="configure_physical_keys">Ρύθμιση φυσικών πλήκτρων</string>
+    <string name="physical_key_bindings_description">Αυτές οι αντιστοιχίσεις είναι ενεργές μόνο στην καρτέλα Τηλεχειριστήριο.</string>
+    <string name="bind_physical_key">Αντιστοίχιση φυσικού πλήκτρου</string>
+    <string name="press_physical_key_now">Πατήστε τώρα ένα φυσικό πλήκτρο…</string>
+    <string name="tap_bound_key_to_remove">Πατήστε ένα αντιστοιχισμένο πλήκτρο για αφαίρεση.</string>
+    <string name="rebind_physical_key_title">Επανααντιστοίχιση φυσικού πλήκτρου;</string>
+    <string name="rebind_physical_key_message">Αυτό το πλήκτρο είναι ήδη αντιστοιχισμένο στο %1$s. Να επανααντιστοιχιστεί στο %2$s;</string>
+    <string name="rebind">Επανααντιστοίχιση</string>
+    <string name="command_is_not_a_tap_command">Η εντολή δεν είναι εντολή πατήματος.</string>
     <string name="key_title_format">Πλήκτρο: %s</string>
     <string name="fullscreen">Πλήρης οθόνη</string>
     <string name="exit_fullscreen">Έξοδος από πλήρη οθόνη</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Εκτέλεση εντολής στο παρασκήνιο</string>
     <string name="shortcut_label">Ετικέτα συντόμευσης</string>
     <string name="connecting">Σύνδεση…</string>
+    <string name="connected">Συνδέθηκε</string>
+    <string name="disconnected">Αποσυνδέθηκε</string>
     <string name="executing_command">Εκτέλεση εντολής…</string>
     <string name="executing_on">Εκτέλεση στο %s</string>
     <string name="sharing_to">Κοινοποίηση σε %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Σφάλμα ανάγνωσης έντασης. Παρακαλώ εγκαταστήστε το pactl.</string>
     <string name="volume_format">Ένταση: %s</string>
     <string name="volume_muted_format">Ένταση: %s (σε σίγαση)</string>
+    <string name="allow_local_network_access">Να επιτρέπεται η πρόσβαση στο τοπικό δίκτυο</string>
+    <string name="local_network_access_permission_explanation">Αυτός ο κεντρικός υπολογιστής είναι στο τοπικό σας δίκτυο. Το Android θα εμφανίσει τώρα ένα μήνυμα άδειας, ρωτώντας αν αυτή η εφαρμογή επιτρέπεται να συνδέεται με τοπικές συσκευές.\n\nΠατήστε \"Να επιτρέπεται\" για συνέχεια.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Πίσω</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Αυστηρός έλεγχος κλειδιού κεντρικού υπολογιστή</string>
     <string name="allow_password_prompting">Να επιτρέπεται η προτροπή για κωδικό πρόσβασης</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Κλειδιά SSH</string>
     <string name="ssh_key">Κλειδί SSH</string>
     <string name="add_ssh_key">Προσθήκη κλειδιού SSH</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Προσαρμοσμένη (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Εμφάνιση ειδοποίησης</string>
+    <string name="reuse_shell_channel">Επαναχρησιμοποίηση καναλιού shell</string>
+    <string name="reuse_shell_channel_subtitle">Βελτιώνει την απόδοση</string>
     <string name="keep_screen_on">Διατήρηση οθόνης ενεργής</string>
+    <string name="show_when_locked">Εμφάνιση πάνω από την οθόνη κλειδώματος</string>
     <string name="security">Ασφάλεια</string>
+    <string name="require_device_authentication">Απαίτηση βιομετρικού ελέγχου ταυτότητας</string>
+    <string name="require_device_authentication_subtitle">Απαίτηση βιομετρικών κάθε φορά που ανοίγει ή επανέρχεται η εφαρμογή</string>
+    <string name="open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="authentication_method">Μέθοδος ελέγχου ταυτότητας</string>
+    <string name="authentication_method_biometric_preferred">Προτίμηση βιομετρικών</string>
+    <string name="authentication_method_biometric_only">Μόνο βιομετρικά</string>
+    <string name="authentication_method_biometric_class3_only">Μόνο βιομετρικά κλάσης 3 (ισχυρά)</string>
+    <string name="authentication_method_device_credential_only">Μόνο PIN/μοτίβο/κωδικός πρόσβασης</string>
+    <string name="lock_after">Κλείδωμα μετά από</string>
+    <string name="lock_after_explanation">Πόσο χρόνο μπορεί να παραμείνει η εφαρμογή στο παρασκήνιο πριν απαιτηθεί ξανά έλεγχος ταυτότητας.</string>
+    <string name="immediately">Αμέσως</string>
+    <string name="never">Ποτέ</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d δευτερόλεπτο</item>
+        <item quantity="other">%d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d λεπτό</item>
+        <item quantity="other">%d λεπτά</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ώρα</item>
+        <item quantity="other">%d ώρες</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Διαχείριση κλειδιών SSH για έλεγχο ταυτότητας</string>
     <string name="known_hosts">Γνωστοί κεντρικοί υπολογιστές</string>
     <string name="known_hosts_subtitle">Διαχείριση έμπιστων κλειδιών και πιστοποιητικών κεντρικών υπολογιστών</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Σαρώστε κωδικό QR για εισαγωγή πιστοποιητικού SSH</string>
     <string name="qr_code_content_description">Κωδικός QR</string>
     <string name="import_settings_title">Εισαγωγή ρυθμίσεων</string>
-    <string name="import_settings_text">Σε περίπτωση συγκρούσεων με υπάρχοντες κεντρικούς υπολογιστές, θέλετε ενημέρωση ή δημιουργία διπλοτύπου;\n\nΜπορείτε επίσης να επιλέξετε Αντικατάσταση, που θα διαγράψει όλους τους υπάρχοντες κεντρικούς υπολογιστές.</string>
+    <string name="import_settings_merge_explanation">Η Συγχώνευση ενημερώνει τους κεντρικούς υπολογιστές που ταιριάζουν με βάση το εσωτερικό αναγνωριστικό. Όλοι οι υπόλοιποι εισαγόμενοι κεντρικοί υπολογιστές θα προστεθούν ως νέοι.</string>
+    <string name="import_settings_no_hosts_text">Αυτή η εισαγωγή δεν περιέχει κεντρικούς υπολογιστές. Θα εισαχθούν μόνο ρυθμίσεις και άλλα δεδομένα που δεν αφορούν κεντρικούς υπολογιστές.</string>
+    <string name="import_settings_no_conflicts_text">Κανένας από αυτούς τους κεντρικούς υπολογιστές δεν ταιριάζει με τους υπάρχοντες.</string>
+    <string name="import_settings_replace_text">Μπορείτε να επιλέξετε Αντικατάσταση για να διαγράψετε όλους τους υπάρχοντες κεντρικούς υπολογιστές πριν την εισαγωγή.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Αυτή η εισαγωγή περιέχει %d κεντρικό υπολογιστή.</item>
+        <item quantity="other">Αυτή η εισαγωγή περιέχει %d κεντρικούς υπολογιστές.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Έχετε ήδη %d από αυτούς τους κεντρικούς υπολογιστές.</item>
+        <item quantity="other">Έχετε ήδη %d από αυτούς τους κεντρικούς υπολογιστές.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Εισήχθη επιτυχώς %d κεντρικός υπολογιστής.</item>
         <item quantity="other">Εισήχθησαν επιτυχώς %d κεντρικοί υπολογιστές.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Σχετικά με το SSH Remote</string>
     <string name="app_version">Έκδοση εφαρμογής</string>
     <string name="author">Δημιουργός</string>
-    <string name="author_name">Αναπτύχθηκε από τον Stefan Sundin</string>
+    <string name="author_name">Αναπτύχθηκε από τον Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Δωρεά</string>
     <string name="support_developer">Υποστηρίξτε τον δημιουργό</string>
     <string name="license">Άδεια</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Η ενέργεια συντόμευσης δεν υποστηρίζεται πλέον.</string>
     <string name="shortcut_save_changes_before_using">Παρακαλώ αποθηκεύστε τις αλλαγές του τηλεχειριστηρίου πριν χρησιμοποιήσετε συντομεύσεις.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Η εφαρμογή κλειδώθηκε</string>
+    <string name="unlock">Ξεκλείδωμα</string>
+    <string name="authentication_not_configured">Ο βιομετρικός έλεγχος ταυτότητας δεν είναι διαθέσιμος σε αυτή τη συσκευή</string>
+    <string name="authentication_mode_unavailable">Η λειτουργία ελέγχου ταυτότητας %s δεν είναι διαθέσιμη στη συσκευή σας.</string>
+    <string name="authentication_request_title">Ξεκλείδωμα SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Ο authenticator δεν είναι καταχωρισμένος</string>
+    <string name="biometric_error_no_hardware">Το υλικό του authenticator δεν είναι διαθέσιμο</string>
+
     <!-- Share -->
     <string name="sharing">Κοινοποίηση</string>
     <string name="share_target_enabled">Ενεργοποίηση στόχου κοινοποίησης</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Χρήση εντολής πληκτρολόγησης του πληκτρολογίου</string>
     <string name="custom_share_command">Προσαρμοσμένη εντολή κοινοποίησης</string>
     <string name="share_command_placeholder">Το %s θα αντικατασταθεί με το κοινόχρηστο κείμενο</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Επιλογή επικεφαλίδας</string>
+    <string name="select_paragraph">Επιλογή παραγράφου</string>
+    <string name="select_block">Επιλογή μπλοκ</string>
+    <string name="select_quote">Επιλογή παράθεσης</string>
+    <string name="select_list">Επιλογή λίστας</string>
+    <string name="select_list_item">Επιλογή στοιχείου λίστας</string>
+    <string name="select_table_cell">Επιλογή κελιού πίνακα</string>
+    <string name="select_table_row">Επιλογή γραμμής πίνακα</string>
+    <string name="select_full_table">Επιλογή ολόκληρου πίνακα</string>
 
 </resources>

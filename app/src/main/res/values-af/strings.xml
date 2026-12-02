@@ -8,7 +8,9 @@
     <string name="close">Sluit</string>
     <string name="error">Fout</string>
     <string name="error_format">Fout: %s</string>
+    <string name="error_code_format">Foutkode: %d</string>
     <string name="copy">Kopieer</string>
+    <string name="copied">Gekopieer</string>
     <string name="share">Deel</string>
     <string name="edit">Wysig</string>
     <string name="delete">Verwyder</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Naam (opsioneel)</string>
     <string name="loading">Laai…</string>
     <string name="update">Werk by</string>
+    <string name="merge">Voeg saam</string>
     <string name="duplicate">Dupliseer</string>
     <string name="replace">Vervang</string>
+    <string name="cont">Gaan voort</string>
     <string name="permission_denied">Toestemming geweier</string>
     <string name="reset">Stel terug</string>
     <string name="reset_to_default">Stel terug na verstek</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Geen ooreenstemmings gevind</string>
     <string name="search_match_position">Ooreenkoms %1$d van %2$d</string>
     <string name="search_next_match">Volgende ooreenkoms</string>
+    <string name="retry">Probeer weer</string>
+    <string name="check_for_updates">Gaan vir opdaterings na</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Gashere</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Voer ’n nuwe wagwoord in, of laat leeg om dit te verwyder</string>
     <string name="optional_password_prompt">Opsioneel, sal gevra word indien nie verskaf nie</string>
     <string name="optional">Opsioneel</string>
-    <string name="re_enter">Voer weer in</string>
+    <string name="re_enter">Voer weer in</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Verander of maak skoon</string>
     <string name="unsaved_changes_title">Ongestoorde veranderinge</string>
     <string name="unsaved_changes_text">Wil jy die gasheer stoor voordat jy verlaat?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Kies \'n gasheer</string>
     <string name="no_hosts_found">Geen gashere gevind</string>
+    <string name="discover_local_ssh_server">Ontdek plaaslike SSH-bediener</string>
+    <string name="discover_ssh_server">Ontdek SSH-bediener</string>
+    <string name="ssh_discovery_requirements_text">Die bediener moet ’n SSH-diens via mDNS/DNS-SD adverteer om in die kieser te verskyn.\n\nOp Linux, installeer en stel Avahi op sodat _ssh._tcp aangekondig word. Op ander stelsels, gebruik ekwivalente Bonjour-versoenbare diensontdekkingsagteware.</string>
+    <string name="choose_a_device">Kies ’n toestel</string>
+    <string name="looking_for_devices">Soek na toestelle…</string>
+    <string name="no_devices_found">Geen toestelle gevind nie.</string>
+    <string name="bound_format">Gebind aan %1$s</string>
+    <string name="service_options">Diensopsies</string>
+    <string name="service_options_text">Jy kan diensinligting verfris of van die diens ontbind.</string>
+    <string name="unbind">Ontbind</string>
+    <string name="service_updated">Diens opgedateer</string>
+    <string name="no_change_detected">Geen verandering opgespoor</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Afstand</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Opdrag verwyder</string>
     <string name="repeat_command_while_pressed">Herhaal opdrag terwyl knoppie ingedruk is</string>
     <string name="long_press_command">Langdruk-opdrag</string>
+    <string name="tap_long_press_tab">Tik / lankdruk</string>
+    <string name="press_release_tab">Druk / los</string>
+    <string name="press_release_mode_description">Gebruik hierdie opdragte om een aksie uit te voer wanneer die knoppie ingedruk word en ’n ander wanneer dit losgelaat word.</string>
+    <string name="press_command">Druk-opdrag</string>
+    <string name="release_command">Los-opdrag</string>
+    <string name="configure_physical_keys">Konfigureer fisiese sleutels</string>
+    <string name="physical_key_bindings_description">Hierdie bindings is slegs aktief op die Afstand-oortjie.</string>
+    <string name="bind_physical_key">Bind fisiese sleutel</string>
+    <string name="press_physical_key_now">Druk nou ’n fisiese sleutel…</string>
+    <string name="tap_bound_key_to_remove">Tik op ’n gebinde sleutel om dit te verwyder.</string>
+    <string name="rebind_physical_key_title">Herbind fisiese sleutel?</string>
+    <string name="rebind_physical_key_message">Hierdie sleutel is reeds aan %1$s gebind. Herbind dit eerder aan %2$s?</string>
+    <string name="rebind">Herbind</string>
+    <string name="command_is_not_a_tap_command">Opdrag is nie ’n tik-opdrag nie.</string>
     <string name="key_title_format">Sleutel: %s</string>
     <string name="fullscreen">Volskerm</string>
     <string name="exit_fullscreen">Verlaat volskerm</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Laat opdrag in agtergrond loop</string>
     <string name="shortcut_label">Kortpad-etiket</string>
     <string name="connecting">Besig om aan te sluit…</string>
+    <string name="connected">Gekoppel</string>
+    <string name="disconnected">Ontkoppel</string>
     <string name="executing_command">Laat opdrag uit…</string>
     <string name="executing_on">Laat uit op %s</string>
     <string name="sharing_to">Deel na %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Fout met lees van volume. Installeer asseblief pactl.</string>
     <string name="volume_format">Volume: %s</string>
     <string name="volume_muted_format">Volume: %s (gedemp)</string>
+    <string name="allow_local_network_access">Laat plaaslike netwerktoegang toe</string>
+    <string name="local_network_access_permission_explanation">Hierdie gasheer is op jou plaaslike netwerk. Android sal nou ’n toestemming-navraag wys wat vra of hierdie app toegelaat moet word om aan plaaslike toestelle te koppel.\n\nTik \"Laat toe\" om voort te gaan.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Terug</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Streng gasheersleutelkontrole</string>
     <string name="allow_password_prompting">Laat wagwoordnavraag toe</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-sleutels</string>
     <string name="ssh_key">SSH-sleutel</string>
     <string name="add_ssh_key">Voeg SSH-sleutel by</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Pasgemaak (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Wys kennisgewing</string>
+    <string name="reuse_shell_channel">Hergebruik dopkanaal</string>
+    <string name="reuse_shell_channel_subtitle">Verbeter werkverrigting</string>
     <string name="keep_screen_on">Hou skerm aan</string>
+    <string name="show_when_locked">Wys bo-op sluitskerm</string>
     <string name="security">Sekuriteit</string>
+    <string name="require_device_authentication">Vereis toestelverifikasie</string>
+    <string name="require_device_authentication_subtitle">Vereis verifikasie wanneer die app oopgemaak of hervat word</string>
+    <string name="open_settings">Maak instellings oop</string>
+    <string name="authentication_method">Verifikasiemetode</string>
+    <string name="authentication_method_biometric_preferred">Biometrie verkies</string>
+    <string name="authentication_method_biometric_only">Slegs biometrie</string>
+    <string name="authentication_method_biometric_class3_only">Slegs biometrie klas 3 (sterk)</string>
+    <string name="authentication_method_device_credential_only">Slegs PIN/patroon/wagwoord</string>
+    <string name="lock_after">Sluit na</string>
+    <string name="lock_after_explanation">Hoe lank die app in die agtergrond kan wees voordat verifikasie weer vereis word.</string>
+    <string name="immediately">Onmiddellik</string>
+    <string name="never">Nooit</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekonde</item>
+        <item quantity="other">%d sekondes</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuut</item>
+        <item quantity="other">%d minute</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d uur</item>
+        <item quantity="other">%d ure</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Bestuur SSH-sleutels vir verifikasie</string>
     <string name="known_hosts">Bekende gashere</string>
     <string name="known_hosts_subtitle">Bestuur vertroude gasheersleutels en sertifikate</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skandeer QR-kode om SSH-sertifikaat in te voer</string>
     <string name="qr_code_content_description">QR-kode</string>
     <string name="import_settings_title">Voer instellings in</string>
-    <string name="import_settings_text">In geval van konflik met bestaande gashere, wil jy opdateer of dupliseer?\n\nJy kan ook Vervang kies, wat alle bestaande gashere sal verwyder.</string>
+    <string name="import_settings_merge_explanation">Saamvoeg werk gashere by wat volgens interne ID ooreenstem. Alle ander ingevoerde gashere sal as nuwe gashere bygevoeg word.</string>
+    <string name="import_settings_no_hosts_text">Hierdie invoer bevat geen gashere nie. Slegs instellings en ander nie-gasheerdata sal ingevoer word.</string>
+    <string name="import_settings_no_conflicts_text">Nie een van hierdie gashere stem met jou bestaande gashere ooreen nie.</string>
+    <string name="import_settings_replace_text">Jy kan Vervang kies om alle bestaande gashere voor invoer te verwyder.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Hierdie invoer bevat %d gasheer.</item>
+        <item quantity="other">Hierdie invoer bevat %d gashere.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Jy het reeds %d van hierdie gashere.</item>
+        <item quantity="other">Jy het reeds %d van hierdie gashere.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Suksesvol %d gasheer ingevoer.</item>
         <item quantity="other">Suksesvol %d gashere ingevoer.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Oor SSH Remote</string>
     <string name="app_version">Appweergawe</string>
     <string name="author">Skrywer</string>
-    <string name="author_name">Ontwikkel deur Stefan Sundin</string>
+    <string name="author_name">Ontwikkel deur Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Skenk</string>
     <string name="support_developer">Ondersteun die ontwikkelaar</string>
     <string name="license">Lisensie</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Kortpadaksie word nie meer ondersteun nie.</string>
     <string name="shortcut_save_changes_before_using">Stoor asseblief jou afstandbeheer-wysigings voordat jy kortpaaie gebruik.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App gesluit</string>
+    <string name="unlock">Ontsluit</string>
+    <string name="authentication_not_configured">Biometriese verifikasie is nie op hierdie toestel beskikbaar nie</string>
+    <string name="authentication_mode_unavailable">Verifikasiemodus %s is nie op jou toestel beskikbaar nie.</string>
+    <string name="authentication_request_title">Ontsluit SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Verifieerder is nie ingeskryf nie</string>
+    <string name="biometric_error_no_hardware">Verifieerder-hardeware is nie teenwoordig nie</string>
+
     <!-- Share -->
     <string name="sharing">Deling</string>
     <string name="share_target_enabled">Skakel deelteiken aan</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Gebruik sleutelbord-tik-opdrag</string>
     <string name="custom_share_command">Pasgemaakte deelopdrag</string>
     <string name="share_command_placeholder">%s sal vervang word met die gedeelde teks</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Kies opskrif</string>
+    <string name="select_paragraph">Kies paragraaf</string>
+    <string name="select_block">Kies blok</string>
+    <string name="select_quote">Kies aanhaling</string>
+    <string name="select_list">Kies lys</string>
+    <string name="select_list_item">Kies lysitem</string>
+    <string name="select_table_cell">Kies tabelsel</string>
+    <string name="select_table_row">Kies tabelry</string>
+    <string name="select_full_table">Kies hele tabel</string>
 
 </resources>

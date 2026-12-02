@@ -8,7 +8,9 @@
     <string name="close">மூடு</string>
     <string name="error">பிழை</string>
     <string name="error_format">பிழை: %s</string>
+    <string name="error_code_format">பிழைக் குறியீடு: %d</string>
     <string name="copy">நகலெடு</string>
+    <string name="copied">நகலெடுக்கப்பட்டது</string>
     <string name="share">பகிர்</string>
     <string name="edit">திருத்து</string>
     <string name="delete">நீக்கு</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">பெயர் (விருப்பம்)</string>
     <string name="loading">ஏற்றப்படுகிறது…</string>
     <string name="update">புதுப்பி</string>
+    <string name="merge">ஒன்றிணை</string>
     <string name="duplicate">நகலாக்கு</string>
     <string name="replace">மாற்றிடு</string>
+    <string name="cont">தொடரவும்</string>
     <string name="permission_denied">அனுமதி மறுக்கப்பட்டது</string>
     <string name="reset">மீட்டமை</string>
     <string name="reset_to_default">இயல்புநிலைக்குத் திருப்பு</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">பொருந்தல்கள் எதுவும் இல்லை</string>
     <string name="search_match_position">பொருந்தல் %1$d / %2$d</string>
     <string name="search_next_match">அடுத்த பொருந்தல்</string>
+    <string name="retry">மீண்டும் முயற்சி செய்</string>
+    <string name="check_for_updates">புதுப்பிப்புகளைச் சரிபார்</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ஹோஸ்ட்கள்</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">புதிய கடவுச்சொல்லை உள்ளிடவும், அல்லது காலியாகவಿಟ್ಟು அதை அகற்றவும்</string>
     <string name="optional_password_prompt">விருப்பமானது; கொடுக்கப்படாவிட்டால் பின்னர் கேட்கப்படும்</string>
     <string name="optional">விருப்பம்</string>
-    <string name="re_enter">மீண்டும் உள்ளிடு</string>
+    <string name="re_enter">மீண்டும் உள்ளிடு</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">மாற்று அல்லது அழி</string>
     <string name="unsaved_changes_title">சேமிக்காத மாற்றங்கள்</string>
     <string name="unsaved_changes_text">வெளியேறுவதற்கு முன் ஹோஸ்டைச் சேமிக்க விரும்புகிறீர்களா?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ஒரு ஹோஸ்டைத் தேர்வு செய்க</string>
     <string name="no_hosts_found">ஹோஸ்ட்கள் எதுவும் இல்லை</string>
+    <string name="discover_local_ssh_server">உள்ளக SSH சேவையகத்தைக் கண்டறி</string>
+    <string name="discover_ssh_server">SSH சேவையகத்தைக் கண்டறி</string>
+    <string name="ssh_discovery_requirements_text">தேர்வியில் தோன்ற, சேவையகம் mDNS/DNS-SD வழியாக SSH சேவையை அறிவிக்க வேண்டும்.\n\nLinux-இல் _ssh._tcp அறிவிக்க Avahi-ஐ நிறுவி அமைக்கவும். மற்ற அமைப்புகளில் இதற்கு இணையான Bonjour-இற்குப் பொருந்தக்கூடிய சேவை கண்டறிதல் மென்பொருளைப் பயன்படுத்தவும்.</string>
+    <string name="choose_a_device">ஒரு சாதனத்தைத் தேர்வு செய்க</string>
+    <string name="looking_for_devices">சாதனங்களைத் தேடுகிறது…</string>
+    <string name="no_devices_found">எந்த சாதனமும் கிடைக்கவில்லை.</string>
+    <string name="bound_format">%1$s-க்கு பிணைக்கப்பட்டது</string>
+    <string name="service_options">சேவை விருப்பங்கள்</string>
+    <string name="service_options_text">நீங்கள் சேவை தகவலைப் புதுப்பிக்கலாம் அல்லது சேவையிலிருந்து பிணைப்பை நீக்கலாம்.</string>
+    <string name="unbind">பிணைப்பு நீக்கு</string>
+    <string name="service_updated">சேவை புதுப்பிக்கப்பட்டது</string>
+    <string name="no_change_detected">மாற்றம் எதுவும் கண்டறியப்படவில்லை</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">ரிமோட்</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">கட்டளை நீக்கப்பட்டது</string>
     <string name="repeat_command_while_pressed">பொத்தானை அழுத்தியிருக்கும் வரை கட்டளையை மீண்டும் செய்</string>
     <string name="long_press_command">நீண்ட அழுத்த கட்டளை</string>
+    <string name="tap_long_press_tab">தட்டு / நீண்ட அழுத்தம்</string>
+    <string name="press_release_tab">அழுத்து / விடு</string>
+    <string name="press_release_mode_description">பொத்தானை அழுத்தும் போது ஒரு செயலும், விடும் போது வேறு செயலும் இயங்க இந்த கட்டளைகளைப் பயன்படுத்தவும்.</string>
+    <string name="press_command">அழுத்தும் கட்டளை</string>
+    <string name="release_command">விடும் கட்டளை</string>
+    <string name="configure_physical_keys">இயற்பியல் விசைகளை அமை</string>
+    <string name="physical_key_bindings_description">இந்த பிணைப்புகள் ரிமோட் தாவலில் மட்டும் செயல்படும்.</string>
+    <string name="bind_physical_key">இயற்பியல் விசையை பிணை</string>
+    <string name="press_physical_key_now">இப்போது ஒரு இயற்பியல் விசையை அழுத்தவும்…</string>
+    <string name="tap_bound_key_to_remove">அகற்ற பிணைக்கப்பட்ட விசையைத் தட்டவும்.</string>
+    <string name="rebind_physical_key_title">இயற்பியல் விசையை மறுபிணைக்கவா?</string>
+    <string name="rebind_physical_key_message">இந்த விசை ஏற்கனவே %1$s-க்கு பிணைக்கப்பட்டுள்ளது. இதை %2$s-க்கு மறுபிணைக்கவா?</string>
+    <string name="rebind">மறுபிணை</string>
+    <string name="command_is_not_a_tap_command">கட்டளை தட்டு கட்டளை அல்ல.</string>
     <string name="key_title_format">விசை: %s</string>
     <string name="fullscreen">முழுத்திரை</string>
     <string name="exit_fullscreen">முழுத்திரையிலிருந்து வெளியேறு</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">கட்டளையை பின்னணியில் இயக்கு</string>
     <string name="shortcut_label">குறுக்குவழி குறிப்பு</string>
     <string name="connecting">இணைக்கப்படுகிறது…</string>
+    <string name="connected">இணைக்கப்பட்டது</string>
+    <string name="disconnected">இணைப்பு துண்டிக்கப்பட்டது</string>
     <string name="executing_command">கட்டளை இயங்குகிறது…</string>
     <string name="executing_on">%s-ல் இயங்குகிறது</string>
     <string name="sharing_to">%s-க்கு பகிரப்படுகிறது</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ஒலி அளவைப் படிப்பதில் பிழை. தயவு செய்து pactl-ஐ நிறுவவும்.</string>
     <string name="volume_format">ஒலி அளவு: %s</string>
     <string name="volume_muted_format">ஒலி அளவு: %s (ஒலியற்று)</string>
+    <string name="allow_local_network_access">உள்ளக நெட்வொர்க் அணுகலை அனுமதி</string>
+    <string name="local_network_access_permission_explanation">இந்த ஹோஸ்ட் உங்கள் உள்ளக நெட்வொர்க்கில் உள்ளது. இப்போது இந்த பயன்பாட்டிற்கு உள்ளக சாதனங்களுடன் இணைவதற்கு அனுமதிக்க வேண்டுமா என்று Android அனுமதி கோரிக்கை காட்டும்.\n\nதொடர "அனுமதி" என்பதைத் தட்டவும்.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">பின்</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">கடுமையான ஹோஸ்ட் விசை சரிபார்ப்பு</string>
     <string name="allow_password_prompting">கடவுச்சொல் கேள்வியை அனுமதி</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH விசைகள்</string>
     <string name="ssh_key">SSH விசை</string>
     <string name="add_ssh_key">SSH விசையைச் சேர்க்க</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">தனிப்பயன் (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">அறிவிப்பைக் காட்டு</string>
+    <string name="reuse_shell_channel">ஷெல் சேனலை மறுபயன்படுத்து</string>
+    <string name="reuse_shell_channel_subtitle">செயல்திறனை மேம்படுத்தும்</string>
     <string name="keep_screen_on">திரையை அணையாமல் வை</string>
+    <string name="show_when_locked">பூட்டுத் திரையின் மேல் காட்டு</string>
     <string name="security">பாதுகாப்பு</string>
+    <string name="require_device_authentication">உயிர்முறை அங்கீகாரம் தேவை</string>
+    <string name="require_device_authentication_subtitle">பயன்பாட்டை திறக்கும் போதும் மீண்டும் திரும்பும் போதும் உயிர்முறை அங்கீகாரம் கேள்</string>
+    <string name="open_settings">அமைப்புகளைத் திற</string>
+    <string name="authentication_method">அங்கீகார முறை</string>
+    <string name="authentication_method_biometric_preferred">பயோமெட்ரிக் விரும்பத்தக்கது</string>
+    <string name="authentication_method_biometric_only">பயோமெட்ரிக் மட்டும்</string>
+    <string name="authentication_method_biometric_class3_only">பயோமெட்ரிக் வகுப்பு 3 (வலுவான) மட்டும்</string>
+    <string name="authentication_method_device_credential_only">PIN/பேட்டர்ன்/கடவுச்சொல் மட்டும்</string>
+    <string name="lock_after">இதற்குப் பிறகு பூட்டு</string>
+    <string name="lock_after_explanation">மீண்டும் அங்கீகாரம் தேவைப்படும் முன் ஆப்ஸ் பின்னணியில் எவ்வளவு நேரம் இருக்கலாம்.</string>
+    <string name="immediately">உடனே</string>
+    <string name="never">ஒருபோதும் இல்லை</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d வினாடி</item>
+        <item quantity="other">%d வினாடிகள்</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d நிமிடம்</item>
+        <item quantity="other">%d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d மணிநேரம்</item>
+        <item quantity="other">%d மணிநேரம்</item>
+    </plurals>
     <string name="ssh_keys_subtitle">அங்கீகாரத்திற்கான SSH விசைகளை நிர்வகிக்கவும்</string>
     <string name="known_hosts">அறியப்பட்ட ஹோஸ்ட்கள்</string>
     <string name="known_hosts_subtitle">நம்பத்தகுந்த ஹோஸ்ட் விசைகள் மற்றும் சான்றிதழ்களை நிர்வகிக்கவும்</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH சான்றிதழை இறக்குமதி செய்ய QR குறியீட்டை ஸ்கேன் செய்க</string>
     <string name="qr_code_content_description">QR குறியீடு</string>
     <string name="import_settings_title">அமைப்புகளை இறக்குமதி செய்</string>
-    <string name="import_settings_text">ஏற்கனவே உள்ள ஹோஸ்ட்களுடன் முரண்பாடு இருந்தால், புதுப்பிக்கவா அல்லது நகலாக்கவா?\n\nநீங்கள் Replace என்பதையும் தேர்வு செய்யலாம்; அது ஏற்கனவே உள்ள அனைத்து ஹோஸ்ட்களையும் நீக்கும்.</string>
+    <string name="import_settings_merge_explanation">ஒன்றிணைப்பு, உள் ID பொருந்தும் ஹோஸ்ட்களைப் புதுப்பிக்கும். இறக்குமதி செய்யப்பட்ட மற்ற எல்லா ஹோஸ்ட்களும் புதிய ஹோஸ்ட்களாக சேர்க்கப்படும்.</string>
+    <string name="import_settings_no_hosts_text">இந்த இறக்குமதியில் ஹோஸ்ட்கள் எதுவும் இல்லை. அமைப்புகள் மற்றும் ஹோஸ்ட் அல்லாத பிற தரவுகள் மட்டும் இறக்குமதி செய்யப்படும்.</string>
+    <string name="import_settings_no_conflicts_text">இந்த ஹோஸ்ட்களில் எதுவும் உங்கள் உள்ள ஹோஸ்ட்களுடன் பொருந்தவில்லை.</string>
+    <string name="import_settings_replace_text">இறக்குமதிக்கு முன் உள்ள அனைத்து ஹோஸ்ட்களையும் நீக்க Replace என்பதைத் தேர்வு செய்யலாம்.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">இந்த இறக்குமதியில் %d ஹோஸ்ட் உள்ளது.</item>
+        <item quantity="other">இந்த இறக்குமதியில் %d ஹோஸ்ட்கள் உள்ளன.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">இதிலிருந்து %d ஹோஸ்ட் ஏற்கனவே உங்களிடம் உள்ளது.</item>
+        <item quantity="other">இதிலிருந்து %d ஹோஸ்ட்கள் ஏற்கனவே உங்களிடம் உள்ளன.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d ஹோஸ்ட் வெற்றிகரமாக இறக்குமதி செய்யப்பட்டது.</item>
         <item quantity="other">%d ஹோஸ்ட்கள் வெற்றிகரமாக இறக்குமதி செய்யப்பட்டன.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote பற்றி</string>
     <string name="app_version">பயன்பாட்டு பதிப்பு</string>
     <string name="author">ஆசிரியர்</string>
-    <string name="author_name">Stefan Sundin உருவாக்கியது</string>
+    <string name="author_name">Stefan Sundin உருவாக்கியது</string> <!-- only translate my name if it makes sense -->
     <string name="donate">நன்கொடை</string>
     <string name="support_developer">உருவாக்குபவரை ஆதரிக்கவும்</string>
     <string name="license">உரிமம்</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">குறுக்குவழி செயல் இனி ஆதரிக்கப்படாது.</string>
     <string name="shortcut_save_changes_before_using">குறுக்குவழிகளைப் பயன்படுத்துவதற்கு முன் உங்கள் ரிமோட் கட்டுப்பாட்டு மாற்றங்களைச் சேமிக்கவும்.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">பயன்பாடு பூட்டப்பட்டுள்ளது</string>
+    <string name="unlock">திற</string>
+    <string name="authentication_not_configured">இந்த சாதனத்தில் உயிர்முறை அங்கீகாரம் கிடைக்கவில்லை</string>
+    <string name="authentication_mode_unavailable">அங்கீகார முறை %s உங்கள் சாதனத்தில் கிடைக்கவில்லை.</string>
+    <string name="authentication_request_title">SSH Remote-ஐ திறக்கவும்</string>
+    <string name="biometric_error_none_enrolled">அங்கீகரிப்பான் பதிவு செய்யப்படவில்லை</string>
+    <string name="biometric_error_no_hardware">அங்கீகரிப்பான் வன்பொருள் இல்லை</string>
+
     <!-- Share -->
     <string name="sharing">பகிர்வு</string>
     <string name="share_target_enabled">பகிர்வு இலக்கை இயக்கு</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">விசைப்பலகை தட்டச்சு கட்டளையைப் பயன்படுத்து</string>
     <string name="custom_share_command">தனிப்பயன் பகிர்வு கட்டளை</string>
     <string name="share_command_placeholder">%s பகிரப்பட்ட உரையால் மாற்றப்படும்</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">தலைப்பைத் தேர்வு செய்க</string>
+    <string name="select_paragraph">பத்தியைத் தேர்வு செய்க</string>
+    <string name="select_block">தொகுதியைத் தேர்வு செய்க</string>
+    <string name="select_quote">மேற்கோளைத் தேர்வு செய்க</string>
+    <string name="select_list">பட்டியலைத் தேர்வு செய்க</string>
+    <string name="select_list_item">பட்டியல் உருப்படியைத் தேர்வு செய்க</string>
+    <string name="select_table_cell">அட்டவணை செல்லைத் தேர்வு செய்க</string>
+    <string name="select_table_row">அட்டவணை வரியைத் தேர்வு செய்க</string>
+    <string name="select_full_table">முழு அட்டவணையையும் தேர்வு செய்க</string>
 
 </resources>

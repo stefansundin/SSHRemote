@@ -8,7 +8,9 @@
     <string name="close">Isara</string>
     <string name="error">Error</string>
     <string name="error_format">Error: %s</string>
+    <string name="error_code_format">Error code: %d</string>
     <string name="copy">Kopyahin</string>
+    <string name="copied">Nakopya</string>
     <string name="share">Ibahagi</string>
     <string name="edit">I-edit</string>
     <string name="delete">Tanggalin</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Pangalan (opsyonal)</string>
     <string name="loading">Naglo-load…</string>
     <string name="update">I-update</string>
+    <string name="merge">Pagsamahin</string>
     <string name="duplicate">I-duplicate</string>
     <string name="replace">Palitan</string>
+    <string name="cont">Magpatuloy</string>
     <string name="permission_denied">Tinanggihan ang pahintulot</string>
     <string name="reset">I-reset</string>
     <string name="reset_to_default">I-reset sa default</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Walang nakitang tugma</string>
     <string name="search_match_position">Tugma %1$d ng %2$d</string>
     <string name="search_next_match">Susunod na tugma</string>
+    <string name="retry">Subukang muli</string>
+    <string name="check_for_updates">Suriin kung may update</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Mga Host</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Maglagay ng bagong password, o iwang walang laman para i-clear ito</string>
     <string name="optional_password_prompt">Opsyonal, hihingin ito kung hindi ibinigay</string>
     <string name="optional">Opsyonal</string>
-    <string name="re_enter">Ilagay muli</string>
+    <string name="re_enter">Ilagay muli</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Baguhin o I-clear</string>
     <string name="unsaved_changes_title">Mga hindi pa na-save na pagbabago</string>
     <string name="unsaved_changes_text">Gusto mo bang i-save ang host bago umalis?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Pumili ng host</string>
     <string name="no_hosts_found">Walang nakitang host</string>
+    <string name="discover_local_ssh_server">Tuklasin ang lokal na SSH server</string>
+    <string name="discover_ssh_server">Tuklasin ang SSH server</string>
+    <string name="ssh_discovery_requirements_text">Dapat mag-anunsyo ang server ng SSH service sa pamamagitan ng mDNS/DNS-SD para lumabas ito sa picker.\n\nSa Linux, i-install at i-configure ang Avahi para ma-anunsyo ang _ssh._tcp. Sa ibang system, gumamit ng katumbas na Bonjour-compatible na software para sa service discovery.</string>
+    <string name="choose_a_device">Pumili ng device</string>
+    <string name="looking_for_devices">Naghahanap ng mga device…</string>
+    <string name="no_devices_found">Walang nahanap na mga device.</string>
+    <string name="bound_format">Naka-bind sa %1$s</string>
+    <string name="service_options">Mga opsyon ng serbisyo</string>
+    <string name="service_options_text">Maaari mong i-refresh ang impormasyon ng serbisyo o alisin ang pagkaka-bind sa serbisyo.</string>
+    <string name="unbind">Alisin ang bind</string>
+    <string name="service_updated">Na-update ang serbisyo</string>
+    <string name="no_change_detected">Walang nabagong nakita</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Remote</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Tinanggal ang utos</string>
     <string name="repeat_command_while_pressed">Ulitin ang utos habang pinipindot ang button</string>
     <string name="long_press_command">Utos sa matagal na pagpindot</string>
+    <string name="tap_long_press_tab">Tap / long press</string>
+    <string name="press_release_tab">Pindot / bitaw</string>
+    <string name="press_release_mode_description">Gamitin ang mga utos na ito para magpatakbo ng isang aksyon kapag pinindot ang button at iba pa kapag binitiwan.</string>
+    <string name="press_command">Utos sa pindot</string>
+    <string name="release_command">Utos sa bitaw</string>
+    <string name="configure_physical_keys">I-configure ang mga pisikal na key</string>
+    <string name="physical_key_bindings_description">Aktibo lang ang mga binding na ito sa tab na Remote.</string>
+    <string name="bind_physical_key">I-bind ang pisikal na key</string>
+    <string name="press_physical_key_now">Pindutin ngayon ang isang pisikal na key…</string>
+    <string name="tap_bound_key_to_remove">I-tap ang naka-bind na key para alisin ito.</string>
+    <string name="rebind_physical_key_title">I-rebind ang pisikal na key?</string>
+    <string name="rebind_physical_key_message">Naka-bind na ang key na ito sa %1$s. I-rebind ito sa %2$s sa halip?</string>
+    <string name="rebind">I-rebind</string>
+    <string name="command_is_not_a_tap_command">Hindi tap command ang utos.</string>
     <string name="key_title_format">Key: %s</string>
     <string name="fullscreen">Fullscreen</string>
     <string name="exit_fullscreen">Lumabas sa fullscreen</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Patakbuhin ang utos sa background</string>
     <string name="shortcut_label">Label ng shortcut</string>
     <string name="connecting">Kumokonekta…</string>
+    <string name="connected">Nakakonekta</string>
+    <string name="disconnected">Nadiskonekta</string>
     <string name="executing_command">Pinapatakbo ang utos…</string>
     <string name="executing_on">Pinapatakbo sa %s</string>
     <string name="sharing_to">Ibinabahagi sa %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Error sa pagbabasa ng volume. Pakii-install ang pactl.</string>
     <string name="volume_format">Volume: %s</string>
     <string name="volume_muted_format">Volume: %s (naka-mute)</string>
+    <string name="allow_local_network_access">Payagan ang access sa lokal na network</string>
+    <string name="local_network_access_permission_explanation">Ang host na ito ay nasa lokal mong network. Magpapakita ngayon ang Android ng prompt ng pahintulot para tanungin kung papayagan ang app na ito na kumonekta sa mga lokal na device.\n\nI-tap ang \"Payagan\" para magpatuloy.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Bumalik</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Mahigpit na pag-check ng host key</string>
     <string name="allow_password_prompting">Payagan ang paghingi ng password</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH Keys</string>
     <string name="ssh_key">SSH Key</string>
     <string name="add_ssh_key">Magdagdag ng SSH Key</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Custom (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Ipakita ang notification</string>
+    <string name="reuse_shell_channel">Muling gamitin ang shell channel</string>
+    <string name="reuse_shell_channel_subtitle">Pinapahusay ang performance</string>
     <string name="keep_screen_on">Panatilihing naka-on ang screen</string>
+    <string name="show_when_locked">Ipakita sa ibabaw ng lock screen</string>
     <string name="security">Seguridad</string>
+    <string name="require_device_authentication">Kailanganin ang biometric authentication</string>
+    <string name="require_device_authentication_subtitle">Kailanganin ang biometrics tuwing bubuksan o babalikan ang app</string>
+    <string name="open_settings">Buksan ang mga setting</string>
+    <string name="authentication_method">Paraan ng pag-authenticate</string>
+    <string name="authentication_method_biometric_preferred">Mas gusto ang biometric</string>
+    <string name="authentication_method_biometric_only">Biometric lang</string>
+    <string name="authentication_method_biometric_class3_only">Biometric class 3 (malakas) lang</string>
+    <string name="authentication_method_device_credential_only">PIN/pattern/password lang</string>
+    <string name="lock_after">I-lock pagkatapos ng</string>
+    <string name="lock_after_explanation">Gaano katagal maaaring nasa background ang app bago muling hingin ang authentication.</string>
+    <string name="immediately">Kaagad</string>
+    <string name="never">Hindi kailanman</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d segundo</item>
+        <item quantity="other">%d segundo</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minuto</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d oras</item>
+        <item quantity="other">%d oras</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Pamahalaan ang mga SSH key para sa authentication</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">Pamahalaan ang mga pinagkakatiwalaang host key at certificate</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Mag-scan ng QR code para mag-import ng SSH certificate</string>
     <string name="qr_code_content_description">QR Code</string>
     <string name="import_settings_title">Mag-import ng settings</string>
-    <string name="import_settings_text">Kung may conflict sa mga umiiral nang host, gusto mo bang i-update o i-duplicate ang mga ito?\n\nMaaari mo ring piliin ang Palitan, na magtatanggal sa lahat ng umiiral nang host.</string>
+    <string name="import_settings_merge_explanation">Sa Pagsamahin, maa-update ang mga host na tumutugma ayon sa internal ID. Ang lahat ng ibang na-import na host ay idaragdag bilang mga bagong host.</string>
+    <string name="import_settings_no_hosts_text">Walang host ang import na ito. Settings at iba pang data na hindi host lang ang mai-import.</string>
+    <string name="import_settings_no_conflicts_text">Wala sa mga host na ito ang tumutugma sa iyong mga kasalukuyang host.</string>
+    <string name="import_settings_replace_text">Maaari mong piliin ang Palitan para tanggalin ang lahat ng kasalukuyang host bago mag-import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Ang import na ito ay may %d host.</item>
+        <item quantity="other">Ang import na ito ay may %d host.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Mayroon ka na ng %d sa mga host na ito.</item>
+        <item quantity="other">Mayroon ka na ng %d sa mga host na ito.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Matagumpay na na-import ang %d host.</item>
         <item quantity="other">Matagumpay na na-import ang %d host.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Tungkol sa SSH Remote</string>
     <string name="app_version">Bersyon ng app</string>
     <string name="author">May-akda</string>
-    <string name="author_name">Binuo ni Stefan Sundin</string>
+    <string name="author_name">Binuo ni Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Mag-donate</string>
     <string name="support_developer">Suportahan ang developer</string>
     <string name="license">Lisensya</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Hindi na suportado ang shortcut action.</string>
     <string name="shortcut_save_changes_before_using">Mangyaring i-save muna ang mga pagbabago sa remote control bago gumamit ng mga shortcut.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Naka-lock ang app</string>
+    <string name="unlock">I-unlock</string>
+    <string name="authentication_not_configured">Hindi available ang biometric authentication sa device na ito</string>
+    <string name="authentication_mode_unavailable">Hindi available sa device mo ang authentication mode na %s.</string>
+    <string name="authentication_request_title">I-unlock ang SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Hindi naka-enroll ang authenticator</string>
+    <string name="biometric_error_no_hardware">Walang hardware ng authenticator</string>
+
     <!-- Share -->
     <string name="sharing">Pagbabahagi</string>
     <string name="share_target_enabled">I-enable ang share target</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Gamitin ang keyboard type command</string>
     <string name="custom_share_command">Custom na share command</string>
     <string name="share_command_placeholder">Papalitan ang %s ng ibinahaging text</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Piliin ang heading</string>
+    <string name="select_paragraph">Piliin ang talata</string>
+    <string name="select_block">Piliin ang block</string>
+    <string name="select_quote">Piliin ang quote</string>
+    <string name="select_list">Piliin ang listahan</string>
+    <string name="select_list_item">Piliin ang item ng listahan</string>
+    <string name="select_table_cell">Piliin ang cell ng table</string>
+    <string name="select_table_row">Piliin ang row ng table</string>
+    <string name="select_full_table">Piliin ang buong table</string>
 
 </resources>

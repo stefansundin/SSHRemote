@@ -8,7 +8,9 @@
     <string name="close">ပိတ်မည်</string>
     <string name="error">အမှား</string>
     <string name="error_format">အမှား: %s</string>
+    <string name="error_code_format">အမှားကုဒ်: %d</string>
     <string name="copy">ကူးယူ</string>
+    <string name="copied">ကူးယူပြီးပါပြီ</string>
     <string name="share">မျှဝေ</string>
     <string name="edit">တည်းဖြတ်</string>
     <string name="delete">ဖျက်မည်</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">အမည် (မဖြည့်လည်းရ)</string>
     <string name="loading">ဖွင့်နေသည်…</string>
     <string name="update">အပ်ဒိတ်</string>
+    <string name="merge">ပေါင်းစည်း</string>
     <string name="duplicate">မိတ္တူကူး</string>
     <string name="replace">အစားထိုး</string>
+    <string name="cont">ဆက်လက်လုပ်ဆောင်မည်</string>
     <string name="permission_denied">ခွင့်ပြုချက် မရပါ</string>
     <string name="reset">မူလအနေအထားသို့ ပြန်ထား</string>
     <string name="reset_to_default">မူလအနေအထားသို့ ပြန်ထား</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ကိုက်ညီမှု မတွေ့ပါ</string>
     <string name="search_match_position">ကိုက်ညီမှု %1$d / %2$d</string>
     <string name="search_next_match">နောက်တစ်ခု ကိုက်ညီမှု</string>
+    <string name="retry">ထပ်စမ်းကြည့်မည်</string>
+    <string name="check_for_updates">အပ်ဒိတ်များ စစ်ဆေးမည်</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ဟော့စ်များ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">စကားဝှက်အသစ် ရိုက်ထည့်ပါ၊ သို့မဟုတ် ဖျက်ရန် အလွတ်ထားပါ</string>
     <string name="optional_password_prompt">မဖြည့်လည်းရသည်၊ မဖြည့်ပါက နောက်မှ မေးပါမည်</string>
     <string name="optional">မဖြည့်လည်းရ</string>
-    <string name="re_enter">ထပ်ရိုက်ထည့်</string>
+    <string name="re_enter">ထပ်ရိုက်ထည့်</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">ပြောင်းလဲ သို့မဟုတ် ဖျက်</string>
     <string name="unsaved_changes_title">မသိမ်းရသေးသော ပြောင်းလဲမှုများ</string>
     <string name="unsaved_changes_text">မထွက်ခင် ဟော့စ်ကို သိမ်းလိုပါသလား။</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ဟော့စ် ရွေးပါ</string>
     <string name="no_hosts_found">ဟော့စ် မတွေ့ပါ</string>
+    <string name="discover_local_ssh_server">ဒေသတွင်း SSH ဆာဗာ ရှာဖွေမည်</string>
+    <string name="discover_ssh_server">SSH ဆာဗာ ရှာဖွေမည်</string>
+    <string name="ssh_discovery_requirements_text">ရွေးချယ်ပေးစက်တွင် ပေါ်ရန်အတွက် ဆာဗာသည် mDNS/DNS-SD မှတစ်ဆင့် SSH service ကို ကြေညာထားရပါမည်။\n\nLinux တွင် _ssh._tcp ကို ကြေညာရန် Avahi ကို install လုပ်ပြီး configure လုပ်ပါ။ အခြားစနစ်များတွင် Bonjour နှင့် ကိုက်ညီသော service discovery ဆော့ဖ်ဝဲကို အသုံးပြုပါ။</string>
+    <string name="choose_a_device">စက်တစ်ခု ရွေးပါ</string>
+    <string name="looking_for_devices">စက်များ ရှာဖွေနေသည်…</string>
+    <string name="no_devices_found">စက်မတွေ့ပါ။</string>
+    <string name="bound_format">%1$s နှင့် ချိတ်ဆက်ထားသည်</string>
+    <string name="service_options">Service ရွေးချယ်စရာများ</string>
+    <string name="service_options_text">Service အချက်အလက်ကို refresh လုပ်နိုင်ပြီး service နှင့် ချိတ်ဆက်မှုကိုလည်း ဖြုတ်နိုင်သည်။</string>
+    <string name="unbind">ချိတ်ဆက်မှု ဖြုတ်မည်</string>
+    <string name="service_updated">Service ကို အပ်ဒိတ်လုပ်ပြီးပါပြီ</string>
+    <string name="no_change_detected">ပြောင်းလဲမှု မတွေ့ပါ</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">ရီမုတ်</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">အမိန့်ကို ဖျက်ပြီးပါပြီ</string>
     <string name="repeat_command_while_pressed">ခလုတ်ကို ဖိထားစဉ် အမိန့်ကို ထပ်ခါတလဲလဲ လုပ်ဆောင်</string>
     <string name="long_press_command">အကြာဖိ အမိန့်</string>
+    <string name="tap_long_press_tab">ထိနှိပ် / အကြာနှိပ်</string>
+    <string name="press_release_tab">နှိပ် / လွှတ်</string>
+    <string name="press_release_mode_description">ခလုတ်ကို နှိပ်ချိန်တွင် လုပ်ဆောင်ချက်တစ်ခုနှင့် လွှတ်ချိန်တွင် အခြားလုပ်ဆောင်ချက်တစ်ခုကို လုပ်ဆောင်ရန် ဤအမိန့်များကို သုံးပါ။</string>
+    <string name="press_command">နှိပ်ချိန် အမိန့်</string>
+    <string name="release_command">လွှတ်ချိန် အမိန့်</string>
+    <string name="configure_physical_keys">ဖုန်းခလုတ်များ စီစဉ်သတ်မှတ်မည်</string>
+    <string name="physical_key_bindings_description">ဤချိတ်ဆက်မှုများသည် Remote တဘ်တွင်သာ အလုပ်လုပ်သည်။</string>
+    <string name="bind_physical_key">ဖုန်းခလုတ် ချိတ်ဆက်မည်</string>
+    <string name="press_physical_key_now">ယခု ဖုန်းခလုတ်တစ်ခုကို နှိပ်ပါ…</string>
+    <string name="tap_bound_key_to_remove">ဖယ်ရှားရန် ချိတ်ထားသောခလုတ်ကို နှိပ်ပါ။</string>
+    <string name="rebind_physical_key_title">ဖုန်းခလုတ်ကို ပြန်ချိတ်ဆက်မလား။</string>
+    <string name="rebind_physical_key_message">ဤခလုတ်သည် %1$s နှင့် ချိတ်ထားပြီးသားဖြစ်သည်။ %2$s သို့ ပြန်ချိတ်မလား။</string>
+    <string name="rebind">ပြန်ချိတ်ဆက်</string>
+    <string name="command_is_not_a_tap_command">ဤအမိန့်သည် tap command မဟုတ်ပါ။</string>
     <string name="key_title_format">ကီး: %s</string>
     <string name="fullscreen">မျက်နှာပြင်အပြည့်</string>
     <string name="exit_fullscreen">မျက်နှာပြင်အပြည့်မှ ထွက်မည်</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">အမိန့်ကို နောက်ခံတွင် လုပ်ဆောင်</string>
     <string name="shortcut_label">အတိုချုံး အညွှန်း</string>
     <string name="connecting">ချိတ်ဆက်နေသည်…</string>
+    <string name="connected">ချိတ်ဆက်ပြီးပါပြီ</string>
+    <string name="disconnected">ချိတ်ဆက်မှု ဖြုတ်ပြီးပါပြီ</string>
     <string name="executing_command">အမိန့်ကို လုပ်ဆောင်နေသည်…</string>
     <string name="executing_on">%s ပေါ်တွင် လုပ်ဆောင်နေသည်</string>
     <string name="sharing_to">%s သို့ မျှဝေနေသည်</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">အသံပမာဏ ဖတ်ရာတွင် အမှား ဖြစ်ပွားသည်။ pactl ကို install လုပ်ပါ။</string>
     <string name="volume_format">အသံပမာဏ: %s</string>
     <string name="volume_muted_format">အသံပမာဏ: %s (ပိတ်ထားသည်)</string>
+    <string name="allow_local_network_access">Local network access ကို ခွင့်ပြုမည်</string>
+    <string name="local_network_access_permission_explanation">ဤဟော့စ်သည် သင့် local network ပေါ်တွင် ရှိပါသည်။ ယခု Android သည် ဤအက်ပ်အား local devices များသို့ ချိတ်ဆက်ခွင့်ပေးမလားဆိုသည့် ခွင့်ပြုချက် prompt ကို ပြပါမည်။\n\nဆက်လုပ်ရန် "Allow" ကို နှိပ်ပါ။</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">နောက်သို့</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ဟော့စ်ကီး စစ်ဆေးမှုကို တင်းကျပ်စွာ လုပ်မည်</string>
     <string name="allow_password_prompting">စကားဝှက် မေးမြန်းခြင်းကို ခွင့်ပြုမည်</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH ကီးများ</string>
     <string name="ssh_key">SSH ကီး</string>
     <string name="add_ssh_key">SSH ကီး ထည့်မည်</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">စိတ်ကြိုက် (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">အသိပေးချက် ပြ</string>
+    <string name="reuse_shell_channel">Shell channel ကို ပြန်သုံးမည်</string>
+    <string name="reuse_shell_channel_subtitle">စွမ်းဆောင်ရည်ကောင်းမွန်စေသည်</string>
     <string name="keep_screen_on">မျက်နှာပြင်ကို မပိတ်စေဘဲ ထား</string>
+    <string name="show_when_locked">လော့ခ်စခရင်အပေါ်တွင် ပြမည်</string>
     <string name="security">လုံခြုံရေး</string>
+    <string name="require_device_authentication">Biometric အတည်ပြုချက် လိုအပ်သည်</string>
+    <string name="require_device_authentication_subtitle">အက်ပ်ကို ဖွင့်တိုင်း သို့မဟုတ် အက်ပ်သို့ ပြန်ဝင်တိုင်း biometrics လိုအပ်မည်</string>
+    <string name="open_settings">ဆက်တင်များ ဖွင့်ရန်</string>
+    <string name="authentication_method">အထောက်အထားစိစစ်ခြင်းနည်းလမ်း</string>
+    <string name="authentication_method_biometric_preferred">ဇီဝမက်ထရစ်ကို ဦးစားပေး</string>
+    <string name="authentication_method_biometric_only">ဇီဝမက်ထရစ်သာ</string>
+    <string name="authentication_method_biometric_class3_only">ဇီဝမက်ထရစ် အတန်း ၃ (ခိုင်မာ) သာ</string>
+    <string name="authentication_method_device_credential_only">PIN/ပုံစံ/စကားဝှက်သာ</string>
+    <string name="lock_after">ဤအချိန်ပြီးနောက် လော့ခ်လုပ်မည်</string>
+    <string name="lock_after_explanation">အထောက်အထားစိစစ်ရန် ထပ်မံလိုအပ်ခြင်းမတိုင်မီ အက်ပ်သည် နောက်ခံတွင် မည်မျှကြာနိုင်သနည်း။</string>
+    <string name="immediately">ချက်ချင်း</string>
+    <string name="never">ဘယ်တော့မှ</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d စက္ကန့်</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d မိနစ်</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d နာရီ</item>
+    </plurals>
     <string name="ssh_keys_subtitle">အတည်ပြုရန် SSH ကီးများကို စီမံပါ</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">ယုံကြည်ထားသော ဟော့စ်ကီးများနှင့် လက်မှတ်များကို စီမံပါ</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">SSH လက်မှတ်တင်သွင်းရန် QR code ကို စကင်လုပ်ပါ</string>
     <string name="qr_code_content_description">QR Code</string>
     <string name="import_settings_title">ဆက်တင်များ တင်သွင်းမည်</string>
-    <string name="import_settings_text">ရှိပြီးသား ဟော့စ်များနှင့် မတူညီမှုများ ရှိပါက၊ update လုပ်လိုပါသလား သို့မဟုတ် duplicate လုပ်လိုပါသလား။\n\nReplace ကိုလည်း ရွေးနိုင်ပြီး ၎င်းက ရှိပြီးသား ဟော့စ်အားလုံးကို ဖျက်ပါမည်။</string>
+    <string name="import_settings_merge_explanation">Merge သည် အတွင်းပိုင်း ID ကိုက်ညီသော ဟော့စ်များကို update လုပ်မည်။ အခြား import လုပ်လာသော ဟော့စ်များကို အသစ်အဖြစ် ထည့်မည်။</string>
+    <string name="import_settings_no_hosts_text">ဤ import ထဲတွင် ဟော့စ် မပါဝင်ပါ။ ဆက်တင်များနှင့် host မဟုတ်သော data များသာ import လုပ်မည်။</string>
+    <string name="import_settings_no_conflicts_text">ဤဟော့စ်များထဲမှ တစ်ခုမျှ သင့်ရှိပြီးသားဟော့စ်များနှင့် မကိုက်ညီပါ။</string>
+    <string name="import_settings_replace_text">Import မလုပ်ခင် ရှိပြီးသားဟော့စ်အားလုံးကို ဖျက်ရန် Replace ကို ရွေးချယ်နိုင်သည်။</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">ဤ import ထဲတွင် ဟော့စ် %d ခု ပါဝင်သည်။</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">ဤဟော့စ်များထဲမှ %d ခုကို သင့်မှာ ရှိပြီးသားဖြစ်သည်။</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">ဟော့စ် %d ခုကို အောင်မြင်စွာ တင်သွင်းပြီးပါပြီ။</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">SSH Remote အကြောင်း</string>
     <string name="app_version">အက်ပ်ဗားရှင်း</string>
     <string name="author">ရေးသားသူ</string>
-    <string name="author_name">Stefan Sundin မှ ဖန်တီးထားသည်</string>
+    <string name="author_name">Stefan Sundin မှ ဖန်တီးထားသည်</string> <!-- only translate my name if it makes sense -->
     <string name="donate">လှူဒါန်း</string>
     <string name="support_developer">ဖန်တီးသူကို ကူညီပံ့ပိုးပါ</string>
     <string name="license">လိုင်စင်</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">Shortcut လုပ်ဆောင်ချက်ကို မထောက်ပံ့တော့ပါ။</string>
     <string name="shortcut_save_changes_before_using">Shortcut များကို အသုံးမပြုမီ ရီမုတ်ထိန်းချုပ်မှု ပြောင်းလဲမှုများကို သိမ်းပါ။</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">အက်ပ် လော့ခ်ထားသည်</string>
+    <string name="unlock">လော့ခ်ဖွင့်ရန်</string>
+    <string name="authentication_not_configured">ဤစက်တွင် biometric အတည်ပြုချက် မရရှိနိုင်ပါ</string>
+    <string name="authentication_mode_unavailable">အထောက်အထားစိစစ်ခြင်းမုဒ် %s သည် သင့်စက်တွင် မရနိုင်ပါ။</string>
+    <string name="authentication_request_title">SSH Remote ကို လော့ခ်ဖြုတ်မည်</string>
+    <string name="biometric_error_none_enrolled">အထောက်အထားစိစစ်သည့်နည်းလမ်း စာရင်းမသွင်းရသေးပါ</string>
+    <string name="biometric_error_no_hardware">အထောက်အထားစိစစ်သည့် ဟာ့ဒ်ဝဲ မရှိပါ</string>
+
     <!-- Share -->
     <string name="sharing">မျှဝေနေသည်</string>
     <string name="share_target_enabled">မျှဝေရန် target ကို ဖွင့်မည်</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">Keyboard type command ကို သုံးမည်</string>
     <string name="custom_share_command">စိတ်ကြိုက် share အမိန့်</string>
     <string name="share_command_placeholder">%s ကို မျှဝေထားသော စာသားဖြင့် အစားထိုးပါမည်</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">ခေါင်းစဉ် ရွေးမည်</string>
+    <string name="select_paragraph">စာပိုဒ် ရွေးမည်</string>
+    <string name="select_block">ဘလော့ခ် ရွေးမည်</string>
+    <string name="select_quote">ကိုးကားချက် ရွေးမည်</string>
+    <string name="select_list">စာရင်း ရွေးမည်</string>
+    <string name="select_list_item">စာရင်းအချက် ရွေးမည်</string>
+    <string name="select_table_cell">ဇယားဆဲလ် ရွေးမည်</string>
+    <string name="select_table_row">ဇယားတန်း ရွေးမည်</string>
+    <string name="select_full_table">ဇယားတစ်ခုလုံး ရွေးမည်</string>
 
 </resources>

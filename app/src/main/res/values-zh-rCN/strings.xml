@@ -8,7 +8,9 @@
     <string name="close">关闭</string>
     <string name="error">错误</string>
     <string name="error_format">错误：%s</string>
+    <string name="error_code_format">错误代码：%d</string>
     <string name="copy">复制</string>
+    <string name="copied">已复制</string>
     <string name="share">分享</string>
     <string name="edit">编辑</string>
     <string name="delete">删除</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">名称（可选）</string>
     <string name="loading">加载中…</string>
     <string name="update">更新</string>
+    <string name="merge">合并</string>
     <string name="duplicate">复制</string>
     <string name="replace">替换</string>
+    <string name="cont">继续</string>
     <string name="permission_denied">权限被拒绝</string>
     <string name="reset">重置</string>
     <string name="reset_to_default">恢复默认</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">未找到匹配项</string>
     <string name="search_match_position">第 %1$d / %2$d 个匹配项</string>
     <string name="search_next_match">下一个匹配项</string>
+    <string name="retry">重试</string>
+    <string name="check_for_updates">检查更新</string>
 
     <!-- Hosts -->
     <string name="hosts_title">主机</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">输入新密码，或留空以清除</string>
     <string name="optional_password_prompt">可选；如果未提供，将会提示输入</string>
     <string name="optional">可选</string>
-    <string name="re_enter">重新输入</string>
+    <string name="re_enter">重新输入</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">更改或清除</string>
     <string name="unsaved_changes_title">未保存的更改</string>
     <string name="unsaved_changes_text">离开前是否保存该主机？</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">选择主机</string>
     <string name="no_hosts_found">未找到主机</string>
+    <string name="discover_local_ssh_server">发现本地 SSH 服务器</string>
+    <string name="discover_ssh_server">发现 SSH 服务器</string>
+    <string name="ssh_discovery_requirements_text">要在选择器中显示，服务器必须通过 mDNS/DNS-SD 广播 SSH 服务。\n\n在 Linux 上，请安装并配置 Avahi 以广播 _ssh._tcp。在其他系统上，请使用等效的兼容 Bonjour 的服务发现软件。</string>
+    <string name="choose_a_device">选择设备</string>
+    <string name="looking_for_devices">正在查找设备…</string>
+    <string name="no_devices_found">未找到设备。</string>
+    <string name="bound_format">已绑定到 %1$s</string>
+    <string name="service_options">服务选项</string>
+    <string name="service_options_text">你可以刷新服务信息或解除与该服务的绑定。</string>
+    <string name="unbind">解除绑定</string>
+    <string name="service_updated">服务已更新</string>
+    <string name="no_change_detected">未检测到更改</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">遥控</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">命令已删除</string>
     <string name="repeat_command_while_pressed">按住按钮时重复执行命令</string>
     <string name="long_press_command">长按命令</string>
+    <string name="tap_long_press_tab">点按 / 长按</string>
+    <string name="press_release_tab">按下 / 释放</string>
+    <string name="press_release_mode_description">使用这些命令可在按下按钮时执行一个操作，并在释放按钮时执行另一个操作。</string>
+    <string name="press_command">按下命令</string>
+    <string name="release_command">释放命令</string>
+    <string name="configure_physical_keys">配置实体按键</string>
+    <string name="physical_key_bindings_description">这些绑定仅在“遥控”标签页中生效。</string>
+    <string name="bind_physical_key">绑定实体按键</string>
+    <string name="press_physical_key_now">现在按下一个实体按键…</string>
+    <string name="tap_bound_key_to_remove">点按已绑定的按键以移除它。</string>
+    <string name="rebind_physical_key_title">重新绑定实体按键？</string>
+    <string name="rebind_physical_key_message">此按键已绑定到 %1$s。要改绑到 %2$s 吗？</string>
+    <string name="rebind">重新绑定</string>
+    <string name="command_is_not_a_tap_command">该命令不是点按命令。</string>
     <string name="key_title_format">按键：%s</string>
     <string name="fullscreen">全屏</string>
     <string name="exit_fullscreen">退出全屏</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">在后台运行命令</string>
     <string name="shortcut_label">快捷方式标签</string>
     <string name="connecting">连接中…</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">已断开连接</string>
     <string name="executing_command">正在执行命令…</string>
     <string name="executing_on">正在 %s 上执行</string>
     <string name="sharing_to">正在分享到 %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">读取音量时出错。请安装 pactl。</string>
     <string name="volume_format">音量：%s</string>
     <string name="volume_muted_format">音量：%s（已静音）</string>
+    <string name="allow_local_network_access">允许访问本地网络</string>
+    <string name="local_network_access_permission_explanation">此主机位于你的本地网络。Android 现在会显示权限提示，询问是否允许此应用连接到本地设备。\n\n点击“允许”以继续。</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">返回</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">严格主机密钥检查</string>
     <string name="allow_password_prompting">允许提示输入密码</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH 密钥</string>
     <string name="ssh_key">SSH 密钥</string>
     <string name="add_ssh_key">添加 SSH 密钥</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">自定义（%d 毫秒）</string>
     <string name="milliseconds_abbreviation">毫秒</string>
     <string name="show_notification">显示通知</string>
+    <string name="reuse_shell_channel">复用 shell 通道</string>
+    <string name="reuse_shell_channel_subtitle">提升性能</string>
     <string name="keep_screen_on">保持屏幕常亮</string>
+    <string name="show_when_locked">在锁屏上方显示</string>
     <string name="security">安全</string>
+    <string name="require_device_authentication">要求生物识别验证</string>
+    <string name="require_device_authentication_subtitle">每次打开或返回应用时都需要生物识别验证</string>
+    <string name="open_settings">打开设置</string>
+    <string name="authentication_method">验证方式</string>
+    <string name="authentication_method_biometric_preferred">优先生物识别</string>
+    <string name="authentication_method_biometric_only">仅生物识别</string>
+    <string name="authentication_method_biometric_class3_only">仅生物识别 3 类（强）</string>
+    <string name="authentication_method_device_credential_only">仅 PIN/图案/密码</string>
+    <string name="lock_after">锁定时间</string>
+    <string name="lock_after_explanation">应用在后台停留多久后需要再次验证。</string>
+    <string name="immediately">立即</string>
+    <string name="never">从不</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d 小时</item>
+    </plurals>
     <string name="ssh_keys_subtitle">管理用于身份验证的 SSH 密钥</string>
     <string name="known_hosts">已知主机</string>
     <string name="known_hosts_subtitle">管理受信任的主机密钥和证书</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">扫描二维码以导入 SSH 证书</string>
     <string name="qr_code_content_description">二维码</string>
     <string name="import_settings_title">导入设置</string>
-    <string name="import_settings_text">如果与现有主机发生冲突，你想要更新还是复制？\n\n你也可以选择“替换”，这将删除所有现有主机。</string>
+    <string name="import_settings_merge_explanation">“合并”会更新按内部 ID 匹配的主机。所有其他导入的主机将作为新主机添加。</string>
+    <string name="import_settings_no_hosts_text">此导入不包含任何主机。只会导入设置和其他非主机数据。</string>
+    <string name="import_settings_no_conflicts_text">这些主机都与现有主机不匹配。</string>
+    <string name="import_settings_replace_text">你可以选择“替换”以在导入前删除所有现有主机。</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">此导入包含 %d 个主机。</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">你已拥有其中 %d 个主机。</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">已成功导入 %d 个主机。</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">关于 SSH Remote</string>
     <string name="app_version">应用版本</string>
     <string name="author">作者</string>
-    <string name="author_name">由 Stefan Sundin 开发</string>
+    <string name="author_name">由 Stefan Sundin 开发</string> <!-- only translate my name if it makes sense -->
     <string name="donate">捐赠</string>
     <string name="support_developer">支持开发者</string>
     <string name="license">许可证</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">快捷方式操作已不再受支持。</string>
     <string name="shortcut_save_changes_before_using">使用快捷方式前请先保存你的遥控器更改。</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">应用已锁定</string>
+    <string name="unlock">解锁</string>
+    <string name="authentication_not_configured">没有可用的受支持的设备验证方式。请尝试在设备设置中设置 PIN。</string>
+    <string name="authentication_mode_unavailable">验证方式 %s 在您的设备上不可用。</string>
+    <string name="authentication_request_title">解锁 SSH Remote</string>
+    <string name="biometric_error_none_enrolled">验证器未注册</string>
+    <string name="biometric_error_no_hardware">验证器硬件不存在</string>
+
     <!-- Share -->
     <string name="sharing">分享</string>
     <string name="share_target_enabled">启用分享目标</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">使用键盘输入命令</string>
     <string name="custom_share_command">自定义分享命令</string>
     <string name="share_command_placeholder">%s 会被替换为分享的文本</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">选择标题</string>
+    <string name="select_paragraph">选择段落</string>
+    <string name="select_block">选择区块</string>
+    <string name="select_quote">选择引用</string>
+    <string name="select_list">选择列表</string>
+    <string name="select_list_item">选择列表项</string>
+    <string name="select_table_cell">选择表格单元格</string>
+    <string name="select_table_row">选择表格行</string>
+    <string name="select_full_table">选择整个表格</string>
 
 </resources>

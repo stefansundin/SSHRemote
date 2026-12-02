@@ -8,7 +8,9 @@
     <string name="close">বন্ধ</string>
     <string name="error">ত্রুটি</string>
     <string name="error_format">ত্রুটি: %s</string>
+    <string name="error_code_format">ত্রুটি কোড: %d</string>
     <string name="copy">কপি</string>
+    <string name="copied">কপি করা হয়েছে</string>
     <string name="share">শেয়ার</string>
     <string name="edit">সম্পাদনা</string>
     <string name="delete">মুছুন</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">নাম (ঐচ্ছিক)</string>
     <string name="loading">লোড হচ্ছে…</string>
     <string name="update">আপডেট</string>
+    <string name="merge">একীভূত করুন</string>
     <string name="duplicate">অনুলিপি</string>
     <string name="replace">প্রতিস্থাপন</string>
+    <string name="cont">চালিয়ে যান</string>
     <string name="permission_denied">অনুমতি প্রত্যাখ্যাত</string>
     <string name="reset">রিসেট</string>
     <string name="reset_to_default">ডিফল্টে রিসেট</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">কোনো মিল পাওয়া যায়নি</string>
     <string name="search_match_position">মিল %1$d / %2$d</string>
     <string name="search_next_match">পরবর্তী মিল</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="check_for_updates">আপডেট পরীক্ষা করুন</string>
 
     <!-- Hosts -->
     <string name="hosts_title">হোস্টসমূহ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">নতুন পাসওয়ার্ড দিন, অথবা খালি রেখে মুছে দিন</string>
     <string name="optional_password_prompt">ঐচ্ছিক, না দিলে পরে জিজ্ঞেস করা হবে</string>
     <string name="optional">ঐচ্ছিক</string>
-    <string name="re_enter">পুনরায় লিখুন</string>
+    <string name="re_enter">পুনরায় লিখুন</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">পরিবর্তন বা সাফ করুন</string>
     <string name="unsaved_changes_title">অসংরক্ষিত পরিবর্তন</string>
     <string name="unsaved_changes_text">বের হওয়ার আগে কি হোস্টটি সংরক্ষণ করতে চান?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">একটি হোস্ট নির্বাচন করুন</string>
     <string name="no_hosts_found">কোনো হোস্ট পাওয়া যায়নি</string>
+    <string name="discover_local_ssh_server">লোকাল SSH সার্ভার খুঁজুন</string>
+    <string name="discover_ssh_server">SSH সার্ভার খুঁজুন</string>
+    <string name="ssh_discovery_requirements_text">পিকার-এ দেখানোর জন্য সার্ভারকে mDNS/DNS-SD এর মাধ্যমে SSH সার্ভিস ঘোষণা করতে হবে।\n\nLinux-এ _ssh._tcp ঘোষণা করতে Avahi ইনস্টল ও কনফিগার করুন। অন্য সিস্টেমে Bonjour-সামঞ্জস্যপূর্ণ সমতুল্য সার্ভিস ডিসকভারি সফটওয়্যার ব্যবহার করুন।</string>
+    <string name="choose_a_device">একটি ডিভাইস নির্বাচন করুন</string>
+    <string name="looking_for_devices">ডিভাইস খোঁজা হচ্ছে…</string>
+    <string name="no_devices_found">কোনো ডিভাইস পাওয়া যায়নি।</string>
+    <string name="bound_format">%1$s-এর সাথে সংযুক্ত</string>
+    <string name="service_options">সার্ভিস বিকল্প</string>
+    <string name="service_options_text">আপনি সার্ভিস তথ্য রিফ্রেশ করতে বা সার্ভিস থেকে আনবাইন্ড করতে পারেন।</string>
+    <string name="unbind">আনবাইন্ড</string>
+    <string name="service_updated">সার্ভিস আপডেট হয়েছে</string>
+    <string name="no_change_detected">কোনো পরিবর্তন শনাক্ত হয়নি</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">রিমোট</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">কমান্ড মুছে ফেলা হয়েছে</string>
     <string name="repeat_command_while_pressed">বোতাম চেপে ধরলে কমান্ড পুনরাবৃত্তি করুন</string>
     <string name="long_press_command">দীর্ঘ-চাপ কমান্ড</string>
+    <string name="tap_long_press_tab">ট্যাপ / দীর্ঘ-চাপ</string>
+    <string name="press_release_tab">চাপ / ছাড়ুন</string>
+    <string name="press_release_mode_description">এই কমান্ডগুলো ব্যবহার করে বোতাম চাপার সময় একটি কাজ এবং ছাড়ার সময় আরেকটি কাজ চালান।</string>
+    <string name="press_command">চাপার কমান্ড</string>
+    <string name="release_command">ছাড়ার কমান্ড</string>
+    <string name="configure_physical_keys">ফিজিক্যাল কী কনফিগার করুন</string>
+    <string name="physical_key_bindings_description">এই বাইন্ডিংগুলো শুধু রিমোট ট্যাবে সক্রিয় থাকে।</string>
+    <string name="bind_physical_key">ফিজিক্যাল কী বাইন্ড করুন</string>
+    <string name="press_physical_key_now">এখন একটি ফিজিক্যাল কী চাপুন…</string>
+    <string name="tap_bound_key_to_remove">সরাতে একটি বাইন্ড করা কী-তে ট্যাপ করুন।</string>
+    <string name="rebind_physical_key_title">ফিজিক্যাল কী পুনরায় বাইন্ড করবেন?</string>
+    <string name="rebind_physical_key_message">এই কী ইতিমধ্যে %1$s-এর সাথে বাইন্ড করা আছে। এর বদলে %2$s-এ পুনরায় বাইন্ড করবেন?</string>
+    <string name="rebind">পুনরায় বাইন্ড</string>
+    <string name="command_is_not_a_tap_command">কমান্ডটি ট্যাপ কমান্ড নয়।</string>
     <string name="key_title_format">কী: %s</string>
     <string name="fullscreen">পূর্ণস্ক্রিন</string>
     <string name="exit_fullscreen">পূর্ণস্ক্রিন থেকে বের হন</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">পটভূমিতে কমান্ড চালান</string>
     <string name="shortcut_label">শর্টকাট লেবেল</string>
     <string name="connecting">সংযোগ হচ্ছে…</string>
+    <string name="connected">সংযুক্ত</string>
+    <string name="disconnected">সংযোগ বিচ্ছিন্ন</string>
     <string name="executing_command">কমান্ড কার্যকর হচ্ছে…</string>
     <string name="executing_on">%s-এ কার্যকর হচ্ছে</string>
     <string name="sharing_to">%s-এ শেয়ার হচ্ছে</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ভলিউম পড়তে ত্রুটি। অনুগ্রহ করে pactl ইনস্টল করুন।</string>
     <string name="volume_format">ভলিউম: %s</string>
     <string name="volume_muted_format">ভলিউম: %s (নিঃশব্দ)</string>
+    <string name="allow_local_network_access">লোকাল নেটওয়ার্কে প্রবেশাধিকার দিন</string>
+    <string name="local_network_access_permission_explanation">এই হোস্টটি আপনার লোকাল নেটওয়ার্কে আছে। Android এখন একটি অনুমতি প্রম্পট দেখাবে, যেখানে জিজ্ঞেস করা হবে এই অ্যাপটি লোকাল ডিভাইসে সংযোগ করতে পারবে কি না।\n\nচালিয়ে যেতে \"Allow\" ট্যাপ করুন।</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">পেছনে</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">কঠোর হোস্ট কী যাচাই</string>
     <string name="allow_password_prompting">পাসওয়ার্ড জিজ্ঞেস করার অনুমতি দিন</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH কী</string>
     <string name="ssh_key">SSH কী</string>
     <string name="add_ssh_key">SSH কী যোগ করুন</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">কাস্টম (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">নোটিফিকেশন দেখান</string>
+    <string name="reuse_shell_channel">শেল চ্যানেল পুনঃব্যবহার করুন</string>
+    <string name="reuse_shell_channel_subtitle">পারফরম্যান্স উন্নত করে</string>
     <string name="keep_screen_on">স্ক্রিন চালু রাখুন</string>
+    <string name="show_when_locked">লক স্ক্রিনের উপর দেখান</string>
     <string name="security">নিরাপত্তা</string>
+    <string name="require_device_authentication">ডিভাইস প্রমাণীকরণ বাধ্যতামূলক করুন</string>
+    <string name="require_device_authentication_subtitle">অ্যাপ খোলা হলে বা অ্যাপে ফিরে এলে প্রমাণীকরণ চাইবে</string>
+    <string name="open_settings">সেটিংস খুলুন</string>
+    <string name="authentication_method">প্রমাণীকরণ পদ্ধতি</string>
+    <string name="authentication_method_biometric_preferred">বায়োমেট্রিক অগ্রাধিকার</string>
+    <string name="authentication_method_biometric_only">শুধুমাত্র বায়োমেট্রিক</string>
+    <string name="authentication_method_biometric_class3_only">শুধুমাত্র বায়োমেট্রিক ক্লাস ৩ (শক্তিশালী)</string>
+    <string name="authentication_method_device_credential_only">শুধুমাত্র পিন/প্যাটার্ন/পাসওয়ার্ড</string>
+    <string name="lock_after">এর পর লক করুন</string>
+    <string name="lock_after_explanation">আবার প্রমাণীকরণ প্রয়োজন হওয়ার আগে অ্যাপ কতক্ষণ ব্যাকগ্রাউন্ডে থাকতে পারবে।</string>
+    <string name="immediately">সাথে সাথে</string>
+    <string name="never">কখনও না</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d সেকেন্ড</item>
+        <item quantity="other">%d সেকেন্ড</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d মিনিট</item>
+        <item quantity="other">%d মিনিট</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ঘণ্টা</item>
+        <item quantity="other">%d ঘণ্টা</item>
+    </plurals>
     <string name="ssh_keys_subtitle">প্রমাণীকরণের জন্য SSH কী পরিচালনা করুন</string>
     <string name="known_hosts">পরিচিত হোস্টসমূহ</string>
     <string name="known_hosts_subtitle">বিশ্বস্ত হোস্ট কী ও সার্টিফিকেট পরিচালনা করুন</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH সার্টিফিকেট আমদানির জন্য QR কোড স্ক্যান করুন</string>
     <string name="qr_code_content_description">QR কোড</string>
     <string name="import_settings_title">সেটিংস আমদানি</string>
-    <string name="import_settings_text">বিদ্যমান হোস্টের সাথে দ্বন্দ্ব হলে, আপনি কি আপডেট করতে চান নাকি ডুপ্লিকেট করতে চান?\n\nআপনি Replace-ও বেছে নিতে পারেন, যা সব বিদ্যমান হোস্ট মুছে দেবে।</string>
+    <string name="import_settings_merge_explanation">মার্জ করলে যেসব হোস্টের অভ্যন্তরীণ ID মিলে যায় সেগুলো আপডেট হবে। অন্য সব আমদানিকৃত হোস্ট নতুন হোস্ট হিসেবে যোগ হবে।</string>
+    <string name="import_settings_no_hosts_text">এই আমদানিতে কোনো হোস্ট নেই। শুধু সেটিংস এবং অন্যান্য নন-হোস্ট ডেটা আমদানি হবে।</string>
+    <string name="import_settings_no_conflicts_text">এই হোস্টগুলোর কোনোটি আপনার বর্তমান হোস্টের সাথে মেলে না।</string>
+    <string name="import_settings_replace_text">আমদানির আগে সব বর্তমান হোস্ট মুছে ফেলতে আপনি Replace বেছে নিতে পারেন।</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">এই আমদানিতে %d টি হোস্ট আছে।</item>
+        <item quantity="other">এই আমদানিতে %d টি হোস্ট আছে।</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">এই হোস্টগুলোর মধ্যে %d টি আপনার আগে থেকেই আছে।</item>
+        <item quantity="other">এই হোস্টগুলোর মধ্যে %d টি আপনার আগে থেকেই আছে।</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">সফলভাবে %d টি হোস্ট আমদানি করা হয়েছে।</item>
         <item quantity="other">সফলভাবে %d টি হোস্ট আমদানি করা হয়েছে।</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote সম্পর্কে</string>
     <string name="app_version">অ্যাপ সংস্করণ</string>
     <string name="author">লেখক</string>
-    <string name="author_name">স্টেফান সান্ডিন দ্বারা নির্মিত</string>
+    <string name="author_name">স্টেফান সান্ডিন দ্বারা নির্মিত</string> <!-- only translate my name if it makes sense -->
     <string name="donate">অনুদান</string>
     <string name="support_developer">ডেভেলপারকে সহায়তা করুন</string>
     <string name="license">লাইসেন্স</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">শর্টকাট অ্যাকশন আর সমর্থিত নয়।</string>
     <string name="shortcut_save_changes_before_using">শর্টকাট ব্যবহারের আগে অনুগ্রহ করে রিমোট কন্ট্রোলের পরিবর্তনগুলো সংরক্ষণ করুন।</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">অ্যাপ লক করা আছে</string>
+    <string name="unlock">আনলক করুন</string>
+    <string name="authentication_not_configured">এই ডিভাইসে বায়োমেট্রিক প্রমাণীকরণ উপলভ্য নয়</string>
+    <string name="authentication_mode_unavailable">প্রমাণীকরণ মোড %s আপনার ডিভাইসে উপলব্ধ নেই।</string>
+    <string name="authentication_request_title">SSH Remote আনলক করুন</string>
+    <string name="biometric_error_none_enrolled">অথেনটিকেটর নিবন্ধিত নেই</string>
+    <string name="biometric_error_no_hardware">অথেনটিকেটর হার্ডওয়্যার নেই</string>
+
     <!-- Share -->
     <string name="sharing">শেয়ারিং</string>
     <string name="share_target_enabled">শেয়ার টার্গেট সক্রিয় করুন</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">keyboard type কমান্ড ব্যবহার করুন</string>
     <string name="custom_share_command">কাস্টম শেয়ার কমান্ড</string>
     <string name="share_command_placeholder">%s শেয়ার করা টেক্সট দিয়ে প্রতিস্থাপিত হবে</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">শিরোনাম নির্বাচন করুন</string>
+    <string name="select_paragraph">অনুচ্ছেদ নির্বাচন করুন</string>
+    <string name="select_block">ব্লক নির্বাচন করুন</string>
+    <string name="select_quote">উদ্ধৃতি নির্বাচন করুন</string>
+    <string name="select_list">তালিকা নির্বাচন করুন</string>
+    <string name="select_list_item">তালিকার আইটেম নির্বাচন করুন</string>
+    <string name="select_table_cell">টেবিল সেল নির্বাচন করুন</string>
+    <string name="select_table_row">টেবিল সারি নির্বাচন করুন</string>
+    <string name="select_full_table">সম্পূর্ণ টেবিল নির্বাচন করুন</string>
 
 </resources>

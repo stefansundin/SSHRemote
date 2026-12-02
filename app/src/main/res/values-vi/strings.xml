@@ -8,7 +8,9 @@
     <string name="close">Đóng</string>
     <string name="error">Lỗi</string>
     <string name="error_format">Lỗi: %s</string>
+    <string name="error_code_format">Mã lỗi: %d</string>
     <string name="copy">Sao chép</string>
+    <string name="copied">Đã sao chép</string>
     <string name="share">Chia sẻ</string>
     <string name="edit">Chỉnh sửa</string>
     <string name="delete">Xóa</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Tên (không bắt buộc)</string>
     <string name="loading">Đang tải…</string>
     <string name="update">Cập nhật</string>
+    <string name="merge">Hợp nhất</string>
     <string name="duplicate">Nhân bản</string>
     <string name="replace">Thay thế</string>
+    <string name="cont">Tiếp tục</string>
     <string name="permission_denied">Quyền bị từ chối</string>
     <string name="reset">Đặt lại</string>
     <string name="reset_to_default">Đặt lại về mặc định</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Không tìm thấy kết quả</string>
     <string name="search_match_position">Kết quả %1$d trên %2$d</string>
     <string name="search_next_match">Kết quả tiếp theo</string>
+    <string name="retry">Thử lại</string>
+    <string name="check_for_updates">Kiểm tra cập nhật</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Máy chủ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Nhập mật khẩu mới hoặc để trống để xóa</string>
     <string name="optional_password_prompt">Không bắt buộc, nếu không cung cấp thì sẽ được hỏi khi cần</string>
     <string name="optional">Không bắt buộc</string>
-    <string name="re_enter">Nhập lại</string>
+    <string name="re_enter">Nhập lại</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Thay đổi hoặc xóa</string>
     <string name="unsaved_changes_title">Thay đổi chưa lưu</string>
     <string name="unsaved_changes_text">Bạn có muốn lưu máy chủ trước khi rời đi không?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Chọn một máy chủ</string>
     <string name="no_hosts_found">Không tìm thấy máy chủ nào</string>
+    <string name="discover_local_ssh_server">Tìm máy chủ SSH cục bộ</string>
+    <string name="discover_ssh_server">Tìm máy chủ SSH</string>
+    <string name="ssh_discovery_requirements_text">Máy chủ phải quảng bá dịch vụ SSH qua mDNS/DNS-SD để xuất hiện trong bộ chọn.\n\nTrên Linux, hãy cài đặt và cấu hình Avahi để _ssh._tcp được công bố. Trên các hệ thống khác, hãy dùng phần mềm khám phá dịch vụ tương đương tương thích Bonjour.</string>
+    <string name="choose_a_device">Chọn một thiết bị</string>
+    <string name="looking_for_devices">Đang tìm thiết bị…</string>
+    <string name="no_devices_found">Không tìm thấy thiết bị nào.</string>
+    <string name="bound_format">Đã liên kết với %1$s</string>
+    <string name="service_options">Tùy chọn dịch vụ</string>
+    <string name="service_options_text">Bạn có thể làm mới thông tin dịch vụ hoặc bỏ liên kết khỏi dịch vụ.</string>
+    <string name="unbind">Bỏ liên kết</string>
+    <string name="service_updated">Đã cập nhật dịch vụ</string>
+    <string name="no_change_detected">Không phát hiện thay đổi</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Điều khiển</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Đã xóa lệnh</string>
     <string name="repeat_command_while_pressed">Lặp lại lệnh khi nút được nhấn giữ</string>
     <string name="long_press_command">Lệnh nhấn giữ</string>
+    <string name="tap_long_press_tab">Chạm / nhấn giữ</string>
+    <string name="press_release_tab">Nhấn / thả</string>
+    <string name="press_release_mode_description">Dùng các lệnh này để chạy một hành động khi nút được nhấn xuống và một hành động khác khi thả ra.</string>
+    <string name="press_command">Lệnh khi nhấn</string>
+    <string name="release_command">Lệnh khi thả</string>
+    <string name="configure_physical_keys">Cấu hình phím vật lý</string>
+    <string name="physical_key_bindings_description">Các liên kết này chỉ hoạt động trong tab Điều khiển.</string>
+    <string name="bind_physical_key">Liên kết phím vật lý</string>
+    <string name="press_physical_key_now">Hãy nhấn một phím vật lý ngay bây giờ…</string>
+    <string name="tap_bound_key_to_remove">Nhấn vào một phím đã liên kết để gỡ bỏ.</string>
+    <string name="rebind_physical_key_title">Liên kết lại phím vật lý?</string>
+    <string name="rebind_physical_key_message">Phím này đã được liên kết với %1$s. Liên kết lại sang %2$s thay thế chứ?</string>
+    <string name="rebind">Liên kết lại</string>
+    <string name="command_is_not_a_tap_command">Lệnh không phải là lệnh chạm.</string>
     <string name="key_title_format">Phím: %s</string>
     <string name="fullscreen">Toàn màn hình</string>
     <string name="exit_fullscreen">Thoát toàn màn hình</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Chạy lệnh trong nền</string>
     <string name="shortcut_label">Nhãn lối tắt</string>
     <string name="connecting">Đang kết nối…</string>
+    <string name="connected">Đã kết nối</string>
+    <string name="disconnected">Đã ngắt kết nối</string>
     <string name="executing_command">Đang thực thi lệnh…</string>
     <string name="executing_on">Đang thực thi trên %s</string>
     <string name="sharing_to">Đang chia sẻ tới %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Lỗi đọc âm lượng. Vui lòng cài đặt pactl.</string>
     <string name="volume_format">Âm lượng: %s</string>
     <string name="volume_muted_format">Âm lượng: %s (đã tắt tiếng)</string>
+    <string name="allow_local_network_access">Cho phép truy cập mạng cục bộ</string>
+    <string name="local_network_access_permission_explanation">Máy chủ này nằm trong mạng cục bộ của bạn. Android sẽ hiển thị hộp thoại xin quyền cho phép ứng dụng này kết nối tới các thiết bị cục bộ.\n\nNhấn "Cho phép" để tiếp tục.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Quay lại</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Kiểm tra nghiêm ngặt khóa máy chủ</string>
     <string name="allow_password_prompting">Cho phép hỏi mật khẩu</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Khóa SSH</string>
     <string name="ssh_key">Khóa SSH</string>
     <string name="add_ssh_key">Thêm khóa SSH</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">Tùy chỉnh (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Hiển thị thông báo</string>
+    <string name="reuse_shell_channel">Tái sử dụng kênh shell</string>
+    <string name="reuse_shell_channel_subtitle">Cải thiện hiệu năng</string>
     <string name="keep_screen_on">Giữ màn hình luôn bật</string>
+    <string name="show_when_locked">Hiển thị đè lên màn hình khóa</string>
     <string name="security">Bảo mật</string>
+    <string name="require_device_authentication">Yêu cầu xác thực sinh trắc học</string>
+    <string name="require_device_authentication_subtitle">Yêu cầu sinh trắc học mỗi khi mở hoặc quay lại ứng dụng</string>
+    <string name="open_settings">Mở cài đặt</string>
+    <string name="authentication_method">Phương thức xác thực</string>
+    <string name="authentication_method_biometric_preferred">Ưu tiên sinh trắc học</string>
+    <string name="authentication_method_biometric_only">Chỉ sinh trắc học</string>
+    <string name="authentication_method_biometric_class3_only">Chỉ sinh trắc học loại 3 (mạnh)</string>
+    <string name="authentication_method_device_credential_only">Chỉ PIN/hình mở khóa/mật khẩu</string>
+    <string name="lock_after">Khóa sau</string>
+    <string name="lock_after_explanation">Thời gian ứng dụng có thể chạy nền trước khi yêu cầu xác thực lại.</string>
+    <string name="immediately">Ngay lập tức</string>
+    <string name="never">Không bao giờ</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Quản lý khóa SSH để xác thực</string>
     <string name="known_hosts">Máy chủ đã biết</string>
     <string name="known_hosts_subtitle">Quản lý khóa và chứng chỉ máy chủ đáng tin cậy</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">Quét mã QR để nhập chứng chỉ SSH</string>
     <string name="qr_code_content_description">Mã QR</string>
     <string name="import_settings_title">Nhập cài đặt</string>
-    <string name="import_settings_text">Trong trường hợp trùng với máy chủ hiện có, bạn muốn cập nhật hay nhân bản?\n\nBạn cũng có thể chọn Thay thế, thao tác này sẽ xóa tất cả máy chủ hiện có.</string>
+    <string name="import_settings_merge_explanation">Hợp nhất sẽ cập nhật các máy chủ trùng theo ID nội bộ. Tất cả máy chủ đã nhập khác sẽ được thêm như máy chủ mới.</string>
+    <string name="import_settings_no_hosts_text">Bản nhập này không chứa máy chủ nào. Chỉ cài đặt và dữ liệu khác không phải máy chủ sẽ được nhập.</string>
+    <string name="import_settings_no_conflicts_text">Không có máy chủ nào trong số này trùng với máy chủ hiện có của bạn.</string>
+    <string name="import_settings_replace_text">Bạn có thể chọn Thay thế để xóa toàn bộ máy chủ hiện có trước khi nhập.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">Bản nhập này chứa %d máy chủ.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">Bạn đã có %d máy chủ trong số này.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">Đã nhập thành công %d máy chủ.</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">Giới thiệu về SSH Remote</string>
     <string name="app_version">Phiên bản ứng dụng</string>
     <string name="author">Tác giả</string>
-    <string name="author_name">Được phát triển bởi Stefan Sundin</string>
+    <string name="author_name">Được phát triển bởi Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Quyên góp</string>
     <string name="support_developer">Ủng hộ nhà phát triển</string>
     <string name="license">Giấy phép</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">Hành động lối tắt không còn được hỗ trợ nữa.</string>
     <string name="shortcut_save_changes_before_using">Vui lòng lưu các thay đổi điều khiển từ xa trước khi dùng lối tắt.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Ứng dụng đã bị khóa</string>
+    <string name="unlock">Mở khóa</string>
+    <string name="authentication_not_configured">Không có phương thức xác thực thiết bị nào được hỗ trợ. Hãy thử thiết lập mã PIN trong cài đặt thiết bị.</string>
+    <string name="authentication_mode_unavailable">Chế độ xác thực %s không khả dụng trên thiết bị của bạn.</string>
+    <string name="authentication_request_title">Mở khóa SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Trình xác thực chưa được đăng ký</string>
+    <string name="biometric_error_no_hardware">Không có phần cứng trình xác thực</string>
+
     <!-- Share -->
     <string name="sharing">Chia sẻ</string>
     <string name="share_target_enabled">Bật đích chia sẻ</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">Dùng lệnh nhập văn bản từ bàn phím</string>
     <string name="custom_share_command">Lệnh chia sẻ tùy chỉnh</string>
     <string name="share_command_placeholder">%s sẽ được thay thế bằng văn bản được chia sẻ</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Chọn tiêu đề</string>
+    <string name="select_paragraph">Chọn đoạn văn</string>
+    <string name="select_block">Chọn khối</string>
+    <string name="select_quote">Chọn trích dẫn</string>
+    <string name="select_list">Chọn danh sách</string>
+    <string name="select_list_item">Chọn mục danh sách</string>
+    <string name="select_table_cell">Chọn ô trong bảng</string>
+    <string name="select_table_row">Chọn hàng trong bảng</string>
+    <string name="select_full_table">Chọn toàn bộ bảng</string>
 
 </resources>

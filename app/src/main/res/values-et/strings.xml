@@ -8,7 +8,9 @@
     <string name="close">Sulge</string>
     <string name="error">Viga</string>
     <string name="error_format">Viga: %s</string>
+    <string name="error_code_format">Veakood: %d</string>
     <string name="copy">Kopeeri</string>
+    <string name="copied">Kopeeritud</string>
     <string name="share">Jaga</string>
     <string name="edit">Muuda</string>
     <string name="delete">Kustuta</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nimi (valikuline)</string>
     <string name="loading">Laadimine…</string>
     <string name="update">Uuenda</string>
+    <string name="merge">Ühenda</string>
     <string name="duplicate">Dubleeri</string>
     <string name="replace">Asenda</string>
+    <string name="cont">Jätka</string>
     <string name="permission_denied">Luba keelatud</string>
     <string name="reset">Lähtesta</string>
     <string name="reset_to_default">Lähtesta vaikimisi väärtusele</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Vasteid ei leitud</string>
     <string name="search_match_position">Vaste %1$d / %2$d</string>
     <string name="search_next_match">Järgmine vaste</string>
+    <string name="retry">Proovi uuesti</string>
+    <string name="check_for_updates">Otsi uuendusi</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hostid</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Sisesta uus parool või jäta tühjaks, et see eemaldada</string>
     <string name="optional_password_prompt">Valikuline, kui seda ei sisestata, küsitakse seda hiljem</string>
     <string name="optional">Valikuline</string>
-    <string name="re_enter">Sisesta uuesti</string>
+    <string name="re_enter">Sisesta uuesti</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Muuda või tühjenda</string>
     <string name="unsaved_changes_title">Salvestamata muudatused</string>
     <string name="unsaved_changes_text">Kas soovid hosti enne lahkumist salvestada?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s – %2$s</string>
     <string name="select_host">Vali host</string>
     <string name="no_hosts_found">Hoste ei leitud</string>
+    <string name="discover_local_ssh_server">Otsi kohalikku SSH-serverit</string>
+    <string name="discover_ssh_server">Otsi SSH-serverit</string>
+    <string name="ssh_discovery_requirements_text">Server peab end mDNS/DNS-SD kaudu SSH-teenusena välja kuulutama, et see valijas kuvataks.\n\nLinuxis paigalda ja seadista Avahi nii, et _ssh._tcp oleks välja kuulutatud. Teistes süsteemides kasuta samaväärset Bonjouriga ühilduvat teenuseleidmise tarkvara.</string>
+    <string name="choose_a_device">Vali seade</string>
+    <string name="looking_for_devices">Seadmete otsimine…</string>
+    <string name="no_devices_found">Seadmeid ei leitud.</string>
+    <string name="bound_format">Seotud teenusega %1$s</string>
+    <string name="service_options">Teenuse valikud</string>
+    <string name="service_options_text">Saad teenuse teavet värskendada või teenusest lahti siduda.</string>
+    <string name="unbind">Eemalda sidumine</string>
+    <string name="service_updated">Teenus uuendatud</string>
+    <string name="no_change_detected">Muudatusi ei tuvastatud</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Pult</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Käsk kustutatud</string>
     <string name="repeat_command_while_pressed">Korda käsku, kuni nuppu all hoitakse</string>
     <string name="long_press_command">Pika vajutuse käsk</string>
+    <string name="tap_long_press_tab">Puudutus / pikk vajutus</string>
+    <string name="press_release_tab">Vajutus / vabastus</string>
+    <string name="press_release_mode_description">Kasuta neid käske, et käivitada üks tegevus nupu alla vajutamisel ja teine vabastamisel.</string>
+    <string name="press_command">Vajutuse käsk</string>
+    <string name="release_command">Vabastuse käsk</string>
+    <string name="configure_physical_keys">Seadista füüsilised klahvid</string>
+    <string name="physical_key_bindings_description">Need seosed on aktiivsed ainult vahekaardil Pult.</string>
+    <string name="bind_physical_key">Seo füüsiline klahv</string>
+    <string name="press_physical_key_now">Vajuta nüüd füüsilist klahvi…</string>
+    <string name="tap_bound_key_to_remove">Eemaldamiseks puuduta seotud klahvi.</string>
+    <string name="rebind_physical_key_title">Seo füüsiline klahv ümber?</string>
+    <string name="rebind_physical_key_message">See klahv on juba seotud käsuga %1$s. Kas siduda see hoopis käsuga %2$s?</string>
+    <string name="rebind">Seo ümber</string>
+    <string name="command_is_not_a_tap_command">Käsk ei ole puudutuskäsk.</string>
     <string name="key_title_format">Klahv: %s</string>
     <string name="fullscreen">Täisekraan</string>
     <string name="exit_fullscreen">Välju täisekraanist</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Käivita käsk taustal</string>
     <string name="shortcut_label">Otsetee silt</string>
     <string name="connecting">Ühendamine…</string>
+    <string name="connected">Ühendatud</string>
+    <string name="disconnected">Ühendus katkestatud</string>
     <string name="executing_command">Käsu käivitamine…</string>
     <string name="executing_on">Käivitamine hostis %s</string>
     <string name="sharing_to">Jagamine sihtkohta %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Viga helitugevuse lugemisel. Palun paigalda pactl.</string>
     <string name="volume_format">Helitugevus: %s</string>
     <string name="volume_muted_format">Helitugevus: %s (vaigistatud)</string>
+    <string name="allow_local_network_access">Luba juurdepääs kohalikule võrgule</string>
+    <string name="local_network_access_permission_explanation">See host asub sinu kohalikus võrgus. Android kuvab nüüd loataotluse, küsides, kas sellel rakendusel tohib olla ühendus kohalike seadmetega.\n\nJätkamiseks puuduta \"Luba\".</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Tagasi</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Range hostivõtme kontroll</string>
     <string name="allow_password_prompting">Luba parooli küsimine</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH võtmed</string>
     <string name="ssh_key">SSH võti</string>
     <string name="add_ssh_key">Lisa SSH võti</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Kohandatud (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Näita teavitust</string>
+    <string name="reuse_shell_channel">Kasuta shelli kanalit uuesti</string>
+    <string name="reuse_shell_channel_subtitle">Parandab jõudlust</string>
     <string name="keep_screen_on">Hoia ekraan sees</string>
+    <string name="show_when_locked">Näita lukustuskuva peal</string>
     <string name="security">Turvalisus</string>
+    <string name="require_device_authentication">Nõua biomeetrilist autentimist</string>
+    <string name="require_device_authentication_subtitle">Nõua biomeetriat iga kord, kui rakendus avatakse või sellesse naasetakse</string>
+    <string name="open_settings">Ava seaded</string>
+    <string name="authentication_method">Autentimismeetod</string>
+    <string name="authentication_method_biometric_preferred">Eelistatud biomeetria</string>
+    <string name="authentication_method_biometric_only">Ainult biomeetria</string>
+    <string name="authentication_method_biometric_class3_only">Ainult 3. klassi (tugev) biomeetria</string>
+    <string name="authentication_method_device_credential_only">Ainult PIN/muster/parool</string>
+    <string name="lock_after">Lukusta pärast</string>
+    <string name="lock_after_explanation">Kui kaua võib rakendus olla taustal, enne kui autentimine on uuesti nõutav.</string>
+    <string name="immediately">Kohe</string>
+    <string name="never">Mitte kunagi</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekundit</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutit</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d tund</item>
+        <item quantity="other">%d tundi</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Halda autentimiseks SSH võtmeid</string>
     <string name="known_hosts">Tuntud hostid</string>
     <string name="known_hosts_subtitle">Halda usaldatud hostivõtmeid ja sertifikaate</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skanni QR-kood SSH sertifikaadi importimiseks</string>
     <string name="qr_code_content_description">QR-kood</string>
     <string name="import_settings_title">Impordi seaded</string>
-    <string name="import_settings_text">Kui olemasolevate hostidega tekib konflikt, kas soovid need uuendada või dubleerida?\n\nVõid valida ka Asenda, mis kustutab kõik olemasolevad hostid.</string>
+    <string name="import_settings_merge_explanation">Ühendamisel uuendatakse hoste, mis kattuvad sisemise ID alusel. Kõik teised imporditud hostid lisatakse uutena.</string>
+    <string name="import_settings_no_hosts_text">See import ei sisalda hoste. Imporditakse ainult seaded ja muud andmed, mis ei ole hostidega seotud.</string>
+    <string name="import_settings_no_conflicts_text">Ükski neist hostidest ei kattu sinu olemasolevate hostidega.</string>
+    <string name="import_settings_replace_text">Enne importi saad valida Asenda, et kõik olemasolevad hostid kustutada.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">See import sisaldab %d hosti.</item>
+        <item quantity="other">See import sisaldab %d hosti.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Sul on juba %d neist hostidest.</item>
+        <item quantity="other">Sul on juba %d neist hostidest.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d host imporditi edukalt.</item>
         <item quantity="other">%d hosti imporditi edukalt.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote teave</string>
     <string name="app_version">Rakenduse versioon</string>
     <string name="author">Autor</string>
-    <string name="author_name">Arendanud Stefan Sundin</string>
+    <string name="author_name">Arendanud Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Anneta</string>
     <string name="support_developer">Toeta arendajat</string>
     <string name="license">Litsents</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Otsetee toimingut enam ei toetata.</string>
     <string name="shortcut_save_changes_before_using">Palun salvesta oma puldi muudatused enne otseteede kasutamist.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Rakendus on lukus</string>
+    <string name="unlock">Ava lukustus</string>
+    <string name="authentication_not_configured">Biomeetriline autentimine pole selles seadmes saadaval</string>
+    <string name="authentication_mode_unavailable">Autentimisrežiim %s pole su seadmes saadaval.</string>
+    <string name="authentication_request_title">Ava SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentija pole registreeritud</string>
+    <string name="biometric_error_no_hardware">Autentija riistvara puudub</string>
+
     <!-- Share -->
     <string name="sharing">Jagamine</string>
     <string name="share_target_enabled">Luba jagamissihtmärk</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Kasuta klaviatuuri teksti sisestamise käsku</string>
     <string name="custom_share_command">Kohandatud jagamiskäsk</string>
     <string name="share_command_placeholder">%s asendatakse jagatud tekstiga</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Vali pealkiri</string>
+    <string name="select_paragraph">Vali lõik</string>
+    <string name="select_block">Vali plokk</string>
+    <string name="select_quote">Vali tsitaat</string>
+    <string name="select_list">Vali loend</string>
+    <string name="select_list_item">Vali loendi element</string>
+    <string name="select_table_cell">Vali tabeli lahter</string>
+    <string name="select_table_row">Vali tabeli rida</string>
+    <string name="select_full_table">Vali terve tabel</string>
 
 </resources>

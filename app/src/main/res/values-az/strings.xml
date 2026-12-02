@@ -8,7 +8,9 @@
     <string name="close">Bağla</string>
     <string name="error">Xəta</string>
     <string name="error_format">Xəta: %s</string>
+    <string name="error_code_format">Xəta kodu: %d</string>
     <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
     <string name="share">Paylaş</string>
     <string name="edit">Redaktə et</string>
     <string name="delete">Sil</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Ad (istəyə görə)</string>
     <string name="loading">Yüklənir…</string>
     <string name="update">Yenilə</string>
+    <string name="merge">Birləşdir</string>
     <string name="duplicate">Dublikat et</string>
     <string name="replace">Əvəz et</string>
+    <string name="cont">Davam et</string>
     <string name="permission_denied">İcazə rədd edildi</string>
     <string name="reset">Sıfırla</string>
     <string name="reset_to_default">Standarta sıfırla</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Uyğunluq tapılmadı</string>
     <string name="search_match_position">Uyğunluq %1$d / %2$d</string>
     <string name="search_next_match">Növbəti uyğunluq</string>
+    <string name="retry">Yenidən cəhd et</string>
+    <string name="check_for_updates">Yeniləmələri yoxla</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hostlar</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Yeni parol daxil edin və ya təmizləmək üçün boş buraxın</string>
     <string name="optional_password_prompt">İstəyə görə, verilməzsə soruşulacaq</string>
     <string name="optional">İstəyə görə</string>
-    <string name="re_enter">Yenidən daxil et</string>
+    <string name="re_enter">Yenidən daxil et</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Dəyiş və ya Təmizlə</string>
     <string name="unsaved_changes_title">Yadda saxlanmamış dəyişikliklər</string>
     <string name="unsaved_changes_text">Çıxmadan əvvəl hostu yadda saxlamaq istəyirsiniz?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Host seçin</string>
     <string name="no_hosts_found">Host tapılmadı</string>
+    <string name="discover_local_ssh_server">Yerli SSH serverini tap</string>
+    <string name="discover_ssh_server">SSH serverini tap</string>
+    <string name="ssh_discovery_requirements_text">Server seçicidə görünməsi üçün mDNS/DNS-SD vasitəsilə SSH xidməti elan etməlidir.\n\nLinux-da _ssh._tcp elanını aktiv etmək üçün Avahi-ni quraşdırıb konfiqurasiya edin. Digər sistemlərdə Bonjour uyğun xidmət aşkarlama proqramından istifadə edin.</string>
+    <string name="choose_a_device">Cihaz seçin</string>
+    <string name="looking_for_devices">Cihazlar axtarılır…</string>
+    <string name="no_devices_found">Cihaz tapılmadı.</string>
+    <string name="bound_format">%1$s ilə bağlanıb</string>
+    <string name="service_options">Xidmət seçimləri</string>
+    <string name="service_options_text">Xidmət məlumatını yeniləyə və ya xidmətdən ayıra bilərsiniz.</string>
+    <string name="unbind">Ayır</string>
+    <string name="service_updated">Xidmət yeniləndi</string>
+    <string name="no_change_detected">Dəyişiklik aşkarlanmadı</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Pult</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Əmr silindi</string>
     <string name="repeat_command_while_pressed">Düymə basılı saxlanarkən əmri təkrarla</string>
     <string name="long_press_command">Uzun basma əmri</string>
+    <string name="tap_long_press_tab">Toxun / uzun bas</string>
+    <string name="press_release_tab">Bas / burax</string>
+    <string name="press_release_mode_description">Bu əmrlərdən düymə basıldıqda bir əməliyyatı, buraxıldıqda isə başqa əməliyyatı işə salmaq üçün istifadə edin.</string>
+    <string name="press_command">Basma əmri</string>
+    <string name="release_command">Buraxma əmri</string>
+    <string name="configure_physical_keys">Fiziki düymələri konfiqurasiya et</string>
+    <string name="physical_key_bindings_description">Bu bağlamalar yalnız Pult bölməsində aktivdir.</string>
+    <string name="bind_physical_key">Fiziki düyməni bağla</string>
+    <string name="press_physical_key_now">İndi fiziki düyməyə basın…</string>
+    <string name="tap_bound_key_to_remove">Silmək üçün bağlanmış düyməyə toxunun.</string>
+    <string name="rebind_physical_key_title">Fiziki düymə yenidən bağlansın?</string>
+    <string name="rebind_physical_key_message">Bu düymə artıq %1$s üçün bağlanıb. Onu bunun əvəzinə %2$s üçün yenidən bağlamaq istəyirsiniz?</string>
+    <string name="rebind">Yenidən bağla</string>
+    <string name="command_is_not_a_tap_command">Əmr toxunma əmri deyil.</string>
     <string name="key_title_format">Düymə: %s</string>
     <string name="fullscreen">Tam ekran</string>
     <string name="exit_fullscreen">Tam ekrandan çıx</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Əmri fonda işlət</string>
     <string name="shortcut_label">Qısayol etiketi</string>
     <string name="connecting">Qoşulur…</string>
+    <string name="connected">Qoşuldu</string>
+    <string name="disconnected">Bağlantı kəsildi</string>
     <string name="executing_command">Əmr icra olunur…</string>
     <string name="executing_on">%s üzərində icra olunur</string>
     <string name="sharing_to">%s ilə paylaşılır</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Səs oxunarkən xəta baş verdi. Zəhmət olmasa pactl quraşdırın.</string>
     <string name="volume_format">Səs: %s</string>
     <string name="volume_muted_format">Səs: %s (səssiz)</string>
+    <string name="allow_local_network_access">Yerli şəbəkəyə girişə icazə ver</string>
+    <string name="local_network_access_permission_explanation">Bu host yerli şəbəkənizdədir. Android indi bu tətbiqin yerli cihazlara qoşulmasına icazə verilib-verilməyəcəyi ilə bağlı icazə sorğusu göstərəcək.\n\nDavam etmək üçün \"Allow\" düyməsinə toxunun.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Geri</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Host açarının ciddi yoxlanması</string>
     <string name="allow_password_prompting">Parol soruşulmasına icazə ver</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH Açarları</string>
     <string name="ssh_key">SSH Açarı</string>
     <string name="add_ssh_key">SSH Açarı Əlavə Et</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Xüsusi (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Bildirişi göstər</string>
+    <string name="reuse_shell_channel">Shell kanalını təkrar istifadə et</string>
+    <string name="reuse_shell_channel_subtitle">Performansı yaxşılaşdırır</string>
     <string name="keep_screen_on">Ekranı açıq saxla</string>
+    <string name="show_when_locked">Kilid ekranının üzərində göstər</string>
     <string name="security">Təhlükəsizlik</string>
+    <string name="require_device_authentication">Cihaz doğrulaması tələb et</string>
+    <string name="require_device_authentication_subtitle">Tətbiq açıldıqda və ya yenidən ön plana qayıtdıqda doğrulama tələb et</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="authentication_method">Doğrulama üsulu</string>
+    <string name="authentication_method_biometric_preferred">Biometrik üstünlük verilir</string>
+    <string name="authentication_method_biometric_only">Yalnız biometrik</string>
+    <string name="authentication_method_biometric_class3_only">Yalnız biometrik sinif 3 (güclü)</string>
+    <string name="authentication_method_device_credential_only">Yalnız PIN/nəqşə/parol</string>
+    <string name="lock_after">Kilidlə:</string>
+    <string name="lock_after_explanation">Doğrulama yenidən tələb olunmazdan əvvəl tətbiqin arxa planda qala biləcəyi müddət.</string>
+    <string name="immediately">Dərhal</string>
+    <string name="never">Heç vaxt</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d saniyə</item>
+        <item quantity="other">%d saniyə</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d dəqiqə</item>
+        <item quantity="other">%d dəqiqə</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Kimlik doğrulama üçün SSH açarlarını idarə edin</string>
     <string name="known_hosts">Məlum Hostlar</string>
     <string name="known_hosts_subtitle">Etibarlı host açarlarını və sertifikatları idarə edin</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH sertifikatını idxal etmək üçün QR kodu skan edin</string>
     <string name="qr_code_content_description">QR Kod</string>
     <string name="import_settings_title">Ayarları idxal et</string>
-    <string name="import_settings_text">Mövcud hostlarla ziddiyyət olduqda yeniləmək, yoxsa dublikat yaratmaq istəyirsiniz?\n\nHəmçinin Əvəz et seçimini edə bilərsiniz, bu bütün mövcud hostları siləcək.</string>
+    <string name="import_settings_merge_explanation">Birləşdirmə daxili ID-yə görə uyğun gələn hostları yeniləyir. İdxal olunan digər bütün hostlar yeni host kimi əlavə olunacaq.</string>
+    <string name="import_settings_no_hosts_text">Bu idxalda heç bir host yoxdur. Yalnız ayarlar və host olmayan digər məlumatlar idxal ediləcək.</string>
+    <string name="import_settings_no_conflicts_text">Bu hostların heç biri mövcud hostlarınızla uyğun gəlmir.</string>
+    <string name="import_settings_replace_text">İdxaldan əvvəl bütün mövcud hostları silmək üçün Əvəz et seçimini edə bilərsiniz.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Bu idxalda %d host var.</item>
+        <item quantity="other">Bu idxalda %d host var.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Bu hostlardan %d-i sizdə artıq var.</item>
+        <item quantity="other">Bu hostlardan %d-i sizdə artıq var.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d host uğurla idxal edildi.</item>
         <item quantity="other">%d host uğurla idxal edildi.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote haqqında</string>
     <string name="app_version">Tətbiq versiyası</string>
     <string name="author">Müəllif</string>
-    <string name="author_name">Stefan Sundin tərəfindən hazırlanıb</string>
+    <string name="author_name">Stefan Sundin tərəfindən hazırlanıb</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Dəstək ol</string>
     <string name="support_developer">Tərtibatçını dəstəklə</string>
     <string name="license">Lisenziya</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Qısayol əməliyyatı artıq dəstəklənmir.</string>
     <string name="shortcut_save_changes_before_using">Qısayollardan istifadə etməzdən əvvəl pultdakı dəyişiklikləri yadda saxlayın.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Tətbiq kilidlənib</string>
+    <string name="unlock">Kilidi aç</string>
+    <string name="authentication_not_configured">Bu cihazda biometrik doğrulama əlçatan deyil</string>
+    <string name="authentication_mode_unavailable">%s doğrulama rejimi cihazınızda əlçatan deyil.</string>
+    <string name="authentication_request_title">SSH Remote kilidini açın</string>
+    <string name="biometric_error_none_enrolled">Doğrulayıcı qeydiyyatdan keçməyib</string>
+    <string name="biometric_error_no_hardware">Doğrulayıcı aparatı yoxdur</string>
+
     <!-- Share -->
     <string name="sharing">Paylaşım</string>
     <string name="share_target_enabled">Paylaşım hədəfini aktiv et</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Klaviatura yazı əmrindən istifadə et</string>
     <string name="custom_share_command">Xüsusi paylaşım əmri</string>
     <string name="share_command_placeholder">%s paylaşılan mətnlə əvəz ediləcək</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Başlığı seç</string>
+    <string name="select_paragraph">Abzası seç</string>
+    <string name="select_block">Bloku seç</string>
+    <string name="select_quote">Sitatı seç</string>
+    <string name="select_list">Siyahını seç</string>
+    <string name="select_list_item">Siyahı elementini seç</string>
+    <string name="select_table_cell">Cədvəl xanasını seç</string>
+    <string name="select_table_row">Cədvəl sətrini seç</string>
+    <string name="select_full_table">Bütün cədvəli seç</string>
 
 </resources>

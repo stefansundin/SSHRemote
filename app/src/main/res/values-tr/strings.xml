@@ -8,7 +8,9 @@
     <string name="close">Kapat</string>
     <string name="error">Hata</string>
     <string name="error_format">Hata: %s</string>
+    <string name="error_code_format">Hata kodu: %d</string>
     <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
     <string name="share">Paylaş</string>
     <string name="edit">Düzenle</string>
     <string name="delete">Sil</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Ad (isteğe bağlı)</string>
     <string name="loading">Yükleniyor…</string>
     <string name="update">Güncelle</string>
+    <string name="merge">Birleştir</string>
     <string name="duplicate">Çoğalt</string>
     <string name="replace">Değiştir</string>
+    <string name="cont">Devam et</string>
     <string name="permission_denied">İzin reddedildi</string>
     <string name="reset">Sıfırla</string>
     <string name="reset_to_default">Varsayılana sıfırla</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Eşleşme bulunamadı</string>
     <string name="search_match_position">Eşleşme %1$d / %2$d</string>
     <string name="search_next_match">Sonraki eşleşme</string>
+    <string name="retry">Yeniden dene</string>
+    <string name="check_for_updates">Güncellemeleri denetle</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Ana Bilgisayarlar</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Yeni bir parola girin veya temizlemek için boş bırakın</string>
     <string name="optional_password_prompt">İsteğe bağlıdır, verilmezse daha sonra sorulur</string>
     <string name="optional">İsteğe bağlı</string>
-    <string name="re_enter">Yeniden gir</string>
+    <string name="re_enter">Yeniden gir</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Değiştir veya Temizle</string>
     <string name="unsaved_changes_title">Kaydedilmemiş değişiklikler</string>
     <string name="unsaved_changes_text">Ayrılmadan önce ana bilgisayarı kaydetmek istiyor musunuz?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Bir ana bilgisayar seçin</string>
     <string name="no_hosts_found">Ana bilgisayar bulunamadı</string>
+    <string name="discover_local_ssh_server">Yerel SSH sunucusunu keşfet</string>
+    <string name="discover_ssh_server">SSH sunucusunu keşfet</string>
+    <string name="ssh_discovery_requirements_text">Sunucu, seçicide görünmesi için mDNS/DNS-SD üzerinden bir SSH hizmeti yayımlamalıdır.\n\nLinux\'ta _ssh._tcp duyurusunun yapılması için Avahi\'yi kurup yapılandırın. Diğer sistemlerde buna eşdeğer Bonjour uyumlu hizmet keşif yazılımı kullanın.</string>
+    <string name="choose_a_device">Bir cihaz seçin</string>
+    <string name="looking_for_devices">Cihazlar aranıyor…</string>
+    <string name="no_devices_found">Cihaz bulunamadı.</string>
+    <string name="bound_format">%1$s hedefine bağlandı</string>
+    <string name="service_options">Hizmet seçenekleri</string>
+    <string name="service_options_text">Hizmet bilgilerini yenileyebilir veya hizmet bağlantısını kaldırabilirsiniz.</string>
+    <string name="unbind">Bağlantıyı kaldır</string>
+    <string name="service_updated">Hizmet güncellendi</string>
+    <string name="no_change_detected">Değişiklik algılanmadı</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Uzaktan Kumanda</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komut silindi</string>
     <string name="repeat_command_while_pressed">Düğmeye basılı tutulurken komutu yinele</string>
     <string name="long_press_command">Uzun basma komutu</string>
+    <string name="tap_long_press_tab">Dokun / uzun bas</string>
+    <string name="press_release_tab">Bas / bırak</string>
+    <string name="press_release_mode_description">Bu komutları, düğmeye basıldığında bir eylem, bırakıldığında başka bir eylem çalıştırmak için kullanın.</string>
+    <string name="press_command">Basma komutu</string>
+    <string name="release_command">Bırakma komutu</string>
+    <string name="configure_physical_keys">Fiziksel tuşları yapılandır</string>
+    <string name="physical_key_bindings_description">Bu bağlamalar yalnızca Uzaktan Kumanda sekmesinde etkindir.</string>
+    <string name="bind_physical_key">Fiziksel tuş bağla</string>
+    <string name="press_physical_key_now">Şimdi bir fiziksel tuşa basın…</string>
+    <string name="tap_bound_key_to_remove">Kaldırmak için bağlı bir tuşa dokunun.</string>
+    <string name="rebind_physical_key_title">Fiziksel tuş yeniden bağlansın mı?</string>
+    <string name="rebind_physical_key_message">Bu tuş zaten %1$s için bağlı. Bunun yerine %2$s için yeniden bağlansın mı?</string>
+    <string name="rebind">Yeniden bağla</string>
+    <string name="command_is_not_a_tap_command">Komut bir dokunma komutu değil.</string>
     <string name="key_title_format">Tuş: %s</string>
     <string name="fullscreen">Tam ekran</string>
     <string name="exit_fullscreen">Tam ekrandan çık</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Komutu arka planda çalıştır</string>
     <string name="shortcut_label">Kısayol etiketi</string>
     <string name="connecting">Bağlanıyor…</string>
+    <string name="connected">Bağlandı</string>
+    <string name="disconnected">Bağlantı kesildi</string>
     <string name="executing_command">Komut çalıştırılıyor…</string>
     <string name="executing_on">%s üzerinde çalıştırılıyor</string>
     <string name="sharing_to">%s hedefine paylaşılıyor</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Ses okunurken hata oluştu. Lütfen pactl kurun.</string>
     <string name="volume_format">Ses: %s</string>
     <string name="volume_muted_format">Ses: %s (sessiz)</string>
+    <string name="allow_local_network_access">Yerel ağ erişimine izin ver</string>
+    <string name="local_network_access_permission_explanation">Bu ana bilgisayar yerel ağınızdadır. Android şimdi bu uygulamanın yerel cihazlara bağlantı kurmasına izin verilip verilmeyeceğini soran bir izin penceresi gösterecek.\n\nDevam etmek için "İzin ver" seçeneğine dokunun.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Geri</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Sıkı ana bilgisayar anahtarı denetimi</string>
     <string name="allow_password_prompting">Parola sorulmasına izin ver</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH Anahtarları</string>
     <string name="ssh_key">SSH Anahtarı</string>
     <string name="add_ssh_key">SSH Anahtarı Ekle</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Özel (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Bildirimi göster</string>
+    <string name="reuse_shell_channel">Kabuk kanalını yeniden kullan</string>
+    <string name="reuse_shell_channel_subtitle">Performansı artırır</string>
     <string name="keep_screen_on">Ekranı açık tut</string>
+    <string name="show_when_locked">Kilit ekranının üstünde göster</string>
     <string name="security">Güvenlik</string>
+    <string name="require_device_authentication">Biyometrik kimlik doğrulama iste</string>
+    <string name="require_device_authentication_subtitle">Uygulama her açıldığında veya geri dönüldüğünde biyometri iste</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="authentication_method">Kimlik doğrulama yöntemi</string>
+    <string name="authentication_method_biometric_preferred">Biyometrik tercih edilir</string>
+    <string name="authentication_method_biometric_only">Yalnızca biyometrik</string>
+    <string name="authentication_method_biometric_class3_only">Yalnızca sınıf 3 (güçlü) biyometrik</string>
+    <string name="authentication_method_device_credential_only">Yalnızca PIN/desen/parola</string>
+    <string name="lock_after">Şundan sonra kilitle</string>
+    <string name="lock_after_explanation">Uygulamanın, kimlik doğrulama tekrar gerekmeden önce arka planda ne kadar kalabileceği.</string>
+    <string name="immediately">Hemen</string>
+    <string name="never">Asla</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d saniye</item>
+        <item quantity="other">%d saniye</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Kimlik doğrulama için SSH anahtarlarını yönetin</string>
     <string name="known_hosts">Bilinen Ana Bilgisayarlar</string>
     <string name="known_hosts_subtitle">Güvenilen ana bilgisayar anahtarlarını ve sertifikaları yönetin</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH sertifikasını içe aktarmak için QR kod tarayın</string>
     <string name="qr_code_content_description">QR Kod</string>
     <string name="import_settings_title">Ayarları içe aktar</string>
-    <string name="import_settings_text">Mevcut ana bilgisayarlarla çakışma olursa güncellemek mi yoksa çoğaltmak mı istiyorsunuz?\n\nAyrıca Değiştir seçeneğini seçerek mevcut tüm ana bilgisayarları silebilirsiniz.</string>
+    <string name="import_settings_merge_explanation">Birleştirme, dahili kimliğe göre eşleşen ana bilgisayarları günceller. İçe aktarılan diğer tüm ana bilgisayarlar yeni olarak eklenir.</string>
+    <string name="import_settings_no_hosts_text">Bu içe aktarma herhangi bir ana bilgisayar içermiyor. Yalnızca ayarlar ve diğer ana bilgisayar dışı veriler içe aktarılacak.</string>
+    <string name="import_settings_no_conflicts_text">Bu ana bilgisayarlardan hiçbiri mevcut ana bilgisayarlarınızla eşleşmiyor.</string>
+    <string name="import_settings_replace_text">İçe aktarmadan önce mevcut tüm ana bilgisayarları silmek için Değiştir seçeneğini kullanabilirsiniz.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Bu içe aktarma %d ana bilgisayar içeriyor.</item>
+        <item quantity="other">Bu içe aktarma %d ana bilgisayar içeriyor.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Bu ana bilgisayarların %d tanesine zaten sahipsiniz.</item>
+        <item quantity="other">Bu ana bilgisayarların %d tanesine zaten sahipsiniz.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d ana bilgisayar başarıyla içe aktarıldı.</item>
         <item quantity="other">%d ana bilgisayar başarıyla içe aktarıldı.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote Hakkında</string>
     <string name="app_version">Uygulama sürümü</string>
     <string name="author">Geliştirici</string>
-    <string name="author_name">Stefan Sundin tarafından geliştirildi</string>
+    <string name="author_name">Stefan Sundin tarafından geliştirildi</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Bağış yap</string>
     <string name="support_developer">Geliştiriciyi destekleyin</string>
     <string name="license">Lisans</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Kısayol eylemi artık desteklenmiyor.</string>
     <string name="shortcut_save_changes_before_using">Lütfen kısayolları kullanmadan önce uzaktan kumanda değişikliklerinizi kaydedin.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Uygulama kilitlendi</string>
+    <string name="unlock">Kilidi aç</string>
+    <string name="authentication_not_configured">Bu cihazda biyometrik kimlik doğrulama kullanılamıyor</string>
+    <string name="authentication_mode_unavailable">%s kimlik doğrulama modu cihazınızda kullanılamıyor.</string>
+    <string name="authentication_request_title">SSH Remote kilidini aç</string>
+    <string name="biometric_error_none_enrolled">Kimlik doğrulayıcı kayıtlı değil</string>
+    <string name="biometric_error_no_hardware">Kimlik doğrulayıcı donanımı yok</string>
+
     <!-- Share -->
     <string name="sharing">Paylaşım</string>
     <string name="share_target_enabled">Paylaşım hedefini etkinleştir</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Klavye metin yazma komutunu kullan</string>
     <string name="custom_share_command">Özel paylaşım komutu</string>
     <string name="share_command_placeholder">%s, paylaşılan metinle değiştirilecektir</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Başlık seç</string>
+    <string name="select_paragraph">Paragraf seç</string>
+    <string name="select_block">Blok seç</string>
+    <string name="select_quote">Alıntı seç</string>
+    <string name="select_list">Liste seç</string>
+    <string name="select_list_item">Liste öğesi seç</string>
+    <string name="select_table_cell">Tablo hücresi seç</string>
+    <string name="select_table_row">Tablo satırı seç</string>
+    <string name="select_full_table">Tablonun tamamını seç</string>
 
 </resources>

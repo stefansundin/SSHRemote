@@ -8,7 +8,9 @@
     <string name="close">ዝጋ</string>
     <string name="error">ስህተት</string>
     <string name="error_format">ስህተት: %s</string>
+    <string name="error_code_format">የስህተት ኮድ፦ %d</string>
     <string name="copy">ቅዳ</string>
+    <string name="copied">ተቀድቷል</string>
     <string name="share">አጋራ</string>
     <string name="edit">አርትዕ</string>
     <string name="delete">ሰርዝ</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">ስም (አማራጭ)</string>
     <string name="loading">በመጫን ላይ…</string>
     <string name="update">አዘምን</string>
+    <string name="merge">አዋህድ</string>
     <string name="duplicate">ቅጂ ፍጠር</string>
     <string name="replace">ተካ</string>
+    <string name="cont">ቀጥል</string>
     <string name="permission_denied">ፍቃድ ተከልክሏል</string>
     <string name="reset">ዳግም አስጀምር</string>
     <string name="reset_to_default">ወደ ነባሪ መልስ</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ምንም ግጥሞች አልተገኙም</string>
     <string name="search_match_position">ግጥም %1$d ከ %2$d</string>
     <string name="search_next_match">ቀጣዩ ግጥም</string>
+    <string name="retry">እንደገና ሞክር</string>
+    <string name="check_for_updates">ዝማኔዎችን ፈትሽ</string>
 
     <!-- Hosts -->
     <string name="hosts_title">አስተናጋጆች</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">አዲስ የይለፍ ቃል ያስገቡ፣ ወይም ለማጥፋት ባዶ ይተዉት</string>
     <string name="optional_password_prompt">አማራጭ ነው፣ ካልተሰጠ በኋላ ይጠየቃሉ</string>
     <string name="optional">አማራጭ</string>
-    <string name="re_enter">እንደገና አስገባ</string>
+    <string name="re_enter">እንደገና አስገባ</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">ቀይር ወይም አጥፋ</string>
     <string name="unsaved_changes_title">ያልተቀመጡ ለውጦች</string>
     <string name="unsaved_changes_text">ከመውጣትዎ በፊት አስተናጋጁን ማስቀመጥ ይፈልጋሉ?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">አስተናጋጅ ምረጥ</string>
     <string name="no_hosts_found">ምንም አስተናጋጆች አልተገኙም</string>
+    <string name="discover_local_ssh_server">የአካባቢ SSH ሰርቨርን ፈልግ</string>
+    <string name="discover_ssh_server">SSH ሰርቨር ፈልግ</string>
+    <string name="ssh_discovery_requirements_text">በመምረጫው ውስጥ እንዲታይ ሰርቨሩ የSSH አገልግሎትን በmDNS/DNS-SD ማስታወቅ አለበት።\n\nበLinux ላይ _ssh._tcp እንዲታወቅ Avahi ይጫኑ እና ያዋቅሩ። በሌሎች ስርዓቶች ላይ ተመሳሳይ የBonjour-ተስማሚ የአገልግሎት ፍለጋ ሶፍትዌር ይጠቀሙ።</string>
+    <string name="choose_a_device">መሣሪያ ምረጥ</string>
+    <string name="looking_for_devices">መሣሪያዎችን በመፈለግ ላይ…</string>
+    <string name="no_devices_found">ምንም መሣሪያ አልተገኘም።</string>
+    <string name="bound_format">ከ %1$s ጋር ታስሯል</string>
+    <string name="service_options">የአገልግሎት አማራጮች</string>
+    <string name="service_options_text">የአገልግሎቱን መረጃ ማደስ ወይም ከአገልግሎቱ ማስፈታት ይችላሉ።</string>
+    <string name="unbind">ማስፈታት</string>
+    <string name="service_updated">አገልግሎቱ ታድሷል</string>
+    <string name="no_change_detected">ምንም ለውጥ አልተገኘም</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">ሪሞት</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">ትእዛዝ ተሰርዟል</string>
     <string name="repeat_command_while_pressed">አዝራሩ ተጭኖ ሳለ ትእዛዙን ደጋግመው ያስኪዱ</string>
     <string name="long_press_command">የረጅም ግፊት ትእዛዝ</string>
+    <string name="tap_long_press_tab">መንካት / ረጅም ግፊት</string>
+    <string name="press_release_tab">መጫን / መልቀቅ</string>
+    <string name="press_release_mode_description">አዝራሩ በሚጫንበት ጊዜ አንድ እርምጃ እና በሚለቀቅበት ጊዜ ሌላ እርምጃ ለማስኬድ እነዚህን ትእዛዞች ይጠቀሙ።</string>
+    <string name="press_command">የመጫን ትእዛዝ</string>
+    <string name="release_command">የመልቀቅ ትእዛዝ</string>
+    <string name="configure_physical_keys">የአካላዊ ቁልፎችን አዋቅር</string>
+    <string name="physical_key_bindings_description">እነዚህ ማሰሪያዎች በሪሞት ትር ላይ ብቻ ይሰራሉ።</string>
+    <string name="bind_physical_key">አካላዊ ቁልፍ አስር</string>
+    <string name="press_physical_key_now">አሁን አካላዊ ቁልፍ ጫን…</string>
+    <string name="tap_bound_key_to_remove">ለማስወገድ የታሰረ ቁልፍ ይንኩ።</string>
+    <string name="rebind_physical_key_title">አካላዊ ቁልፍን እንደገና ማሰር?</string>
+    <string name="rebind_physical_key_message">ይህ ቁልፍ ቀድሞውኑ ከ %1$s ጋር ታስሯል። በምትኩ ከ %2$s ጋር እንደገና ማሰር ይፈልጋሉ?</string>
+    <string name="rebind">እንደገና አስር</string>
+    <string name="command_is_not_a_tap_command">ትእዛዙ የመንካት ትእዛዝ አይደለም።</string>
     <string name="key_title_format">ቁልፍ: %s</string>
     <string name="fullscreen">ሙሉ ማያ</string>
     <string name="exit_fullscreen">ከሙሉ ማያ ውጣ</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">ትእዛዙን በበስተጀርባ ያስኪዱ</string>
     <string name="shortcut_label">አቋራጭ መለያ</string>
     <string name="connecting">በመገናኘት ላይ…</string>
+    <string name="connected">ተገናኝቷል</string>
+    <string name="disconnected">ግንኙነት ተቋርጧል</string>
     <string name="executing_command">ትእዛዝ በመፈጸም ላይ…</string>
     <string name="executing_on">በ %s ላይ በመፈጸም ላይ</string>
     <string name="sharing_to">ወደ %s በማጋራት ላይ</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ድምጽ በማንበብ ላይ ስህተት ተፈጥሯል። እባክዎ pactl ይጫኑ።</string>
     <string name="volume_format">ድምጽ: %s</string>
     <string name="volume_muted_format">ድምጽ: %s (ድምጽ ተጠፍቷል)</string>
+    <string name="allow_local_network_access">የአካባቢ ኔትወርክ መዳረሻን ፍቀድ</string>
+    <string name="local_network_access_permission_explanation">ይህ አስተናጋጅ በአካባቢዎ ኔትወርክ ላይ ነው። Android አሁን ይህ መተግበሪያ ከአካባቢ መሣሪያዎች ጋር እንዲገናኝ መፍቀድ እንደሚፈልጉ የፈቃድ ጥያቄ ያሳያል።\n\nለመቀጠል \"ፍቀድ\" ይንኩ።</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">ተመለስ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ጥብቅ የአስተናጋጅ ቁልፍ ማረጋገጫ</string>
     <string name="allow_password_prompting">የይለፍ ቃል መጠየቅን ፍቀድ</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH ቁልፎች</string>
     <string name="ssh_key">SSH ቁልፍ</string>
     <string name="add_ssh_key">SSH ቁልፍ አክል</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">ብጁ (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">ማሳወቂያ አሳይ</string>
+    <string name="reuse_shell_channel">የshell ቻናልን እንደገና ተጠቀም</string>
+    <string name="reuse_shell_channel_subtitle">አፈጻጸምን ያሻሽላል</string>
     <string name="keep_screen_on">ማያውን እንዲበራ አድርግ</string>
+    <string name="show_when_locked">በመቆለፊያ ማያ ላይ አሳይ</string>
     <string name="security">ደህንነት</string>
+    <string name="require_device_authentication">የመሣሪያ ማረጋገጫ ጠይቅ</string>
+    <string name="require_device_authentication_subtitle">መተግበሪያው በሚከፈትበት ወይም በሚመለስበት ጊዜ ማረጋገጫ ጠይቅ</string>
+    <string name="open_settings">ቅንብሮችን ክፈት</string>
+    <string name="authentication_method">የማረጋገጫ ዘዴ</string>
+    <string name="authentication_method_biometric_preferred">ባዮሜትሪክ ተመራጭ</string>
+    <string name="authentication_method_biometric_only">ባዮሜትሪክ ብቻ</string>
+    <string name="authentication_method_biometric_class3_only">ባዮሜትሪክ ክፍል 3 (ጠንካራ) ብቻ</string>
+    <string name="authentication_method_device_credential_only">ፒን/ስርዓተ-ጥለት/የይለፍ ቃል ብቻ</string>
+    <string name="lock_after">ከዚህ በኋላ ቆልፍ</string>
+    <string name="lock_after_explanation">ማረጋገጫ እንደገና ከመጠየቁ በፊት መተግበሪያው ከበስተጀርባ ሊቆይ የሚችልበት ጊዜ።</string>
+    <string name="immediately">ወዲያውኑ</string>
+    <string name="never">በጭራሽ</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d ሰከንድ</item>
+        <item quantity="other">%d ሰከንዶች</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d ደቂቃ</item>
+        <item quantity="other">%d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ሰዓት</item>
+        <item quantity="other">%d ሰዓቶች</item>
+    </plurals>
     <string name="ssh_keys_subtitle">ለማረጋገጫ SSH ቁልፎችን አስተዳድር</string>
     <string name="known_hosts">የታወቁ አስተናጋጆች</string>
     <string name="known_hosts_subtitle">የታመኑ የአስተናጋጅ ቁልፎችን እና ሰርቲፊኬቶችን አስተዳድር</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH ሰርቲፊኬት ለማስመጣት QR ኮድ ይቃኙ</string>
     <string name="qr_code_content_description">QR ኮድ</string>
     <string name="import_settings_title">ቅንብሮችን አስመጣ</string>
-    <string name="import_settings_text">ካሉ አስተናጋጆች ጋር ግጭት ከተፈጠረ፣ ማዘመን ወይም ቅጂ መፍጠር ይፈልጋሉ?\n\nተካ ከመረጡ ያሉት አስተናጋጆች በሙሉ ይሰረዛሉ።</string>
+    <string name="import_settings_merge_explanation">ውህደት በውስጣዊ መለያ የሚዛመዱ አስተናጋጆችን ያዘምናል። ሌሎች ሁሉም የመጡ አስተናጋጆች እንደ አዲስ አስተናጋጆች ይጨመራሉ።</string>
+    <string name="import_settings_no_hosts_text">ይህ ማስመጣት ምንም አስተናጋጅ አያካትትም። ቅንብሮች እና ሌሎች ከአስተናጋጅ ውጭ ያሉ ውሂቦች ብቻ ይመጣሉ።</string>
+    <string name="import_settings_no_conflicts_text">ከእነዚህ አስተናጋጆች አንዳቸውም ከአሁኑ አስተናጋጆችዎ ጋር አይዛመዱም።</string>
+    <string name="import_settings_replace_text">ከማስመጣት በፊት አሁን ያሉትን አስተናጋጆች ሁሉ ለመሰረዝ ተካ መምረጥ ይችላሉ።</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">ይህ ማስመጣት %d አስተናጋጅ ይዟል።</item>
+        <item quantity="other">ይህ ማስመጣት %d አስተናጋጆችን ይዟል።</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">ከእነዚህ %d አስተናጋጅ ቀድሞውኑ አለዎት።</item>
+        <item quantity="other">ከእነዚህ %d አስተናጋጆች ቀድሞውኑ አሉዎት።</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d አስተናጋጅ በተሳካ ሁኔታ ገብቷል።</item>
         <item quantity="other">%d አስተናጋጆች በተሳካ ሁኔታ ገብተዋል።</item>
@@ -345,7 +420,7 @@
     <string name="about_app">ስለ SSH Remote</string>
     <string name="app_version">የመተግበሪያ ስሪት</string>
     <string name="author">ደራሲ</string>
-    <string name="author_name">በStefan Sundin የተዘጋጀ</string>
+    <string name="author_name">በStefan Sundin የተዘጋጀ</string> <!-- only translate my name if it makes sense -->
     <string name="donate">ልገሳ</string>
     <string name="support_developer">ዋና ገንቢውን ይደግፉ</string>
     <string name="license">ፈቃድ</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">የአቋራጭ እርምጃው ከእንግዲህ አይደገፍም።</string>
     <string name="shortcut_save_changes_before_using">አቋራጮችን ከመጠቀምዎ በፊት እባክዎ የርቀት መቆጣጠሪያ ለውጦችዎን ያስቀምጡ።</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">መተግበሪያው ተቆልፏል</string>
+    <string name="unlock">ክፈት</string>
+    <string name="authentication_not_configured">በዚህ መሣሪያ ላይ ባዮሜትሪክ ማረጋገጫ አይገኝም</string>
+    <string name="authentication_mode_unavailable">የማረጋገጫ ሁነታ %s በመሣሪያዎ ላይ አይገኝም።</string>
+    <string name="authentication_request_title">SSH Remote ክፈት</string>
+    <string name="biometric_error_none_enrolled">አረጋጋጭ አልተመዘገበም</string>
+    <string name="biometric_error_no_hardware">የአረጋጋጭ ሃርድዌር የለም</string>
+
     <!-- Share -->
     <string name="sharing">ማጋራት</string>
     <string name="share_target_enabled">የማጋራት መዳረሻን አንቃ</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">የቁልፍ ሰሌዳ ጽሑፍ ትእዛዝ ተጠቀም</string>
     <string name="custom_share_command">ብጁ የማጋራት ትእዛዝ</string>
     <string name="share_command_placeholder">%s የተጋራ ጽሑፍ ጋር ተተካ ይሆናል</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">ርዕስ ምረጥ</string>
+    <string name="select_paragraph">አንቀጽ ምረጥ</string>
+    <string name="select_block">ብሎክ ምረጥ</string>
+    <string name="select_quote">ጥቅስ ምረጥ</string>
+    <string name="select_list">ዝርዝር ምረጥ</string>
+    <string name="select_list_item">የዝርዝር ንጥል ምረጥ</string>
+    <string name="select_table_cell">የሰንጠረዥ ሴል ምረጥ</string>
+    <string name="select_table_row">የሰንጠረዥ ረድፍ ምረጥ</string>
+    <string name="select_full_table">ሙሉ ሰንጠረዥ ምረጥ</string>
 
 </resources>

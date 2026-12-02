@@ -8,7 +8,9 @@
     <string name="close">Zavrieť</string>
     <string name="error">Chyba</string>
     <string name="error_format">Chyba: %s</string>
+    <string name="error_code_format">Kód chyby: %d</string>
     <string name="copy">Kopírovať</string>
+    <string name="copied">Skopírované</string>
     <string name="share">Zdieľať</string>
     <string name="edit">Upraviť</string>
     <string name="delete">Odstrániť</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Názov (voliteľné)</string>
     <string name="loading">Načítava sa…</string>
     <string name="update">Aktualizovať</string>
+    <string name="merge">Zlúčiť</string>
     <string name="duplicate">Duplikovať</string>
     <string name="replace">Nahradiť</string>
+    <string name="cont">Pokračovať</string>
     <string name="permission_denied">Prístup zamietnutý</string>
     <string name="reset">Obnoviť</string>
     <string name="reset_to_default">Obnoviť predvolené</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Neboli nájdené žiadne zhody</string>
     <string name="search_match_position">Zhoda %1$d z %2$d</string>
     <string name="search_next_match">Ďalšia zhoda</string>
+    <string name="retry">Skúsiť znova</string>
+    <string name="check_for_updates">Skontrolovať aktualizácie</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hostitelia</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Zadajte nové heslo alebo ponechajte pole prázdne, ak ho chcete vymazať</string>
     <string name="optional_password_prompt">Voliteľné, ak nie je zadané, budete naň vyzvaní</string>
     <string name="optional">Voliteľné</string>
-    <string name="re_enter">Zadať znova</string>
+    <string name="re_enter">Zadať znova</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Zmeniť alebo vymazať</string>
     <string name="unsaved_changes_title">Neuložené zmeny</string>
     <string name="unsaved_changes_text">Chcete hostiteľa pred odchodom uložiť?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Vyberte hostiteľa</string>
     <string name="no_hosts_found">Neboli nájdení žiadni hostitelia</string>
+    <string name="discover_local_ssh_server">Vyhľadať lokálny SSH server</string>
+    <string name="discover_ssh_server">Vyhľadať SSH server</string>
+    <string name="ssh_discovery_requirements_text">Aby sa server zobrazil vo výbere, musí oznamovať SSH službu cez mDNS/DNS-SD.\n\nV Linuxe nainštalujte a nakonfigurujte Avahi tak, aby sa oznamovalo _ssh._tcp. V iných systémoch použite ekvivalentný softvér na vyhľadávanie služieb kompatibilný s Bonjour.</string>
+    <string name="choose_a_device">Vyberte zariadenie</string>
+    <string name="looking_for_devices">Hľadajú sa zariadenia…</string>
+    <string name="no_devices_found">Nenašli sa žiadne zariadenia.</string>
+    <string name="bound_format">Priradené k %1$s</string>
+    <string name="service_options">Možnosti služby</string>
+    <string name="service_options_text">Môžete obnoviť informácie o službe alebo zrušiť priradenie služby.</string>
+    <string name="unbind">Zrušiť priradenie</string>
+    <string name="service_updated">Služba aktualizovaná</string>
+    <string name="no_change_detected">Nebola zistená žiadna zmena</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Diaľkové</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Príkaz bol odstránený</string>
     <string name="repeat_command_while_pressed">Opakovať príkaz, kým je tlačidlo stlačené</string>
     <string name="long_press_command">Príkaz pri dlhom stlačení</string>
+    <string name="tap_long_press_tab">Ťuknutie / dlhé stlačenie</string>
+    <string name="press_release_tab">Stlačenie / uvoľnenie</string>
+    <string name="press_release_mode_description">Tieto príkazy použite na vykonanie jednej akcie pri stlačení tlačidla a druhej pri jeho uvoľnení.</string>
+    <string name="press_command">Príkaz pri stlačení</string>
+    <string name="release_command">Príkaz pri uvoľnení</string>
+    <string name="configure_physical_keys">Nastaviť fyzické klávesy</string>
+    <string name="physical_key_bindings_description">Tieto väzby sú aktívne iba na karte Diaľkové.</string>
+    <string name="bind_physical_key">Priradiť fyzický kláves</string>
+    <string name="press_physical_key_now">Teraz stlačte fyzický kláves…</string>
+    <string name="tap_bound_key_to_remove">Ťuknite na priradený kláves, ak ho chcete odstrániť.</string>
+    <string name="rebind_physical_key_title">Zmeniť priradenie fyzického klávesu?</string>
+    <string name="rebind_physical_key_message">Tento kláves je už priradený k %1$s. Chcete ho namiesto toho priradiť k %2$s?</string>
+    <string name="rebind">Zmeniť priradenie</string>
+    <string name="command_is_not_a_tap_command">Príkaz nie je príkaz typu ťuknutie.</string>
     <string name="key_title_format">Kláves: %s</string>
     <string name="fullscreen">Na celú obrazovku</string>
     <string name="exit_fullscreen">Ukončiť režim celej obrazovky</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Spustiť príkaz na pozadí</string>
     <string name="shortcut_label">Označenie skratky</string>
     <string name="connecting">Pripája sa…</string>
+    <string name="connected">Pripojené</string>
+    <string name="disconnected">Odpojené</string>
     <string name="executing_command">Vykonáva sa príkaz…</string>
     <string name="executing_on">Vykonáva sa na %s</string>
     <string name="sharing_to">Zdieľa sa do %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Chyba pri čítaní hlasitosti. Nainštalujte prosím pactl.</string>
     <string name="volume_format">Hlasitosť: %s</string>
     <string name="volume_muted_format">Hlasitosť: %s (stlmené)</string>
+    <string name="allow_local_network_access">Povoliť prístup do lokálnej siete</string>
+    <string name="local_network_access_permission_explanation">Tento hostiteľ je vo vašej lokálnej sieti. Android teraz zobrazí žiadosť o povolenie, či môže táto aplikácia nadviazať spojenia s lokálnymi zariadeniami.\n\nPokračujte klepnutím na \"Povoliť\".</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Späť</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Prísna kontrola kľúča hostiteľa</string>
     <string name="allow_password_prompting">Povoliť vyžiadanie hesla</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH kľúče</string>
     <string name="ssh_key">SSH kľúč</string>
     <string name="add_ssh_key">Pridať SSH kľúč</string>
@@ -275,8 +312,41 @@
     <string name="haptic_custom">Vlastná (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Zobraziť upozornenie</string>
+    <string name="reuse_shell_channel">Opätovne použiť shell kanál</string>
+    <string name="reuse_shell_channel_subtitle">Zlepšuje výkon</string>
     <string name="keep_screen_on">Ponechať obrazovku zapnutú</string>
+    <string name="show_when_locked">Zobraziť nad zamknutou obrazovkou</string>
     <string name="security">Bezpečnosť</string>
+    <string name="require_device_authentication">Vyžadovať biometrické overenie</string>
+    <string name="require_device_authentication_subtitle">Vyžadovať biometriku vždy pri otvorení aplikácie alebo návrate do nej</string>
+    <string name="open_settings">Otvoriť nastavenia</string>
+    <string name="authentication_method">Metóda overenia</string>
+    <string name="authentication_method_biometric_preferred">Uprednostniť biometriu</string>
+    <string name="authentication_method_biometric_only">Iba biometria</string>
+    <string name="authentication_method_biometric_class3_only">Iba biometria triedy 3 (silná)</string>
+    <string name="authentication_method_device_credential_only">Iba PIN/vzor/heslo</string>
+    <string name="lock_after">Uzamknúť po</string>
+    <string name="lock_after_explanation">Ako dlho môže byť aplikácia na pozadí, kým sa znova vyžaduje overenie.</string>
+    <string name="immediately">Okamžite</string>
+    <string name="never">Nikdy</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekunda</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekundy</item>
+        <item quantity="other">%d sekúnd</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minúta</item>
+        <item quantity="few">%d minúty</item>
+        <item quantity="many">%d minúty</item>
+        <item quantity="other">%d minút</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hodina</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodiny</item>
+        <item quantity="other">%d hodín</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Spravovať SSH kľúče na overovanie</string>
     <string name="known_hosts">Známi hostitelia</string>
     <string name="known_hosts_subtitle">Spravovať dôveryhodné kľúče a certifikáty hostiteľov</string>
@@ -337,7 +407,22 @@
     <string name="scan_qr_code_certificate_prompt">Naskenujte QR kód na import SSH certifikátu</string>
     <string name="qr_code_content_description">QR kód</string>
     <string name="import_settings_title">Importovať nastavenia</string>
-    <string name="import_settings_text">V prípade konfliktov s existujúcimi hostiteľmi chcete aktualizovať alebo duplikovať?\n\nMôžete tiež zvoliť Nahradiť, čím sa odstránia všetci existujúci hostitelia.</string>
+    <string name="import_settings_merge_explanation">Zlúčenie aktualizuje hostiteľov, ktorí sa zhodujú podľa interného ID. Všetci ostatní importovaní hostitelia budú pridaní ako noví.</string>
+    <string name="import_settings_no_hosts_text">Tento import neobsahuje žiadnych hostiteľov. Importujú sa iba nastavenia a iné údaje, ktoré nie sú hostiteľmi.</string>
+    <string name="import_settings_no_conflicts_text">Žiadny z týchto hostiteľov sa nezhoduje s vašimi existujúcimi hostiteľmi.</string>
+    <string name="import_settings_replace_text">Môžete zvoliť Nahradiť a pred importom odstrániť všetkých existujúcich hostiteľov.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Tento import obsahuje %d hostiteľa.</item>
+        <item quantity="few">Tento import obsahuje %d hostiteľov.</item>
+        <item quantity="many">Tento import obsahuje %d hostiteľov.</item>
+        <item quantity="other">Tento import obsahuje %d hostiteľov.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">%d z týchto hostiteľov už máte.</item>
+        <item quantity="few">%d z týchto hostiteľov už máte.</item>
+        <item quantity="many">%d z týchto hostiteľov už máte.</item>
+        <item quantity="other">%d z týchto hostiteľov už máte.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Úspešne bol importovaný %d hostiteľ.</item>
         <item quantity="few">Úspešne boli importovaní %d hostitelia.</item>
@@ -349,7 +434,7 @@
     <string name="about_app">O aplikácii SSH Remote</string>
     <string name="app_version">Verzia aplikácie</string>
     <string name="author">Autor</string>
-    <string name="author_name">Vyvinul Stefan Sundin</string>
+    <string name="author_name">Vyvinul Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Prispieť</string>
     <string name="support_developer">Podporte vývojára</string>
     <string name="license">Licencia</string>
@@ -384,6 +469,15 @@
     <string name="shortcut_remote_control_key_not_found">Akcia skratky už nie je podporovaná.</string>
     <string name="shortcut_save_changes_before_using">Pred použitím skratiek najprv uložte zmeny diaľkového ovládania.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplikácia uzamknutá</string>
+    <string name="unlock">Odomknúť</string>
+    <string name="authentication_not_configured">Nie je k dispozícii žiadne podporované overenie zariadenia. Skúste nastaviť PIN v nastaveniach zariadenia.</string>
+    <string name="authentication_mode_unavailable">Režim overenia %s nie je na vašom zariadení dostupný.</string>
+    <string name="authentication_request_title">Odomknúť SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentifikátor nie je nastavený</string>
+    <string name="biometric_error_no_hardware">Hardvér autentifikátora nie je prítomný</string>
+
     <!-- Share -->
     <string name="sharing">Zdieľanie</string>
     <string name="share_target_enabled">Povoliť cieľ zdieľania</string>
@@ -397,5 +491,16 @@
     <string name="use_keyboard_type_command">Použiť príkaz na písanie klávesnicou</string>
     <string name="custom_share_command">Vlastný príkaz zdieľania</string>
     <string name="share_command_placeholder">%s bude nahradené zdieľaným textom</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Vybrať nadpis</string>
+    <string name="select_paragraph">Vybrať odsek</string>
+    <string name="select_block">Vybrať blok</string>
+    <string name="select_quote">Vybrať citáciu</string>
+    <string name="select_list">Vybrať zoznam</string>
+    <string name="select_list_item">Vybrať položku zoznamu</string>
+    <string name="select_table_cell">Vybrať bunku tabuľky</string>
+    <string name="select_table_row">Vybrať riadok tabuľky</string>
+    <string name="select_full_table">Vybrať celú tabuľku</string>
 
 </resources>

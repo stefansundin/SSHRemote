@@ -8,7 +8,9 @@
     <string name="close">Aizvērt</string>
     <string name="error">Kļūda</string>
     <string name="error_format">Kļūda: %s</string>
+    <string name="error_code_format">Kļūdas kods: %d</string>
     <string name="copy">Kopēt</string>
+    <string name="copied">Nokopēts</string>
     <string name="share">Kopīgot</string>
     <string name="edit">Rediģēt</string>
     <string name="delete">Dzēst</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nosaukums (neobligāti)</string>
     <string name="loading">Ielādē…</string>
     <string name="update">Atjaunināt</string>
+    <string name="merge">Apvienot</string>
     <string name="duplicate">Dublēt</string>
     <string name="replace">Aizstāt</string>
+    <string name="cont">Turpināt</string>
     <string name="permission_denied">Piekļuve liegta</string>
     <string name="reset">Atiestatīt</string>
     <string name="reset_to_default">Atiestatīt uz noklusējumu</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Nav atrasta neviena atbilstība</string>
     <string name="search_match_position">Atbilstība %1$d no %2$d</string>
     <string name="search_next_match">Nākamā atbilstība</string>
+    <string name="retry">Mēģināt vēlreiz</string>
+    <string name="check_for_updates">Pārbaudīt atjauninājumus</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosti</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Ievadiet jaunu paroli vai atstājiet lauku tukšu, lai to notīrītu</string>
     <string name="optional_password_prompt">Neobligāti; ja nav norādīts, tā tiks pieprasīta</string>
     <string name="optional">Neobligāti</string>
-    <string name="re_enter">Ievadīt vēlreiz</string>
+    <string name="re_enter">Ievadīt vēlreiz</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Mainīt vai notīrīt</string>
     <string name="unsaved_changes_title">Nesaglabātas izmaiņas</string>
     <string name="unsaved_changes_text">Vai vēlaties saglabāt hostu pirms aiziešanas?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Izvēlieties hostu</string>
     <string name="no_hosts_found">Hosti nav atrasti</string>
+    <string name="discover_local_ssh_server">Atklāt lokālo SSH serveri</string>
+    <string name="discover_ssh_server">Atklāt SSH serveri</string>
+    <string name="ssh_discovery_requirements_text">Lai serveris parādītos izvēlnē, tam jāizziņo SSH pakalpojums caur mDNS/DNS-SD.\n\nLinux sistēmā instalējiet un konfigurējiet Avahi, lai tiktu izziņots _ssh._tcp. Citās sistēmās izmantojiet līdzvērtīgu ar Bonjour saderīgu pakalpojumu atklāšanas programmatūru.</string>
+    <string name="choose_a_device">Izvēlieties ierīci</string>
+    <string name="looking_for_devices">Meklē ierīces…</string>
+    <string name="no_devices_found">Ierīces nav atrastas.</string>
+    <string name="bound_format">Saistīts ar %1$s</string>
+    <string name="service_options">Pakalpojuma opcijas</string>
+    <string name="service_options_text">Varat atsvaidzināt pakalpojuma informāciju vai atsaistīt no pakalpojuma.</string>
+    <string name="unbind">Atsaistīt</string>
+    <string name="service_updated">Pakalpojums atjaunināts</string>
+    <string name="no_change_detected">Izmaiņas netika konstatētas</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Tālvadība</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komanda dzēsta</string>
     <string name="repeat_command_while_pressed">Atkārtot komandu, kamēr poga tiek turēta nospiesta</string>
     <string name="long_press_command">Ilgās nospiešanas komanda</string>
+    <string name="tap_long_press_tab">Pieskāriens / ilgs pieskāriens</string>
+    <string name="press_release_tab">Nospiest / atlaist</string>
+    <string name="press_release_mode_description">Izmantojiet šīs komandas, lai viena darbība notiktu, nospiežot pogu, bet cita - to atlaižot.</string>
+    <string name="press_command">Nospiešanas komanda</string>
+    <string name="release_command">Atlaišanas komanda</string>
+    <string name="configure_physical_keys">Konfigurēt fiziskās pogas</string>
+    <string name="physical_key_bindings_description">Šīs piesaistes darbojas tikai cilnē "Tālvadība".</string>
+    <string name="bind_physical_key">Piesaistīt fizisku pogu</string>
+    <string name="press_physical_key_now">Tagad nospiediet fizisku pogu…</string>
+    <string name="tap_bound_key_to_remove">Pieskarieties piesaistītai pogai, lai to noņemtu.</string>
+    <string name="rebind_physical_key_title">Pārsaitīt fizisko pogu?</string>
+    <string name="rebind_physical_key_message">Šī poga jau ir piesaistīta %1$s. Pārsaitīt to uz %2$s?</string>
+    <string name="rebind">Pārsaitīt</string>
+    <string name="command_is_not_a_tap_command">Komanda nav pieskāriena komanda.</string>
     <string name="key_title_format">Taustiņš: %s</string>
     <string name="fullscreen">Pilnekrāns</string>
     <string name="exit_fullscreen">Iziet no pilnekrāna</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Palaist komandu fonā</string>
     <string name="shortcut_label">Īsceļa etiķete</string>
     <string name="connecting">Savienojas…</string>
+    <string name="connected">Savienots</string>
+    <string name="disconnected">Atvienots</string>
     <string name="executing_command">Izpilda komandu…</string>
     <string name="executing_on">Izpilda uz %s</string>
     <string name="sharing_to">Kopīgo uz %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Kļūda, nolasot skaļumu. Lūdzu, instalējiet pactl.</string>
     <string name="volume_format">Skaļums: %s</string>
     <string name="volume_muted_format">Skaļums: %s (izslēgts)</string>
+    <string name="allow_local_network_access">Atļaut piekļuvi lokālajam tīklam</string>
+    <string name="local_network_access_permission_explanation">Šis hosts atrodas jūsu lokālajā tīklā. Android tagad parādīs atļaujas uzvedni, jautājot, vai šai lietotnei atļaut veidot savienojumus ar lokālajām ierīcēm.\n\nLai turpinātu, pieskarieties "Atļaut".</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Atpakaļ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Stingra hosta atslēgas pārbaude</string>
     <string name="allow_password_prompting">Atļaut paroles pieprasīšanu</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH atslēgas</string>
     <string name="ssh_key">SSH atslēga</string>
     <string name="add_ssh_key">Pievienot SSH atslēgu</string>
@@ -274,8 +311,38 @@
     <string name="haptic_custom">Pielāgota (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Rādīt paziņojumu</string>
+    <string name="reuse_shell_channel">Atkārtoti izmantot shell kanālu</string>
+    <string name="reuse_shell_channel_subtitle">Uzlabo veiktspēju</string>
     <string name="keep_screen_on">Atstāt ekrānu ieslēgtu</string>
+    <string name="show_when_locked">Rādīt virs bloķēšanas ekrāna</string>
     <string name="security">Drošība</string>
+    <string name="require_device_authentication">Pieprasīt biometrisko autentifikāciju</string>
+    <string name="require_device_authentication_subtitle">Pieprasīt biometriku katru reizi, atverot lietotni vai atgriežoties tajā</string>
+    <string name="open_settings">Atvērt iestatījumus</string>
+    <string name="authentication_method">Autentifikācijas metode</string>
+    <string name="authentication_method_biometric_preferred">Vēlams biometrija</string>
+    <string name="authentication_method_biometric_only">Tikai biometrija</string>
+    <string name="authentication_method_biometric_class3_only">Tikai 3. klases (stiprā) biometrija</string>
+    <string name="authentication_method_device_credential_only">Tikai PIN kods / kombinācija / parole</string>
+    <string name="lock_after">Bloķēt pēc</string>
+    <string name="lock_after_explanation">Cik ilgi lietotne var būt fonā, pirms atkal tiek pieprasīta autentifikācija.</string>
+    <string name="immediately">Nekavējoties</string>
+    <string name="never">Nekad</string>
+    <plurals name="duration_seconds">
+        <item quantity="zero">%d sekunžu</item>
+        <item quantity="one">%d sekunde</item>
+        <item quantity="other">%d sekundes</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="zero">%d minūšu</item>
+        <item quantity="one">%d minūte</item>
+        <item quantity="other">%d minūtes</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="zero">%d stundu</item>
+        <item quantity="one">%d stunda</item>
+        <item quantity="other">%d stundas</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Pārvaldiet SSH atslēgas autentifikācijai</string>
     <string name="known_hosts">Zināmie hosti</string>
     <string name="known_hosts_subtitle">Pārvaldiet uzticamas hostu atslēgas un sertifikātus</string>
@@ -336,7 +403,20 @@
     <string name="scan_qr_code_certificate_prompt">Noskenējiet QR kodu, lai importētu SSH sertifikātu</string>
     <string name="qr_code_content_description">QR kods</string>
     <string name="import_settings_title">Importēt iestatījumus</string>
-    <string name="import_settings_text">Ja rodas konflikti ar esošajiem hostiem, vai vēlaties tos atjaunināt vai dublēt?\n\nVarat arī izvēlēties Aizstāt, kas dzēsīs visus esošos hostus.</string>
+    <string name="import_settings_merge_explanation">Apvienošanas režīmā tiek atjaunināti hosti, kas sakrīt pēc iekšējā ID. Visi pārējie importētie hosti tiks pievienoti kā jauni.</string>
+    <string name="import_settings_no_hosts_text">Šajā importā nav neviena hosta. Tiks importēti tikai iestatījumi un citi ar hostiem nesaistīti dati.</string>
+    <string name="import_settings_no_conflicts_text">Neviens no šiem hostiem nesakrīt ar jūsu esošajiem hostiem.</string>
+    <string name="import_settings_replace_text">Varat izvēlēties "Aizstāt", lai pirms importēšanas dzēstu visus esošos hostus.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="zero">Šajā importā ir %d hostu.</item>
+        <item quantity="one">Šajā importā ir %d hosts.</item>
+        <item quantity="other">Šajā importā ir %d hosti.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="zero">Jums jau ir %d no šiem hostiem.</item>
+        <item quantity="one">Jums jau ir %d no šiem hostiem.</item>
+        <item quantity="other">Jums jau ir %d no šiem hostiem.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="zero">Veiksmīgi importēti %d hosti.</item>
         <item quantity="one">Veiksmīgi importēts %d hosts.</item>
@@ -347,7 +427,7 @@
     <string name="about_app">Par SSH Remote</string>
     <string name="app_version">Lietotnes versija</string>
     <string name="author">Autors</string>
-    <string name="author_name">Izstrādājis Stefan Sundin</string>
+    <string name="author_name">Izstrādājis Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Ziedot</string>
     <string name="support_developer">Atbalstīt izstrādātāju</string>
     <string name="license">Licence</string>
@@ -382,6 +462,15 @@
     <string name="shortcut_remote_control_key_not_found">Īsceļa darbība vairs netiek atbalstīta.</string>
     <string name="shortcut_save_changes_before_using">Lūdzu, saglabājiet tālvadības izmaiņas, pirms lietojat īsceļus.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Lietotne bloķēta</string>
+    <string name="unlock">Atbloķēt</string>
+    <string name="authentication_not_configured">Biometriskā autentifikācija šajā ierīcē nav pieejama</string>
+    <string name="authentication_mode_unavailable">Autentifikācijas režīms %s jūsu ierīcē nav pieejams.</string>
+    <string name="authentication_request_title">Atbloķēt SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentifikators nav reģistrēts</string>
+    <string name="biometric_error_no_hardware">Autentifikatora aparatūra nav pieejama</string>
+
     <!-- Share -->
     <string name="sharing">Kopīgošana</string>
     <string name="share_target_enabled">Iespējot kopīgošanas mērķi</string>
@@ -395,5 +484,16 @@
     <string name="use_keyboard_type_command">Izmantot tastatūras teksta ievades komandu</string>
     <string name="custom_share_command">Pielāgota kopīgošanas komanda</string>
     <string name="share_command_placeholder">%s tiks aizstāts ar kopīgoto tekstu</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Atlasīt virsrakstu</string>
+    <string name="select_paragraph">Atlasīt rindkopu</string>
+    <string name="select_block">Atlasīt bloku</string>
+    <string name="select_quote">Atlasīt citātu</string>
+    <string name="select_list">Atlasīt sarakstu</string>
+    <string name="select_list_item">Atlasīt saraksta vienumu</string>
+    <string name="select_table_cell">Atlasīt tabulas šūnu</string>
+    <string name="select_table_row">Atlasīt tabulas rindu</string>
+    <string name="select_full_table">Atlasīt visu tabulu</string>
 
 </resources>

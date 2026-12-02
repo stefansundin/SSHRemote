@@ -8,7 +8,9 @@
     <string name="close">Tanca</string>
     <string name="error">Error</string>
     <string name="error_format">Error: %s</string>
+    <string name="error_code_format">Codi d\'error: %d</string>
     <string name="copy">Copia</string>
+    <string name="copied">Copiat</string>
     <string name="share">Comparteix</string>
     <string name="edit">Edita</string>
     <string name="delete">Suprimeix</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nom (opcional)</string>
     <string name="loading">S\'està carregant…</string>
     <string name="update">Actualitza</string>
+    <string name="merge">Combina</string>
     <string name="duplicate">Duplica</string>
     <string name="replace">Substitueix</string>
+    <string name="cont">Continua</string>
     <string name="permission_denied">Permís denegat</string>
     <string name="reset">Restableix</string>
     <string name="reset_to_default">Restableix per defecte</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">No s\'han trobat coincidències</string>
     <string name="search_match_position">Coincidència %1$d de %2$d</string>
     <string name="search_next_match">Coincidència següent</string>
+    <string name="retry">Torna-ho a provar</string>
+    <string name="check_for_updates">Comprova si hi ha actualitzacions</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosts</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Introduïu una contrasenya nova, o deixeu-ho buit per esborrar-la</string>
     <string name="optional_password_prompt">Opcional; se us demanarà si no es proporciona</string>
     <string name="optional">Opcional</string>
-    <string name="re_enter">Torna a introduir</string>
+    <string name="re_enter">Torna a introduir</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Canvia o esborra</string>
     <string name="unsaved_changes_title">Canvis sense desar</string>
     <string name="unsaved_changes_text">Voleu desar l\'host abans de sortir?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Seleccioneu un host</string>
     <string name="no_hosts_found">No s\'han trobat hosts</string>
+    <string name="discover_local_ssh_server">Descobreix servidor SSH local</string>
+    <string name="discover_ssh_server">Descobreix servidor SSH</string>
+    <string name="ssh_discovery_requirements_text">Per aparèixer al selector, el servidor ha d\'anunciar un servei SSH mitjançant mDNS/DNS-SD.\n\nA Linux, instal·leu i configureu Avahi perquè s\'anunciï _ssh._tcp. En altres sistemes, utilitzeu programari equivalent de descoberta de serveis compatible amb Bonjour.</string>
+    <string name="choose_a_device">Tria un dispositiu</string>
+    <string name="looking_for_devices">S\'estan cercant dispositius…</string>
+    <string name="no_devices_found">No s\'han trobat dispositius.</string>
+    <string name="bound_format">Vinculat a %1$s</string>
+    <string name="service_options">Opcions del servei</string>
+    <string name="service_options_text">Podeu actualitzar la informació del servei o desvincular-vos del servei.</string>
+    <string name="unbind">Desvincula</string>
+    <string name="service_updated">Servei actualitzat</string>
+    <string name="no_change_detected">No s\'ha detectat cap canvi</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Comandament</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Ordre suprimida</string>
     <string name="repeat_command_while_pressed">Repeteix l\'ordre mentre el botó estigui premut</string>
     <string name="long_press_command">Ordre de pulsació llarga</string>
+    <string name="tap_long_press_tab">Tocar / pulsació llarga</string>
+    <string name="press_release_tab">Prémer / deixar anar</string>
+    <string name="press_release_mode_description">Feu servir aquestes ordres per executar una acció quan es prem el botó i una altra quan es deixa anar.</string>
+    <string name="press_command">Ordre en prémer</string>
+    <string name="release_command">Ordre en deixar anar</string>
+    <string name="configure_physical_keys">Configura tecles físiques</string>
+    <string name="physical_key_bindings_description">Aquestes vinculacions només són actives a la pestanya Comandament.</string>
+    <string name="bind_physical_key">Vincula tecla física</string>
+    <string name="press_physical_key_now">Premeu una tecla física ara…</string>
+    <string name="tap_bound_key_to_remove">Toqueu una tecla vinculada per eliminar-la.</string>
+    <string name="rebind_physical_key_title">Tornar a vincular tecla física?</string>
+    <string name="rebind_physical_key_message">Aquesta tecla ja està vinculada a %1$s. La voleu vincular a %2$s en lloc d\'això?</string>
+    <string name="rebind">Torna a vincular</string>
+    <string name="command_is_not_a_tap_command">L\'ordre no és una ordre de toc.</string>
     <string name="key_title_format">Tecla: %s</string>
     <string name="fullscreen">Pantalla completa</string>
     <string name="exit_fullscreen">Surt de la pantalla completa</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Executa l\'ordre en segon pla</string>
     <string name="shortcut_label">Etiqueta de drecera</string>
     <string name="connecting">S\'està connectant…</string>
+    <string name="connected">Connectat</string>
+    <string name="disconnected">Desconnectat</string>
     <string name="executing_command">S\'està executant l\'ordre…</string>
     <string name="executing_on">S\'està executant a %s</string>
     <string name="sharing_to">S\'està compartint amb %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Error en llegir el volum. Instal·leu pactl.</string>
     <string name="volume_format">Volum: %s</string>
     <string name="volume_muted_format">Volum: %s (silenciat)</string>
+    <string name="allow_local_network_access">Permet l\'accés a la xarxa local</string>
+    <string name="local_network_access_permission_explanation">Aquest host és a la vostra xarxa local. Ara Android mostrarà una sol·licitud de permís preguntant si aquesta aplicació pot fer connexions a dispositius locals.\n\nToqueu \"Permet\" per continuar.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Enrere</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Comprovació estricta de la clau de l\'host</string>
     <string name="allow_password_prompting">Permet demanar contrasenya</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Claus SSH</string>
     <string name="ssh_key">Clau SSH</string>
     <string name="add_ssh_key">Afegeix clau SSH</string>
@@ -274,8 +311,38 @@
     <string name="haptic_custom">Personalitzada (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Mostra notificació</string>
+    <string name="reuse_shell_channel">Reutilitza el canal de shell</string>
+    <string name="reuse_shell_channel_subtitle">Millora el rendiment</string>
     <string name="keep_screen_on">Mantén la pantalla encesa</string>
+    <string name="show_when_locked">Mostra sobre la pantalla de bloqueig</string>
     <string name="security">Seguretat</string>
+    <string name="require_device_authentication">Requereix autenticació biomètrica</string>
+    <string name="require_device_authentication_subtitle">Requereix biometria cada vegada que s\'obre o es torna a l\'aplicació</string>
+    <string name="open_settings">Obre la configuració</string>
+    <string name="authentication_method">Mètode d\'autenticació</string>
+    <string name="authentication_method_biometric_preferred">Biometria preferida</string>
+    <string name="authentication_method_biometric_only">Només biometria</string>
+    <string name="authentication_method_biometric_class3_only">Només biometria de classe 3 (forta)</string>
+    <string name="authentication_method_device_credential_only">Només PIN/patró/contrasenya</string>
+    <string name="lock_after">Bloqueja després de</string>
+    <string name="lock_after_explanation">Durant quant de temps pot estar l\'aplicació en segon pla abans que es torni a requerir l\'autenticació.</string>
+    <string name="immediately">Immediatament</string>
+    <string name="never">Mai</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d segon</item>
+        <item quantity="many">%d segons</item>
+        <item quantity="other">%d segons</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="many">%d minuts</item>
+        <item quantity="other">%d minuts</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hora</item>
+        <item quantity="many">%d hores</item>
+        <item quantity="other">%d hores</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Gestiona claus SSH per a l\'autenticació</string>
     <string name="known_hosts">Hosts coneguts</string>
     <string name="known_hosts_subtitle">Gestiona claus i certificats d\'host de confiança</string>
@@ -336,7 +403,20 @@
     <string name="scan_qr_code_certificate_prompt">Escanegeu un codi QR per importar un certificat SSH</string>
     <string name="qr_code_content_description">Codi QR</string>
     <string name="import_settings_title">Importa configuració</string>
-    <string name="import_settings_text">En cas de conflictes amb hosts existents, voleu actualitzar o duplicar?\n\nTambé podeu triar Substitueix, que suprimirà tots els hosts existents.</string>
+    <string name="import_settings_merge_explanation">L\'opció Combina actualitza els hosts que coincideixen per ID intern. Tots els altres hosts importats s\'afegiran com a hosts nous.</string>
+    <string name="import_settings_no_hosts_text">Aquesta importació no conté cap host. Només s\'importaran la configuració i altres dades que no són hosts.</string>
+    <string name="import_settings_no_conflicts_text">Cap d\'aquests hosts no coincideix amb els vostres hosts existents.</string>
+    <string name="import_settings_replace_text">Podeu triar Substitueix per suprimir tots els hosts existents abans d\'importar.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Aquesta importació conté %d host.</item>
+        <item quantity="many">Aquesta importació conté %d hosts.</item>
+        <item quantity="other">Aquesta importació conté %d hosts.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Ja teniu %d d\'aquests hosts.</item>
+        <item quantity="many">Ja teniu %d d\'aquests hosts.</item>
+        <item quantity="other">Ja teniu %d d\'aquests hosts.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">S\'ha importat correctament %d host.</item>
         <item quantity="many">S\'han importat correctament %d hosts.</item>
@@ -347,7 +427,7 @@
     <string name="about_app">Quant a SSH Remote</string>
     <string name="app_version">Versió de l\'aplicació</string>
     <string name="author">Autor</string>
-    <string name="author_name">Desenvolupat per Stefan Sundin</string>
+    <string name="author_name">Desenvolupat per Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Dona</string>
     <string name="support_developer">Dona suport al desenvolupador</string>
     <string name="license">Llicència</string>
@@ -382,6 +462,15 @@
     <string name="shortcut_remote_control_key_not_found">L\'acció de la drecera ja no és compatible.</string>
     <string name="shortcut_save_changes_before_using">Deseu els canvis del comandament remot abans d\'utilitzar dreceres.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplicació bloquejada</string>
+    <string name="unlock">Desbloqueja</string>
+    <string name="authentication_not_configured">L\'autenticació biomètrica no està disponible en aquest dispositiu</string>
+    <string name="authentication_mode_unavailable">El mode d\'autenticació %s no està disponible al teu dispositiu.</string>
+    <string name="authentication_request_title">Desbloqueja SSH Remote</string>
+    <string name="biometric_error_none_enrolled">L\'autenticador no està registrat</string>
+    <string name="biometric_error_no_hardware">El maquinari de l\'autenticador no està present</string>
+
     <!-- Share -->
     <string name="sharing">Compartint</string>
     <string name="share_target_enabled">Activa el destí de compartició</string>
@@ -395,5 +484,16 @@
     <string name="use_keyboard_type_command">Fes servir l\'ordre d\'escriptura del teclat</string>
     <string name="custom_share_command">Ordre de compartició personalitzada</string>
     <string name="share_command_placeholder">%s se substituirà pel text compartit</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Selecciona encapçalament</string>
+    <string name="select_paragraph">Selecciona paràgraf</string>
+    <string name="select_block">Selecciona bloc</string>
+    <string name="select_quote">Selecciona cita</string>
+    <string name="select_list">Selecciona llista</string>
+    <string name="select_list_item">Selecciona element de llista</string>
+    <string name="select_table_cell">Selecciona cel·la de taula</string>
+    <string name="select_table_row">Selecciona fila de taula</string>
+    <string name="select_full_table">Selecciona taula completa</string>
 
 </resources>

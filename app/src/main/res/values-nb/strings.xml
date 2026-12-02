@@ -8,7 +8,9 @@
     <string name="close">Lukk</string>
     <string name="error">Feil</string>
     <string name="error_format">Feil: %s</string>
+    <string name="error_code_format">Feilkode: %d</string>
     <string name="copy">Kopier</string>
+    <string name="copied">Kopiert</string>
     <string name="share">Del</string>
     <string name="edit">Rediger</string>
     <string name="delete">Slett</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Navn (valgfritt)</string>
     <string name="loading">Laster…</string>
     <string name="update">Oppdater</string>
+    <string name="merge">Slå sammen</string>
     <string name="duplicate">Dupliser</string>
     <string name="replace">Erstatt</string>
+    <string name="cont">Fortsett</string>
     <string name="permission_denied">Tilgang nektet</string>
     <string name="reset">Tilbakestill</string>
     <string name="reset_to_default">Tilbakestill til standard</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Ingen treff funnet</string>
     <string name="search_match_position">Treff %1$d av %2$d</string>
     <string name="search_next_match">Neste treff</string>
+    <string name="retry">Prøv igjen</string>
+    <string name="check_for_updates">Se etter oppdateringer</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Verter</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Angi et nytt passord, eller la feltet stå tomt for å fjerne det</string>
     <string name="optional_password_prompt">Valgfritt, du blir bedt om det hvis det ikke er angitt</string>
     <string name="optional">Valgfritt</string>
-    <string name="re_enter">Skriv inn på nytt</string>
+    <string name="re_enter">Skriv inn på nytt</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Endre eller fjern</string>
     <string name="unsaved_changes_title">Ulagrede endringer</string>
     <string name="unsaved_changes_text">Vil du lagre verten før du går ut?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Velg en vert</string>
     <string name="no_hosts_found">Ingen verter funnet</string>
+    <string name="discover_local_ssh_server">Oppdag lokal SSH-server</string>
+    <string name="discover_ssh_server">Oppdag SSH-server</string>
+    <string name="ssh_discovery_requirements_text">Serveren må annonsere en SSH-tjeneste via mDNS/DNS-SD for å vises i velgeren.\n\nPå Linux, installer og konfigurer Avahi slik at _ssh._tcp annonseres. På andre systemer, bruk tilsvarende Bonjour-kompatibel programvare for tjenesteoppdagelse.</string>
+    <string name="choose_a_device">Velg en enhet</string>
+    <string name="looking_for_devices">Ser etter enheter…</string>
+    <string name="no_devices_found">Ingen enheter funnet.</string>
+    <string name="bound_format">Bundet til %1$s</string>
+    <string name="service_options">Tjenestealternativer</string>
+    <string name="service_options_text">Du kan oppdatere tjenesteinformasjon eller oppheve bindingen til tjenesten.</string>
+    <string name="unbind">Opphev binding</string>
+    <string name="service_updated">Tjeneste oppdatert</string>
+    <string name="no_change_detected">Ingen endring oppdaget</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Fjernkontroll</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Kommando slettet</string>
     <string name="repeat_command_while_pressed">Gjenta kommando mens knappen holdes inne</string>
     <string name="long_press_command">Langtrykkskommando</string>
+    <string name="tap_long_press_tab">Trykk / langt trykk</string>
+    <string name="press_release_tab">Trykk ned / slipp opp</string>
+    <string name="press_release_mode_description">Bruk disse kommandoene for å kjøre én handling når knappen trykkes ned og en annen når den slippes opp.</string>
+    <string name="press_command">Trykk-kommando</string>
+    <string name="release_command">Slipp-kommando</string>
+    <string name="configure_physical_keys">Konfigurer fysiske taster</string>
+    <string name="physical_key_bindings_description">Disse bindingene er bare aktive på Fjernkontroll-fanen.</string>
+    <string name="bind_physical_key">Bind fysisk tast</string>
+    <string name="press_physical_key_now">Trykk en fysisk tast nå…</string>
+    <string name="tap_bound_key_to_remove">Trykk på en bundet tast for å fjerne den.</string>
+    <string name="rebind_physical_key_title">Binde fysisk tast på nytt?</string>
+    <string name="rebind_physical_key_message">Denne tasten er allerede bundet til %1$s. Binde den til %2$s i stedet?</string>
+    <string name="rebind">Bind på nytt</string>
+    <string name="command_is_not_a_tap_command">Kommandoen er ikke en trykk-kommando.</string>
     <string name="key_title_format">Tast: %s</string>
     <string name="fullscreen">Fullskjerm</string>
     <string name="exit_fullscreen">Avslutt fullskjerm</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Kjør kommando i bakgrunnen</string>
     <string name="shortcut_label">Snarveietikett</string>
     <string name="connecting">Kobler til…</string>
+    <string name="connected">Tilkoblet</string>
+    <string name="disconnected">Frakoblet</string>
     <string name="executing_command">Kjører kommando…</string>
     <string name="executing_on">Kjører på %s</string>
     <string name="sharing_to">Deler til %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Feil ved lesing av volum. Installer pactl.</string>
     <string name="volume_format">Volum: %s</string>
     <string name="volume_muted_format">Volum: %s (dempet)</string>
+    <string name="allow_local_network_access">Tillat tilgang til lokalt nettverk</string>
+    <string name="local_network_access_permission_explanation">Denne verten er på ditt lokale nettverk. Android vil nå vise en tillatelsesforespørsel om denne appen skal få lov til å koble til lokale enheter.\n\nTrykk på "Tillat" for å fortsette.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Tilbake</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Streng kontroll av vertsnøkkel</string>
     <string name="allow_password_prompting">Tillat forespørsel om passord</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-nøkler</string>
     <string name="ssh_key">SSH-nøkkel</string>
     <string name="add_ssh_key">Legg til SSH-nøkkel</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Tilpasset (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Vis varsel</string>
+    <string name="reuse_shell_channel">Gjenbruk skallkanal</string>
+    <string name="reuse_shell_channel_subtitle">Forbedrer ytelsen</string>
     <string name="keep_screen_on">Hold skjermen på</string>
+    <string name="show_when_locked">Vis over låseskjermen</string>
     <string name="security">Sikkerhet</string>
+    <string name="require_device_authentication">Krev biometrisk autentisering</string>
+    <string name="require_device_authentication_subtitle">Krev biometri hver gang appen åpnes eller returneres til</string>
+    <string name="open_settings">Åpne innstillinger</string>
+    <string name="authentication_method">Autentiseringsmetode</string>
+    <string name="authentication_method_biometric_preferred">Biometri foretrukket</string>
+    <string name="authentication_method_biometric_only">Kun biometri</string>
+    <string name="authentication_method_biometric_class3_only">Kun biometri klasse 3 (sterk)</string>
+    <string name="authentication_method_device_credential_only">Kun PIN-kode/mønster/passord</string>
+    <string name="lock_after">Lås etter</string>
+    <string name="lock_after_explanation">Hvor lenge appen kan være i bakgrunnen før autentisering kreves igjen.</string>
+    <string name="immediately">Umiddelbart</string>
+    <string name="never">Aldri</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minutt</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Administrer SSH-nøkler for autentisering</string>
     <string name="known_hosts">Kjente verter</string>
     <string name="known_hosts_subtitle">Administrer pålitelige vertsnøkler og sertifikater</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skann QR-kode for å importere SSH-sertifikat</string>
     <string name="qr_code_content_description">QR-kode</string>
     <string name="import_settings_title">Importer innstillinger</string>
-    <string name="import_settings_text">Ved konflikter med eksisterende verter, vil du oppdatere eller duplisere?\n\nDu kan også velge Erstatt, som sletter alle eksisterende verter.</string>
+    <string name="import_settings_merge_explanation">Slå sammen oppdaterer verter som samsvarer på intern ID. Alle andre importerte verter legges til som nye verter.</string>
+    <string name="import_settings_no_hosts_text">Denne importen inneholder ingen verter. Bare innstillinger og andre ikke-vertdata blir importert.</string>
+    <string name="import_settings_no_conflicts_text">Ingen av disse vertene samsvarer med dine eksisterende verter.</string>
+    <string name="import_settings_replace_text">Du kan velge Erstatt for å slette alle eksisterende verter før import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Denne importen inneholder %d vert.</item>
+        <item quantity="other">Denne importen inneholder %d verter.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Du har allerede %d av disse vertene.</item>
+        <item quantity="other">Du har allerede %d av disse vertene.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Importerte %d vert.</item>
         <item quantity="other">Importerte %d verter.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Om SSH Remote</string>
     <string name="app_version">Appversjon</string>
     <string name="author">Forfatter</string>
-    <string name="author_name">Utviklet av Stefan Sundin</string>
+    <string name="author_name">Utviklet av Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Doner</string>
     <string name="support_developer">Støtt utvikleren</string>
     <string name="license">Lisens</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Snarveihandlingen støttes ikke lenger.</string>
     <string name="shortcut_save_changes_before_using">Lagre endringene i fjernkontrollen før du bruker snarveier.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App låst</string>
+    <string name="unlock">Lås opp</string>
+    <string name="authentication_not_configured">Biometrisk autentisering er ikke tilgjengelig på denne enheten</string>
+    <string name="authentication_mode_unavailable">Autentiseringsmodusen %s er ikke tilgjengelig på enheten din.</string>
+    <string name="authentication_request_title">Lås opp SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentisering er ikke registrert</string>
+    <string name="biometric_error_no_hardware">Maskinvare for autentisering finnes ikke</string>
+
     <!-- Share -->
     <string name="sharing">Deling</string>
     <string name="share_target_enabled">Aktiver delingsmål</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Bruk tastaturkommandoen for skriving</string>
     <string name="custom_share_command">Tilpasset delingskommando</string>
     <string name="share_command_placeholder">%s blir erstattet med den delte teksten</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Velg overskrift</string>
+    <string name="select_paragraph">Velg avsnitt</string>
+    <string name="select_block">Velg blokk</string>
+    <string name="select_quote">Velg sitat</string>
+    <string name="select_list">Velg liste</string>
+    <string name="select_list_item">Velg listeelement</string>
+    <string name="select_table_cell">Velg tabellcelle</string>
+    <string name="select_table_row">Velg tabellrad</string>
+    <string name="select_full_table">Velg hele tabellen</string>
 
 </resources>

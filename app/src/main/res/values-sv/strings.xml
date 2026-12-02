@@ -8,7 +8,9 @@
     <string name="close">Stäng</string>
     <string name="error">Fel</string>
     <string name="error_format">Fel: %s</string>
+    <string name="error_code_format">Felkod: %d</string>
     <string name="copy">Kopiera</string>
+    <string name="copied">Kopierat</string>
     <string name="share">Dela</string>
     <string name="edit">Redigera</string>
     <string name="delete">Ta bort</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Namn (valfritt)</string>
     <string name="loading">Läser in…</string>
     <string name="update">Uppdatera</string>
+    <string name="merge">Sammanfoga</string>
     <string name="duplicate">Duplicera</string>
     <string name="replace">Ersätt</string>
+    <string name="cont">Fortsätt</string>
     <string name="permission_denied">Behörighet nekad</string>
     <string name="reset">Återställ</string>
     <string name="reset_to_default">Återställ till standard</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Inga träffar hittades</string>
     <string name="search_match_position">Träff %1$d av %2$d</string>
     <string name="search_next_match">Nästa träff</string>
+    <string name="retry">Försök igen</string>
+    <string name="check_for_updates">Sök efter uppdateringar</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Värdar</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Ange ett nytt lösenord eller lämna tomt för att rensa det</string>
     <string name="optional_password_prompt">Valfritt, du blir ombedd att ange det om det inte anges</string>
     <string name="optional">Valfritt</string>
-    <string name="re_enter">Ange igen</string>
+    <string name="re_enter">Ange igen</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Ändra eller rensa</string>
     <string name="unsaved_changes_title">Osparade ändringar</string>
     <string name="unsaved_changes_text">Vill du spara värden innan du lämnar?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Välj en värd</string>
     <string name="no_hosts_found">Inga värdar hittades</string>
+    <string name="discover_local_ssh_server">Upptäck lokal SSH-server</string>
+    <string name="discover_ssh_server">Upptäck SSH-server</string>
+    <string name="ssh_discovery_requirements_text">Servern måste annonsera en SSH-tjänst via mDNS/DNS-SD för att visas i väljaren.\n\nPå Linux installerar och konfigurerar du Avahi så att _ssh._tcp annonseras. På andra system använder du motsvarande Bonjour-kompatibel programvara för tjänsteupptäckt.</string>
+    <string name="choose_a_device">Välj en enhet</string>
+    <string name="looking_for_devices">Söker efter enheter…</string>
+    <string name="no_devices_found">Inga enheter hittades.</string>
+    <string name="bound_format">Bunden till %1$s</string>
+    <string name="service_options">Tjänstalternativ</string>
+    <string name="service_options_text">Du kan uppdatera tjänstinformationen eller avbinda från tjänsten.</string>
+    <string name="unbind">Avbinda</string>
+    <string name="service_updated">Tjänsten uppdaterad</string>
+    <string name="no_change_detected">Ingen ändring upptäckt</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Fjärrkontroll</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Kommandot togs bort</string>
     <string name="repeat_command_while_pressed">Upprepa kommandot medan knappen hålls nedtryckt</string>
     <string name="long_press_command">Långtryckskommando</string>
+    <string name="tap_long_press_tab">Tryck / långtryck</string>
+    <string name="press_release_tab">Tryck ned / släpp</string>
+    <string name="press_release_mode_description">Använd dessa kommandon för att köra en åtgärd när knappen trycks ned och en annan när den släpps.</string>
+    <string name="press_command">Nedtryckningskommando</string>
+    <string name="release_command">Släppkommando</string>
+    <string name="configure_physical_keys">Konfigurera fysiska tangenter</string>
+    <string name="physical_key_bindings_description">Dessa bindningar är bara aktiva på fliken Fjärrkontroll.</string>
+    <string name="bind_physical_key">Bind fysisk tangent</string>
+    <string name="press_physical_key_now">Tryck en fysisk tangent nu…</string>
+    <string name="tap_bound_key_to_remove">Tryck på en bunden tangent för att ta bort den.</string>
+    <string name="rebind_physical_key_title">Binda om fysisk tangent?</string>
+    <string name="rebind_physical_key_message">Den här tangenten är redan bunden till %1$s. Vill du binda om den till %2$s i stället?</string>
+    <string name="rebind">Binda om</string>
+    <string name="command_is_not_a_tap_command">Kommandot är inte ett tryckkommando.</string>
     <string name="key_title_format">Tangent: %s</string>
     <string name="fullscreen">Helskärm</string>
     <string name="exit_fullscreen">Avsluta helskärm</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Kör kommandot i bakgrunden</string>
     <string name="shortcut_label">Genvägsetikett</string>
     <string name="connecting">Ansluter…</string>
+    <string name="connected">Ansluten</string>
+    <string name="disconnected">Frånkopplad</string>
     <string name="executing_command">Kör kommando…</string>
     <string name="executing_on">Kör på %s</string>
     <string name="sharing_to">Delar till %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Fel vid läsning av volym. Installera pactl.</string>
     <string name="volume_format">Volym: %s</string>
     <string name="volume_muted_format">Volym: %s (avstängd)</string>
+    <string name="allow_local_network_access">Tillåt åtkomst till lokalt nätverk</string>
+    <string name="local_network_access_permission_explanation">Den här värden finns i ditt lokala nätverk. Android kommer nu att visa en behörighetsdialog som frågar om den här appen ska få ansluta till lokala enheter.\n\nTryck på \"Tillåt\" för att fortsätta.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Bakåt</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Strikt kontroll av värdnyckel</string>
     <string name="allow_password_prompting">Tillåt lösenordsfrågor</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-nycklar</string>
     <string name="ssh_key">SSH-nyckel</string>
     <string name="add_ssh_key">Lägg till SSH-nyckel</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Anpassad (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Visa avisering</string>
+    <string name="reuse_shell_channel">Återanvänd shellkanal</string>
+    <string name="reuse_shell_channel_subtitle">Förbättrar prestandan</string>
     <string name="keep_screen_on">Håll skärmen på</string>
+    <string name="show_when_locked">Visa ovanpå låsskärmen</string>
     <string name="security">Säkerhet</string>
+    <string name="require_device_authentication">Kräv biometrisk autentisering</string>
+    <string name="require_device_authentication_subtitle">Kräv biometri varje gång appen öppnas eller återupptas</string>
+    <string name="open_settings">Öppna inställningar</string>
+    <string name="authentication_method">Autentiseringsmetod</string>
+    <string name="authentication_method_biometric_preferred">Biometri föredras</string>
+    <string name="authentication_method_biometric_only">Endast biometri</string>
+    <string name="authentication_method_biometric_class3_only">Endast biometri klass 3 (stark)</string>
+    <string name="authentication_method_device_credential_only">Endast PIN/mönster/lösenord</string>
+    <string name="lock_after">Lås efter</string>
+    <string name="lock_after_explanation">Hur länge appen kan vara i bakgrunden innan autentisering krävs igen.</string>
+    <string name="immediately">Omedelbart</string>
+    <string name="never">Aldrig</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Hantera SSH-nycklar för autentisering</string>
     <string name="known_hosts">Kända värdar</string>
     <string name="known_hosts_subtitle">Hantera betrodda värdnycklar och certifikat</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skanna QR-kod för att importera SSH-certifikat</string>
     <string name="qr_code_content_description">QR-kod</string>
     <string name="import_settings_title">Importera inställningar</string>
-    <string name="import_settings_text">Vid konflikter med befintliga värdar, vill du uppdatera eller duplicera?\n\nDu kan också välja Ersätt, vilket tar bort alla befintliga värdar.</string>
+    <string name="import_settings_merge_explanation">Sammanfogning uppdaterar värdar som matchar på internt ID. Alla andra importerade värdar läggs till som nya värdar.</string>
+    <string name="import_settings_no_hosts_text">Den här importen innehåller inga värdar. Endast inställningar och andra värdfria data importeras.</string>
+    <string name="import_settings_no_conflicts_text">Ingen av dessa värdar matchar dina befintliga värdar.</string>
+    <string name="import_settings_replace_text">Du kan välja Ersätt för att ta bort alla befintliga värdar innan import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Den här importen innehåller %d värd.</item>
+        <item quantity="other">Den här importen innehåller %d värdar.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Du har redan %d av dessa värdar.</item>
+        <item quantity="other">Du har redan %d av dessa värdar.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Importerade %d värd.</item>
         <item quantity="other">Importerade %d värdar.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Om SSH Remote</string>
     <string name="app_version">Appversion</string>
     <string name="author">Utvecklare</string>
-    <string name="author_name">Utvecklad av Stefan Sundin</string>
+    <string name="author_name">Utvecklad av Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Donera</string>
     <string name="support_developer">Stöd utvecklaren</string>
     <string name="license">Licens</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Genvägsåtgärden stöds inte längre.</string>
     <string name="shortcut_save_changes_before_using">Spara dina ändringar i fjärrkontrollen innan du använder genvägar.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Appen är låst</string>
+    <string name="unlock">Lås upp</string>
+    <string name="authentication_not_configured">Biometrisk autentisering är inte tillgänglig på den här enheten</string>
+    <string name="authentication_mode_unavailable">Autentiseringsläget %s är inte tillgängligt på din enhet.</string>
+    <string name="authentication_request_title">Lås upp SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentiseraren är inte registrerad</string>
+    <string name="biometric_error_no_hardware">Autentiserarens hårdvara saknas</string>
+
     <!-- Share -->
     <string name="sharing">Delning</string>
     <string name="share_target_enabled">Aktivera delningsmål</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Använd tangentbordets skrivkommando</string>
     <string name="custom_share_command">Anpassat delningskommando</string>
     <string name="share_command_placeholder">%s ersätts med den delade texten</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Välj rubrik</string>
+    <string name="select_paragraph">Välj stycke</string>
+    <string name="select_block">Välj block</string>
+    <string name="select_quote">Välj citat</string>
+    <string name="select_list">Välj lista</string>
+    <string name="select_list_item">Välj listobjekt</string>
+    <string name="select_table_cell">Välj tabellcell</string>
+    <string name="select_table_row">Välj tabellrad</string>
+    <string name="select_full_table">Välj hela tabellen</string>
 
 </resources>

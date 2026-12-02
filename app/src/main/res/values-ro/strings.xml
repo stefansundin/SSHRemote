@@ -8,7 +8,9 @@
     <string name="close">Închide</string>
     <string name="error">Eroare</string>
     <string name="error_format">Eroare: %s</string>
+    <string name="error_code_format">Cod de eroare: %d</string>
     <string name="copy">Copiază</string>
+    <string name="copied">Copiat</string>
     <string name="share">Partajează</string>
     <string name="edit">Editează</string>
     <string name="delete">Șterge</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Nume (opțional)</string>
     <string name="loading">Se încarcă…</string>
     <string name="update">Actualizează</string>
+    <string name="merge">Îmbină</string>
     <string name="duplicate">Duplică</string>
     <string name="replace">Înlocuiește</string>
+    <string name="cont">Continuă</string>
     <string name="permission_denied">Permisiune refuzată</string>
     <string name="reset">Resetează</string>
     <string name="reset_to_default">Resetează la valorile implicite</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Nu au fost găsite potriviri</string>
     <string name="search_match_position">Potrivirea %1$d din %2$d</string>
     <string name="search_next_match">Următoarea potrivire</string>
+    <string name="retry">Reîncearcă</string>
+    <string name="check_for_updates">Verifică actualizările</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Gazde</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Introdu o parolă nouă sau lasă gol pentru a o șterge</string>
     <string name="optional_password_prompt">Opțional, va fi cerută dacă nu este furnizată</string>
     <string name="optional">Opțional</string>
-    <string name="re_enter">Introdu din nou</string>
+    <string name="re_enter">Introdu din nou</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Modifică sau șterge</string>
     <string name="unsaved_changes_title">Modificări nesalvate</string>
     <string name="unsaved_changes_text">Vrei să salvezi gazda înainte de a pleca?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Selectează o gazdă</string>
     <string name="no_hosts_found">Nu au fost găsite gazde</string>
+    <string name="discover_local_ssh_server">Descoperă server SSH local</string>
+    <string name="discover_ssh_server">Descoperă server SSH</string>
+    <string name="ssh_discovery_requirements_text">Serverul trebuie să anunțe un serviciu SSH prin mDNS/DNS-SD pentru a apărea în selector.\n\nPe Linux, instalează și configurează Avahi astfel încât _ssh._tcp să fie anunțat. Pe alte sisteme, folosește software echivalent de descoperire servicii compatibil Bonjour.</string>
+    <string name="choose_a_device">Alege un dispozitiv</string>
+    <string name="looking_for_devices">Se caută dispozitive…</string>
+    <string name="no_devices_found">Nu au fost găsite dispozitive.</string>
+    <string name="bound_format">Asociat cu %1$s</string>
+    <string name="service_options">Opțiuni serviciu</string>
+    <string name="service_options_text">Poți reîmprospăta informațiile serviciului sau poți anula asocierea cu serviciul.</string>
+    <string name="unbind">Anulează asocierea</string>
+    <string name="service_updated">Serviciu actualizat</string>
+    <string name="no_change_detected">Nu s-au detectat schimbări</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Telecomandă</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Comandă ștearsă</string>
     <string name="repeat_command_while_pressed">Repetă comanda cât timp butonul este apăsat</string>
     <string name="long_press_command">Comandă la apăsare lungă</string>
+    <string name="tap_long_press_tab">Atingere / apăsare lungă</string>
+    <string name="press_release_tab">Apăsare / eliberare</string>
+    <string name="press_release_mode_description">Folosește aceste comenzi pentru a rula o acțiune când butonul este apăsat și alta când este eliberat.</string>
+    <string name="press_command">Comandă la apăsare</string>
+    <string name="release_command">Comandă la eliberare</string>
+    <string name="configure_physical_keys">Configurează tastele fizice</string>
+    <string name="physical_key_bindings_description">Aceste asocieri sunt active doar în fila Telecomandă.</string>
+    <string name="bind_physical_key">Asociază tastă fizică</string>
+    <string name="press_physical_key_now">Apasă acum o tastă fizică…</string>
+    <string name="tap_bound_key_to_remove">Atinge o tastă asociată pentru a o elimina.</string>
+    <string name="rebind_physical_key_title">Reasociezi tasta fizică?</string>
+    <string name="rebind_physical_key_message">Această tastă este deja asociată cu %1$s. Vrei să o reasociezi la %2$s în schimb?</string>
+    <string name="rebind">Reasociază</string>
+    <string name="command_is_not_a_tap_command">Comanda nu este o comandă de atingere.</string>
     <string name="key_title_format">Tastă: %s</string>
     <string name="fullscreen">Ecran complet</string>
     <string name="exit_fullscreen">Ieși din ecran complet</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Rulează comanda în fundal</string>
     <string name="shortcut_label">Eticheta comenzii rapide</string>
     <string name="connecting">Se conectează…</string>
+    <string name="connected">Conectat</string>
+    <string name="disconnected">Deconectat</string>
     <string name="executing_command">Se execută comanda…</string>
     <string name="executing_on">Se execută pe %s</string>
     <string name="sharing_to">Se partajează către %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Eroare la citirea volumului. Te rugăm să instalezi pactl.</string>
     <string name="volume_format">Volum: %s</string>
     <string name="volume_muted_format">Volum: %s (mut)</string>
+    <string name="allow_local_network_access">Permite accesul la rețeaua locală</string>
+    <string name="local_network_access_permission_explanation">Această gazdă este în rețeaua ta locală. Android va afișa acum o solicitare de permisiune prin care întreabă dacă această aplicație are voie să se conecteze la dispozitive locale.\n\nApasă "Permite" pentru a continua.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Înapoi</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Verificare strictă a cheii gazdei</string>
     <string name="allow_password_prompting">Permite solicitarea parolei</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Chei SSH</string>
     <string name="ssh_key">Cheie SSH</string>
     <string name="add_ssh_key">Adaugă cheie SSH</string>
@@ -274,8 +311,38 @@
     <string name="haptic_custom">Personalizat (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Afișează notificarea</string>
+    <string name="reuse_shell_channel">Reutilizează canalul shell</string>
+    <string name="reuse_shell_channel_subtitle">Îmbunătățește performanța</string>
     <string name="keep_screen_on">Menține ecranul pornit</string>
+    <string name="show_when_locked">Afișează deasupra ecranului de blocare</string>
     <string name="security">Securitate</string>
+    <string name="require_device_authentication">Solicită autentificare biometrică</string>
+    <string name="require_device_authentication_subtitle">Solicită biometrie ori de câte ori aplicația este deschisă sau readusă în prim-plan</string>
+    <string name="open_settings">Deschide setările</string>
+    <string name="authentication_method">Metodă de autentificare</string>
+    <string name="authentication_method_biometric_preferred">Biometrie preferată</string>
+    <string name="authentication_method_biometric_only">Doar biometrie</string>
+    <string name="authentication_method_biometric_class3_only">Doar biometrie clasa 3 (puternică)</string>
+    <string name="authentication_method_device_credential_only">Doar PIN/model/parolă</string>
+    <string name="lock_after">Blochează după</string>
+    <string name="lock_after_explanation">Cât timp poate rămâne aplicația în fundal înainte ca autentificarea să fie solicitată din nou.</string>
+    <string name="immediately">Imediat</string>
+    <string name="never">Niciodată</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+        <item quantity="other">%d de secunde</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d de minute</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d de ore</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Gestionează cheile SSH pentru autentificare</string>
     <string name="known_hosts">Gazde cunoscute</string>
     <string name="known_hosts_subtitle">Gestionează cheile și certificatele gazdelor de încredere</string>
@@ -336,7 +403,20 @@
     <string name="scan_qr_code_certificate_prompt">Scanează codul QR pentru a importa certificatul SSH</string>
     <string name="qr_code_content_description">Cod QR</string>
     <string name="import_settings_title">Importă setări</string>
-    <string name="import_settings_text">În caz de conflict cu gazdele existente, vrei să actualizezi sau să duplici?\n\nPoți alege și Înlocuiește, ceea ce va șterge toate gazdele existente.</string>
+    <string name="import_settings_merge_explanation">Îmbinarea actualizează gazdele care se potrivesc după ID intern. Toate celelalte gazde importate vor fi adăugate ca gazde noi.</string>
+    <string name="import_settings_no_hosts_text">Acest import nu conține gazde. Vor fi importate doar setările și alte date non-gazdă.</string>
+    <string name="import_settings_no_conflicts_text">Niciuna dintre aceste gazde nu se potrivește cu gazdele existente.</string>
+    <string name="import_settings_replace_text">Poți alege Înlocuiește pentru a șterge toate gazdele existente înainte de import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Acest import conține %d gazdă.</item>
+        <item quantity="few">Acest import conține %d gazde.</item>
+        <item quantity="other">Acest import conține %d de gazde.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Ai deja %d dintre aceste gazde.</item>
+        <item quantity="few">Ai deja %d dintre aceste gazde.</item>
+        <item quantity="other">Ai deja %d dintre aceste gazde.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">A fost importată cu succes %d gazdă.</item>
         <item quantity="few">Au fost importate cu succes %d gazde.</item>
@@ -347,7 +427,7 @@
     <string name="about_app">Despre SSH Remote</string>
     <string name="app_version">Versiunea aplicației</string>
     <string name="author">Autor</string>
-    <string name="author_name">Dezvoltat de Stefan Sundin</string>
+    <string name="author_name">Dezvoltat de Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Donează</string>
     <string name="support_developer">Sprijină dezvoltatorul</string>
     <string name="license">Licență</string>
@@ -382,6 +462,15 @@
     <string name="shortcut_remote_control_key_not_found">Acțiunea comenzii rapide nu mai este acceptată.</string>
     <string name="shortcut_save_changes_before_using">Te rugăm să salvezi modificările telecomenzii înainte de a folosi comenzile rapide.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplicație blocată</string>
+    <string name="unlock">Deblochează</string>
+    <string name="authentication_not_configured">Nu este disponibilă nicio autentificare acceptată pe dispozitiv. Încearcă să configurezi un PIN în setările dispozitivului.</string>
+    <string name="authentication_mode_unavailable">Modul de autentificare %s nu este disponibil pe dispozitivul tău.</string>
+    <string name="authentication_request_title">Deblochează SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentificatorul nu este înregistrat</string>
+    <string name="biometric_error_no_hardware">Hardware-ul autentificatorului nu este prezent</string>
+
     <!-- Share -->
     <string name="sharing">Partajare</string>
     <string name="share_target_enabled">Activează ținta de partajare</string>
@@ -395,5 +484,16 @@
     <string name="use_keyboard_type_command">Folosește comanda de introducere text de la tastatură</string>
     <string name="custom_share_command">Comandă de partajare personalizată</string>
     <string name="share_command_placeholder">%s va fi înlocuit cu textul partajat</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Selectează titlul</string>
+    <string name="select_paragraph">Selectează paragraful</string>
+    <string name="select_block">Selectează blocul</string>
+    <string name="select_quote">Selectează citatul</string>
+    <string name="select_list">Selectează lista</string>
+    <string name="select_list_item">Selectează elementul listei</string>
+    <string name="select_table_cell">Selectează celula tabelului</string>
+    <string name="select_table_row">Selectează rândul tabelului</string>
+    <string name="select_full_table">Selectează întregul tabel</string>
 
 </resources>

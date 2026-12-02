@@ -8,7 +8,9 @@
     <string name="close">დახურვა</string>
     <string name="error">შეცდომა</string>
     <string name="error_format">შეცდომა: %s</string>
+    <string name="error_code_format">შეცდომის კოდი: %d</string>
     <string name="copy">კოპირება</string>
+    <string name="copied">კოპირებულია</string>
     <string name="share">გაზიარება</string>
     <string name="edit">რედაქტირება</string>
     <string name="delete">წაშლა</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">სახელი (სურვილისამებრ)</string>
     <string name="loading">იტვირთება…</string>
     <string name="update">განახლება</string>
+    <string name="merge">შერწყმა</string>
     <string name="duplicate">დუბლირება</string>
     <string name="replace">ჩანაცვლება</string>
+    <string name="cont">გაგრძელება</string>
     <string name="permission_denied">წვდომა აკრძალულია</string>
     <string name="reset">განულება</string>
     <string name="reset_to_default">ნაგულისხმევზე დაბრუნება</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">დამთხვევები ვერ მოიძებნა</string>
     <string name="search_match_position">დამთხვევა %1$d / %2$d</string>
     <string name="search_next_match">შემდეგი დამთხვევა</string>
+    <string name="retry">ხელახლა ცდა</string>
+    <string name="check_for_updates">განახლებების შემოწმება</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ჰოსტები</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">შეიყვანეთ ახალი პაროლი, ან დატოვეთ ცარიელი მის გასასუფთავებლად</string>
     <string name="optional_password_prompt">სურვილისამებრ, თუ არ მიუთითებთ, მოთხოვნილი იქნება მოგვიანებით</string>
     <string name="optional">სურვილისამებრ</string>
-    <string name="re_enter">ხელახლა შეყვანა</string>
+    <string name="re_enter">ხელახლა შეყვანა</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">შეცვლა ან გასუფთავება</string>
     <string name="unsaved_changes_title">შეუნახავი ცვლილებები</string>
     <string name="unsaved_changes_text">გასვლამდე გსურთ ჰოსტის შენახვა?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">აირჩიეთ ჰოსტი</string>
     <string name="no_hosts_found">ჰოსტები ვერ მოიძებნა</string>
+    <string name="discover_local_ssh_server">ლოკალური SSH სერვერის აღმოჩენა</string>
+    <string name="discover_ssh_server">SSH სერვერის აღმოჩენა</string>
+    <string name="ssh_discovery_requirements_text">სერვერი რომ გამოჩნდეს არჩევის ფანჯარაში, მან mDNS/DNS-SD-ით უნდა გაავრცელოს SSH სერვისი.\n\nLinux-ზე დააყენეთ და მოარგეთ Avahi, რომ გამოცხადდეს _ssh._tcp. სხვა სისტემებზე გამოიყენეთ Bonjour-თან თავსებადი მსგავსი სერვისის აღმოჩენის პროგრამა.</string>
+    <string name="choose_a_device">აირჩიეთ მოწყობილობა</string>
+    <string name="looking_for_devices">მოწყობილობების ძებნა…</string>
+    <string name="no_devices_found">მოწყობილობები ვერ მოიძებნა.</string>
+    <string name="bound_format">მიბმულია %1$s-ზე</string>
+    <string name="service_options">სერვისის პარამეტრები</string>
+    <string name="service_options_text">შეგიძლიათ განაახლოთ სერვისის ინფორმაცია ან მოხსნათ სერვისთან მიბმა.</string>
+    <string name="unbind">მიბმის მოხსნა</string>
+    <string name="service_updated">სერვისი განახლდა</string>
+    <string name="no_change_detected">ცვლილება არ დაფიქსირდა</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">პულტი</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">ბრძანება წაიშალა</string>
     <string name="repeat_command_while_pressed">ბრძანების გამეორება ღილაკის დაჭერისას</string>
     <string name="long_press_command">ხანგრძლივი დაჭერის ბრძანება</string>
+    <string name="tap_long_press_tab">შეხება / ხანგრძლივი დაჭერა</string>
+    <string name="press_release_tab">დაჭერა / გაშვება</string>
+    <string name="press_release_mode_description">გამოიყენეთ ეს ბრძანებები, რათა ერთი მოქმედება შესრულდეს ღილაკზე დაჭერისას და მეორე — მისი გაშვებისას.</string>
+    <string name="press_command">დაჭერის ბრძანება</string>
+    <string name="release_command">გაშვების ბრძანება</string>
+    <string name="configure_physical_keys">ფიზიკური ღილაკების კონფიგურაცია</string>
+    <string name="physical_key_bindings_description">ეს მიბმები აქტიურია მხოლოდ პულტის ჩანართზე.</string>
+    <string name="bind_physical_key">ფიზიკური ღილაკის მიბმა</string>
+    <string name="press_physical_key_now">ახლა დააჭირეთ ფიზიკურ ღილაკს…</string>
+    <string name="tap_bound_key_to_remove">წასაშლელად შეეხეთ მიბმულ ღილაკს.</string>
+    <string name="rebind_physical_key_title">ფიზიკური ღილაკის ხელახლა მიბმა?</string>
+    <string name="rebind_physical_key_message">ეს ღილაკი უკვე მიბმულია %1$s-ზე. გსურთ, ამის ნაცვლად, %2$s-ზე მიაბათ?</string>
+    <string name="rebind">ხელახლა მიბმა</string>
+    <string name="command_is_not_a_tap_command">ბრძანება შეხების ბრძანება არ არის.</string>
     <string name="key_title_format">ღილაკი: %s</string>
     <string name="fullscreen">სრულ ეკრანზე</string>
     <string name="exit_fullscreen">სრული ეკრანიდან გასვლა</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">ბრძანების ფონურად გაშვება</string>
     <string name="shortcut_label">მალსახმობის იარლიყი</string>
     <string name="connecting">მიმდინარეობს დაკავშირება…</string>
+    <string name="connected">დაკავშირებულია</string>
+    <string name="disconnected">გათიშულია</string>
     <string name="executing_command">ბრძანება სრულდება…</string>
     <string name="executing_on">შესრულება ჰოსტზე: %s</string>
     <string name="sharing_to">გაზიარება ჰოსტზე: %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ხმის წაკითხვის შეცდომა. გთხოვთ, დააყენოთ pactl.</string>
     <string name="volume_format">ხმა: %s</string>
     <string name="volume_muted_format">ხმა: %s (დადუმებულია)</string>
+    <string name="allow_local_network_access">ლოკალურ ქსელზე წვდომის ნებართვა</string>
+    <string name="local_network_access_permission_explanation">ეს ჰოსტი თქვენს ლოკალურ ქსელშია. Android ახლა აჩვენებს ნებართვის ფანჯარას და გკითხავთ, შეიძლება თუ არა ამ აპს ლოკალურ მოწყობილობებთან დაკავშირება.\n\nგასაგრძელებლად შეეხეთ "Allow"-ს.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">უკან</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ჰოსტის გასაღების მკაცრი შემოწმება</string>
     <string name="allow_password_prompting">პაროლის მოთხოვნის ნებართვა</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH გასაღებები</string>
     <string name="ssh_key">SSH გასაღები</string>
     <string name="add_ssh_key">SSH გასაღების დამატება</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">მორგებული (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">შეტყობინების ჩვენება</string>
+    <string name="reuse_shell_channel">Shell არხის ხელახლა გამოყენება</string>
+    <string name="reuse_shell_channel_subtitle">ზრდის წარმადობას</string>
     <string name="keep_screen_on">ეკრანის ჩართული დატოვება</string>
+    <string name="show_when_locked">დაბლოკილ ეკრანზე ჩვენება</string>
     <string name="security">უსაფრთხოება</string>
+    <string name="require_device_authentication">ბიომეტრიული ავთენტიფიკაციის მოთხოვნა</string>
+    <string name="require_device_authentication_subtitle">მოითხოვე ბიომეტრია, როცა აპი იხსნება ან მასში ბრუნდებით</string>
+    <string name="open_settings">პარამეტრების გახსნა</string>
+    <string name="authentication_method">ავთენტიფიკაციის მეთოდი</string>
+    <string name="authentication_method_biometric_preferred">უპირატესად ბიომეტრიული</string>
+    <string name="authentication_method_biometric_only">მხოლოდ ბიომეტრიული</string>
+    <string name="authentication_method_biometric_class3_only">მხოლოდ მე-3 კლასის (ძლიერი) ბიომეტრიული</string>
+    <string name="authentication_method_device_credential_only">მხოლოდ PIN/ნიმუში/პაროლი</string>
+    <string name="lock_after">დაბლოკვა შემდეგ</string>
+    <string name="lock_after_explanation">რამდენ ხანს შეიძლება აპი ფონურ რეჟიმში იყოს, სანამ ავთენტიფიკაცია კვლავ მოგეთხოვებათ.</string>
+    <string name="immediately">დაუყოვნებლივ</string>
+    <string name="never">არასდროს</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d წამი</item>
+        <item quantity="other">%d წამი</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d წუთი</item>
+        <item quantity="other">%d წუთი</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d საათი</item>
+        <item quantity="other">%d საათი</item>
+    </plurals>
     <string name="ssh_keys_subtitle">ავტორიზაციისთვის SSH გასაღებების მართვა</string>
     <string name="known_hosts">ცნობილი ჰოსტები</string>
     <string name="known_hosts_subtitle">სანდო ჰოსტის გასაღებებისა და სერტიფიკატების მართვა</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">SSH სერტიფიკატის იმპორტისთვის დაასკანირეთ QR კოდი</string>
     <string name="qr_code_content_description">QR კოდი</string>
     <string name="import_settings_title">პარამეტრების იმპორტი</string>
-    <string name="import_settings_text">არსებულ ჰოსტებთან კონფლიქტის შემთხვევაში, გსურთ განახლება თუ დუბლირება?\n\nასევე შეგიძლიათ აირჩიოთ ჩანაცვლება, რაც ყველა არსებულ ჰოსტს წაშლის.</string>
+    <string name="import_settings_merge_explanation">Merge არსებულ ჰოსტებს განაახლებს, თუ მათი შიდა ID ემთხვევა. ყველა სხვა იმპორტირებული ჰოსტი დაემატება როგორც ახალი.</string>
+    <string name="import_settings_no_hosts_text">ამ იმპორტში ჰოსტები არ არის. იმპორტირდება მხოლოდ პარამეტრები და სხვა არაჰოსტური მონაცემები.</string>
+    <string name="import_settings_no_conflicts_text">ამ ჰოსტებიდან არცერთი არ ემთხვევა თქვენს არსებულ ჰოსტებს.</string>
+    <string name="import_settings_replace_text">შეგიძლიათ აირჩიოთ Replace, რათა იმპორტამდე ყველა არსებული ჰოსტი წაიშალოს.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">ამ იმპორტში არის %d ჰოსტი.</item>
+        <item quantity="other">ამ იმპორტში არის %d ჰოსტი.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">ამ ჰოსტებიდან %d უკვე გაქვთ.</item>
+        <item quantity="other">ამ ჰოსტებიდან %d უკვე გაქვთ.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">წარმატებით იმპორტირდა %d ჰოსტი.</item>
         <item quantity="other">წარმატებით იმპორტირდა %d ჰოსტი.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote-ის შესახებ</string>
     <string name="app_version">აპის ვერსია</string>
     <string name="author">ავტორი</string>
-    <string name="author_name">შემქმნელი: Stefan Sundin</string>
+    <string name="author_name">შემქმნელი: Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">შემოწირულობა</string>
     <string name="support_developer">დაუჭირეთ მხარი დეველოპერს</string>
     <string name="license">ლიცენზია</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">მალსახმობის მოქმედება აღარ არის მხარდაჭერილი.</string>
     <string name="shortcut_save_changes_before_using">მალსახმობების გამოყენებამდე გთხოვთ, შეინახოთ პულტის ცვლილებები.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">აპი დაბლოკილია</string>
+    <string name="unlock">განბლოკვა</string>
+    <string name="authentication_not_configured">ამ მოწყობილობაზე ბიომეტრიული ავთენტიფიკაცია მიუწვდომელია</string>
+    <string name="authentication_mode_unavailable">ავთენტიფიკაციის რეჟიმი %s თქვენს მოწყობილობაზე მიუწვდომელია.</string>
+    <string name="authentication_request_title">გახსენით SSH Remote</string>
+    <string name="biometric_error_none_enrolled">ავთენტიფიკატორი არ არის რეგისტრირებული</string>
+    <string name="biometric_error_no_hardware">ავთენტიფიკატორის აპარატურა არ არის</string>
+
     <!-- Share -->
     <string name="sharing">გაზიარება</string>
     <string name="share_target_enabled">გაზიარების სამიზნის ჩართვა</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">კლავიატურის ტექსტის აკრეფის ბრძანების გამოყენება</string>
     <string name="custom_share_command">მორგებული გაზიარების ბრძანება</string>
     <string name="share_command_placeholder">%s ჩანაცვლდება გაზიარებული ტექსტით</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">სათაურის მონიშვნა</string>
+    <string name="select_paragraph">აბზაცის მონიშვნა</string>
+    <string name="select_block">ბლოკის მონიშვნა</string>
+    <string name="select_quote">ციტატის მონიშვნა</string>
+    <string name="select_list">სიის მონიშვნა</string>
+    <string name="select_list_item">სიის ელემენტის მონიშვნა</string>
+    <string name="select_table_cell">ცხრილის უჯრის მონიშვნა</string>
+    <string name="select_table_row">ცხრილის მწკრივის მონიშვნა</string>
+    <string name="select_full_table">მთელი ცხრილის მონიშვნა</string>
 
 </resources>

@@ -8,7 +8,9 @@
     <string name="close">닫기</string>
     <string name="error">오류</string>
     <string name="error_format">오류: %s</string>
+    <string name="error_code_format">오류 코드: %d</string>
     <string name="copy">복사</string>
+    <string name="copied">복사됨</string>
     <string name="share">공유</string>
     <string name="edit">편집</string>
     <string name="delete">삭제</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">이름(선택 사항)</string>
     <string name="loading">불러오는 중…</string>
     <string name="update">업데이트</string>
+    <string name="merge">병합</string>
     <string name="duplicate">복제</string>
     <string name="replace">바꾸기</string>
+    <string name="cont">계속</string>
     <string name="permission_denied">권한이 거부되었습니다</string>
     <string name="reset">재설정</string>
     <string name="reset_to_default">기본값으로 재설정</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">일치하는 항목이 없습니다</string>
     <string name="search_match_position">%1$d개 중 %2$d번째 일치</string>
     <string name="search_next_match">다음 일치 항목</string>
+    <string name="retry">다시 시도</string>
+    <string name="check_for_updates">업데이트 확인</string>
 
     <!-- Hosts -->
     <string name="hosts_title">호스트</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">새 비밀번호를 입력하거나 비워 두어 삭제하세요</string>
     <string name="optional_password_prompt">선택 사항이며, 입력하지 않으면 나중에 요청됩니다</string>
     <string name="optional">선택 사항</string>
-    <string name="re_enter">다시 입력</string>
+    <string name="re_enter">다시 입력</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">변경 또는 지우기</string>
     <string name="unsaved_changes_title">저장되지 않은 변경사항</string>
     <string name="unsaved_changes_text">나가기 전에 호스트를 저장하시겠습니까?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">호스트 선택</string>
     <string name="no_hosts_found">호스트를 찾을 수 없습니다</string>
+    <string name="discover_local_ssh_server">로컬 SSH 서버 검색</string>
+    <string name="discover_ssh_server">SSH 서버 검색</string>
+    <string name="ssh_discovery_requirements_text">선택 목록에 표시되려면 서버가 mDNS/DNS-SD를 통해 SSH 서비스를 광고해야 합니다.\n\nLinux에서는 _ssh._tcp가 공지되도록 Avahi를 설치하고 구성하세요. 다른 시스템에서는 Bonjour 호환 서비스 검색 소프트웨어를 사용하세요.</string>
+    <string name="choose_a_device">장치 선택</string>
+    <string name="looking_for_devices">장치 찾는 중…</string>
+    <string name="no_devices_found">장치를 찾을 수 없습니다.</string>
+    <string name="bound_format">%1$s에 바인딩됨</string>
+    <string name="service_options">서비스 옵션</string>
+    <string name="service_options_text">서비스 정보를 새로고침하거나 서비스 바인딩을 해제할 수 있습니다.</string>
+    <string name="unbind">바인딩 해제</string>
+    <string name="service_updated">서비스가 업데이트되었습니다</string>
+    <string name="no_change_detected">변경 사항이 없습니다</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">리모컨</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">명령이 삭제되었습니다</string>
     <string name="repeat_command_while_pressed">버튼을 누르고 있는 동안 명령 반복</string>
     <string name="long_press_command">길게 누르기 명령</string>
+    <string name="tap_long_press_tab">탭 / 길게 누르기</string>
+    <string name="press_release_tab">누름 / 뗌</string>
+    <string name="press_release_mode_description">버튼을 누를 때 한 동작을, 버튼을 뗄 때 다른 동작을 실행하려면 이 명령을 사용하세요.</string>
+    <string name="press_command">누름 명령</string>
+    <string name="release_command">뗌 명령</string>
+    <string name="configure_physical_keys">물리 키 구성</string>
+    <string name="physical_key_bindings_description">이 바인딩은 리모컨 탭에서만 활성화됩니다.</string>
+    <string name="bind_physical_key">물리 키 바인딩</string>
+    <string name="press_physical_key_now">지금 물리 키를 누르세요…</string>
+    <string name="tap_bound_key_to_remove">바인딩된 키를 탭하여 제거하세요.</string>
+    <string name="rebind_physical_key_title">물리 키를 다시 바인딩할까요?</string>
+    <string name="rebind_physical_key_message">이 키는 이미 %1$s에 바인딩되어 있습니다. 대신 %2$s에 다시 바인딩할까요?</string>
+    <string name="rebind">다시 바인딩</string>
+    <string name="command_is_not_a_tap_command">명령이 탭 명령이 아닙니다.</string>
     <string name="key_title_format">키: %s</string>
     <string name="fullscreen">전체 화면</string>
     <string name="exit_fullscreen">전체 화면 종료</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">명령을 백그라운드에서 실행</string>
     <string name="shortcut_label">바로가기 라벨</string>
     <string name="connecting">연결 중…</string>
+    <string name="connected">연결됨</string>
+    <string name="disconnected">연결 끊김</string>
     <string name="executing_command">명령 실행 중…</string>
     <string name="executing_on">%s에서 실행 중</string>
     <string name="sharing_to">%s에 공유 중</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">볼륨을 읽는 중 오류가 발생했습니다. pactl을 설치해 주세요.</string>
     <string name="volume_format">볼륨: %s</string>
     <string name="volume_muted_format">볼륨: %s (음소거됨)</string>
+    <string name="allow_local_network_access">로컬 네트워크 접근 허용</string>
+    <string name="local_network_access_permission_explanation">이 호스트는 로컬 네트워크에 있습니다. 이제 Android가 이 앱이 로컬 장치에 연결해도 되는지 묻는 권한 프롬프트를 표시합니다.\n\n계속하려면 "Allow"를 탭하세요.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">뒤로</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">엄격한 호스트 키 검사</string>
     <string name="allow_password_prompting">비밀번호 입력 프롬프트 허용</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH 키</string>
     <string name="ssh_key">SSH 키</string>
     <string name="add_ssh_key">SSH 키 추가</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">사용자 지정 (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">알림 표시</string>
+    <string name="reuse_shell_channel">셸 채널 재사용</string>
+    <string name="reuse_shell_channel_subtitle">성능 향상</string>
     <string name="keep_screen_on">화면 켜짐 유지</string>
+    <string name="show_when_locked">잠금 화면 위에 표시</string>
     <string name="security">보안</string>
+    <string name="require_device_authentication">생체 인증 필요</string>
+    <string name="require_device_authentication_subtitle">앱을 열거나 다시 돌아올 때마다 생체 인증을 요구</string>
+    <string name="open_settings">설정 열기</string>
+    <string name="authentication_method">인증 방법</string>
+    <string name="authentication_method_biometric_preferred">생체 인증 우선</string>
+    <string name="authentication_method_biometric_only">생체 인증만</string>
+    <string name="authentication_method_biometric_class3_only">생체 인증 클래스 3(강력)만</string>
+    <string name="authentication_method_device_credential_only">PIN/패턴/비밀번호만</string>
+    <string name="lock_after">다음 후 잠금</string>
+    <string name="lock_after_explanation">다시 인증이 필요해지기 전까지 앱이 백그라운드에 있을 수 있는 시간입니다.</string>
+    <string name="immediately">즉시</string>
+    <string name="never">안 함</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d초</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d분</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d시간</item>
+    </plurals>
     <string name="ssh_keys_subtitle">인증에 사용할 SSH 키 관리</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">신뢰할 수 있는 호스트 키와 인증서 관리</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">QR 코드를 스캔하여 SSH 인증서 가져오기</string>
     <string name="qr_code_content_description">QR 코드</string>
     <string name="import_settings_title">설정 가져오기</string>
-    <string name="import_settings_text">기존 호스트와 충돌하는 경우 업데이트할지, 복제할지 선택하시겠습니까?\n\n또한 바꾸기를 선택하면 기존 호스트가 모두 삭제됩니다.</string>
+    <string name="import_settings_merge_explanation">Merge는 내부 ID가 일치하는 기존 호스트를 업데이트합니다. 나머지 가져온 호스트는 새 호스트로 추가됩니다.</string>
+    <string name="import_settings_no_hosts_text">이 가져오기에는 호스트가 없습니다. 설정과 기타 비호스트 데이터만 가져옵니다.</string>
+    <string name="import_settings_no_conflicts_text">이 호스트들 중 기존 호스트와 일치하는 항목이 없습니다.</string>
+    <string name="import_settings_replace_text">가져오기 전에 기존 호스트를 모두 삭제하려면 Replace를 선택할 수 있습니다.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">이 가져오기에는 호스트 %d개가 있습니다.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">이 호스트 중 %d개는 이미 있습니다.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">호스트 %d개를 성공적으로 가져왔습니다.</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">SSH Remote 정보</string>
     <string name="app_version">앱 버전</string>
     <string name="author">개발자</string>
-    <string name="author_name">개발: Stefan Sundin</string>
+    <string name="author_name">개발: Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">후원</string>
     <string name="support_developer">개발자 후원</string>
     <string name="license">라이선스</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">이 바로가기 동작은 더 이상 지원되지 않습니다.</string>
     <string name="shortcut_save_changes_before_using">바로가기를 사용하기 전에 리모컨 변경사항을 저장해 주세요.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">앱이 잠겼습니다</string>
+    <string name="unlock">잠금 해제</string>
+    <string name="authentication_not_configured">이 기기에서는 생체 인증을 사용할 수 없습니다</string>
+    <string name="authentication_mode_unavailable">인증 모드 %s을(를) 기기에서 사용할 수 없습니다.</string>
+    <string name="authentication_request_title">SSH Remote 잠금 해제</string>
+    <string name="biometric_error_none_enrolled">인증 수단이 등록되지 않았습니다</string>
+    <string name="biometric_error_no_hardware">인증 하드웨어가 없습니다</string>
+
     <!-- Share -->
     <string name="sharing">공유</string>
     <string name="share_target_enabled">공유 대상 사용</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">키보드 입력 명령 사용</string>
     <string name="custom_share_command">사용자 지정 공유 명령</string>
     <string name="share_command_placeholder">%s가 공유된 텍스트로 대체됩니다</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">제목 선택</string>
+    <string name="select_paragraph">단락 선택</string>
+    <string name="select_block">블록 선택</string>
+    <string name="select_quote">인용문 선택</string>
+    <string name="select_list">목록 선택</string>
+    <string name="select_list_item">목록 항목 선택</string>
+    <string name="select_table_cell">표 셀 선택</string>
+    <string name="select_table_row">표 행 선택</string>
+    <string name="select_full_table">전체 표 선택</string>
 
 </resources>

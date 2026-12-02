@@ -8,7 +8,9 @@
     <string name="close">Փակել</string>
     <string name="error">Սխալ</string>
     <string name="error_format">Սխալ՝ %s</string>
+    <string name="error_code_format">Սխալի կոդ՝ %d</string>
     <string name="copy">Պատճենել</string>
+    <string name="copied">Պատճենվեց</string>
     <string name="share">Կիսվել</string>
     <string name="edit">Խմբագրել</string>
     <string name="delete">Ջնջել</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Անուն (ըստ ցանկության)</string>
     <string name="loading">Բեռնվում է…</string>
     <string name="update">Թարմացնել</string>
+    <string name="merge">Միավորել</string>
     <string name="duplicate">Կրկնօրինակել</string>
     <string name="replace">Փոխարինել</string>
+    <string name="cont">Շարունակել</string>
     <string name="permission_denied">Թույլտվությունը մերժված է</string>
     <string name="reset">Վերակայել</string>
     <string name="reset_to_default">Վերակայել լռելյայնին</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Համընկնումներ չեն գտնվել</string>
     <string name="search_match_position">Համընկնում %1$d / %2$d</string>
     <string name="search_next_match">Հաջորդ համընկնումը</string>
+    <string name="retry">Փորձել կրկին</string>
+    <string name="check_for_updates">Ստուգել թարմացումները</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Հոսթեր</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Մուտքագրեք նոր գաղտնաբառ կամ դատարկ թողեք՝ մաքրելու համար</string>
     <string name="optional_password_prompt">Ըստ ցանկության, եթե չի տրվել՝ կպահանջվի կապի ժամանակ</string>
     <string name="optional">Ըստ ցանկության</string>
-    <string name="re_enter">Կրկին մուտքագրել</string>
+    <string name="re_enter">Կրկին մուտքագրել</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Փոխել կամ մաքրել</string>
     <string name="unsaved_changes_title">Չպահպանված փոփոխություններ</string>
     <string name="unsaved_changes_text">Ցանկանու՞մ եք պահպանել հոսթը՝ նախքան դուրս գալը։</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Ընտրեք հոսթ</string>
     <string name="no_hosts_found">Հոսթեր չեն գտնվել</string>
+    <string name="discover_local_ssh_server">Հայտնաբերել տեղական SSH սերվեր</string>
+    <string name="discover_ssh_server">Հայտնաբերել SSH սերվեր</string>
+    <string name="ssh_discovery_requirements_text">Ընտրիչում երևալու համար սերվերը պետք է mDNS/DNS-SD միջոցով հայտարարի SSH ծառայություն։\n\nLinux-ում տեղադրեք և կարգավորեք Avahi, որպեսզի _ssh._tcp ծառայությունը հայտարարվի։ Այլ համակարգերում օգտագործեք համարժեք Bonjour-համատեղելի ծառայության հայտնաբերման ծրագիր։</string>
+    <string name="choose_a_device">Ընտրեք սարք</string>
+    <string name="looking_for_devices">Սարքերի որոնում…</string>
+    <string name="no_devices_found">Սարքեր չեն գտնվել։</string>
+    <string name="bound_format">Կապված է %1$s-ին</string>
+    <string name="service_options">Ծառայության ընտրանքներ</string>
+    <string name="service_options_text">Կարող եք թարմացնել ծառայության տեղեկատվությունը կամ անջատել կապը ծառայությունից։</string>
+    <string name="unbind">Ապակապել</string>
+    <string name="service_updated">Ծառայությունը թարմացվել է</string>
+    <string name="no_change_detected">Փոփոխություն չի հայտնաբերվել</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Հեռակառավարում</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Հրամանը ջնջվեց</string>
     <string name="repeat_command_while_pressed">Կրկնել հրամանը՝ կոճակը սեղմված պահելիս</string>
     <string name="long_press_command">Երկար սեղմման հրաման</string>
+    <string name="tap_long_press_tab">Հպում / երկար սեղմում</string>
+    <string name="press_release_tab">Սեղմել / բաց թողնել</string>
+    <string name="press_release_mode_description">Օգտագործեք այս հրամանները, որպեսզի կոճակը սեղմելիս կատարվի մի գործողություն, իսկ բաց թողնելիս՝ մեկ ուրիշը։</string>
+    <string name="press_command">Սեղմման հրաման</string>
+    <string name="release_command">Բաց թողնելու հրաման</string>
+    <string name="configure_physical_keys">Կարգավորել ֆիզիկական ստեղները</string>
+    <string name="physical_key_bindings_description">Այս կապակցումները ակտիվ են միայն Հեռակառավարում ներդիրում։</string>
+    <string name="bind_physical_key">Կապակցել ֆիզիկական ստեղն</string>
+    <string name="press_physical_key_now">Սեղմեք ֆիզիկական ստեղն հիմա…</string>
+    <string name="tap_bound_key_to_remove">Հեռացնելու համար հպեք կապակցված ստեղնին։</string>
+    <string name="rebind_physical_key_title">Վերակապակցե՞լ ֆիզիկական ստեղնը</string>
+    <string name="rebind_physical_key_message">Այս ստեղնն արդեն կապակցված է %1$s-ին։ Փոխարենը վերակապակցե՞լ այն %2$s-ին։</string>
+    <string name="rebind">Վերակապակցել</string>
+    <string name="command_is_not_a_tap_command">Հրամանը հպման հրաման չէ։</string>
     <string name="key_title_format">Ստեղն՝ %s</string>
     <string name="fullscreen">Ամբողջ էկրան</string>
     <string name="exit_fullscreen">Դուրս գալ ամբողջ էկրանից</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Գործարկել հրամանը հետնաշերտում</string>
     <string name="shortcut_label">Դյուրանցման պիտակ</string>
     <string name="connecting">Կապվում է…</string>
+    <string name="connected">Կապված</string>
+    <string name="disconnected">Անջատված</string>
     <string name="executing_command">Կատարվում է հրամանը…</string>
     <string name="executing_on">Կատարվում է %s-ի վրա</string>
     <string name="sharing_to">Կիսվում է %s-ի հետ</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Ձայնը կարդալիս սխալ։ Խնդրում ենք տեղադրել pactl։</string>
     <string name="volume_format">Ձայն՝ %s</string>
     <string name="volume_muted_format">Ձայն՝ %s (անջատված)</string>
+    <string name="allow_local_network_access">Թույլատրել տեղական ցանցի մուտքը</string>
+    <string name="local_network_access_permission_explanation">Այս հոսթը ձեր տեղական ցանցում է։ Android-ը հիմա կցուցադրի թույլտվության հարցում, թե արդյոք այս հավելվածին թույլատրել կապվել տեղական սարքերին։\n\nՇարունակելու համար հպեք "Allow"-ին։</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Հետ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Հոսթի բանալու խիստ ստուգում</string>
     <string name="allow_password_prompting">Թույլատրել գաղտնաբառի հարցում</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH բանալիներ</string>
     <string name="ssh_key">SSH բանալի</string>
     <string name="add_ssh_key">Ավելացնել SSH բանալի</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Անհատական (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Ցույց տալ ծանուցումը</string>
+    <string name="reuse_shell_channel">Վերօգտագործել shell ալիքը</string>
+    <string name="reuse_shell_channel_subtitle">Բարելավում է արտադրողականությունը</string>
     <string name="keep_screen_on">Էկրանը մի անջատել</string>
+    <string name="show_when_locked">Ցուցադրել նաև կողպված էկրանին</string>
     <string name="security">Անվտանգություն</string>
+    <string name="require_device_authentication">Պահանջել կենսաչափական նույնականացում</string>
+    <string name="require_device_authentication_subtitle">Պահանջել կենսաչափություն ամեն անգամ, երբ հավելվածը բացվում է կամ վերադառնում է</string>
+    <string name="open_settings">Բացել կարգավորումները</string>
+    <string name="authentication_method">Նույնականացման եղանակ</string>
+    <string name="authentication_method_biometric_preferred">Նախընտրելի է կենսաչափականը</string>
+    <string name="authentication_method_biometric_only">Միայն կենսաչափական</string>
+    <string name="authentication_method_biometric_class3_only">Միայն կենսաչափական 3-րդ դասի (ուժեղ)</string>
+    <string name="authentication_method_device_credential_only">Միայն PIN/նախշ/գաղտնաբառ</string>
+    <string name="lock_after">Կողպել՝ հետո</string>
+    <string name="lock_after_explanation">Որքան ժամանակ հավելվածը կարող է մնալ ֆոնային ռեժիմում, մինչև նորից պահանջվի նույնականացում։</string>
+    <string name="immediately">Անմիջապես</string>
+    <string name="never">Երբեք</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d վայրկյան</item>
+        <item quantity="other">%d վայրկյան</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d րոպե</item>
+        <item quantity="other">%d րոպե</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ժամ</item>
+        <item quantity="other">%d ժամ</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Կառավարել SSH բանալիները նույնականացման համար</string>
     <string name="known_hosts">Հայտնի հոսթեր</string>
     <string name="known_hosts_subtitle">Կառավարել վստահելի հոսթի բանալիներն ու վկայագրերը</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Սկանավորեք QR կոդը՝ SSH վկայագիր ներմուծելու համար</string>
     <string name="qr_code_content_description">QR կոդ</string>
     <string name="import_settings_title">Ներմուծել կարգավորումներ</string>
-    <string name="import_settings_text">Գոյություն ունեցող հոսթեր հետ բախման դեպքում ցանկանում եք թարմացնել, թե՞ կրկնօրինակել։\n\nԿարող եք նաև ընտրել Փոխարինել, որը կջնջի բոլոր գոյություն ունեցող հոսթերը։</string>
+    <string name="import_settings_merge_explanation">Միավորումը թարմացնում է այն հոսթերը, որոնք համընկնում են ներքին ID-ով։ Մնացած ներմուծված հոսթերը կավելացվեն որպես նոր հոսթեր։</string>
+    <string name="import_settings_no_hosts_text">Այս ներմուծումը հոսթեր չի պարունակում։ Կներմուծվեն միայն կարգավորումները և այլ՝ ոչ հոսթային տվյալներ։</string>
+    <string name="import_settings_no_conflicts_text">Այս հոսթերից ոչ մեկը չի համընկնում ձեր առկա հոսթերի հետ։</string>
+    <string name="import_settings_replace_text">Ներմուծումից առաջ բոլոր առկա հոսթերը ջնջելու համար կարող եք ընտրել Փոխարինել։</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Այս ներմուծումը պարունակում է %d հոսթ։</item>
+        <item quantity="other">Այս ներմուծումը պարունակում է %d հոսթ։</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Դուք արդեն ունեք այս հոսթերից %d-ը։</item>
+        <item quantity="other">Դուք արդեն ունեք այս հոսթերից %d-ը։</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Հաջողությամբ ներմուծվեց %d հոսթ։</item>
         <item quantity="other">Հաջողությամբ ներմուծվեց %d հոսթ։</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote-ի մասին</string>
     <string name="app_version">Հավելվածի տարբերակ</string>
     <string name="author">Հեղինակ</string>
-    <string name="author_name">Մշակել է Stefan Sundin-ը</string>
+    <string name="author_name">Մշակել է Stefan Sundin-ը</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Նվիրաբերել</string>
     <string name="support_developer">Աջակցել մշակողին</string>
     <string name="license">Լիցենզիա</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Դյուրանցման գործողությունն այլևս չի աջակցվում։</string>
     <string name="shortcut_save_changes_before_using">Խնդրում ենք պահպանել հեռակառավարման փոփոխությունները՝ նախքան դյուրանցումներ օգտագործելը։</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Հավելվածը կողպված է</string>
+    <string name="unlock">Ապակողպել</string>
+    <string name="authentication_not_configured">Կենսաչափական նույնականացումը հասանելի չէ այս սարքում</string>
+    <string name="authentication_mode_unavailable">%s նույնականացման եղանակը հասանելի չէ ձեր սարքում։</string>
+    <string name="authentication_request_title">Ապակողպել SSH Remote-ը</string>
+    <string name="biometric_error_none_enrolled">Նույնականացնողը գրանցված չէ</string>
+    <string name="biometric_error_no_hardware">Նույնականացնողի սարքավորումը բացակայում է</string>
+
     <!-- Share -->
     <string name="sharing">Կիսում</string>
     <string name="share_target_enabled">Միացնել կիսման նպատակակետը</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Օգտագործել ստեղնաշարի մուտքագրման հրամանը</string>
     <string name="custom_share_command">Անհատական կիսման հրաման</string>
     <string name="share_command_placeholder">%s-ը կփոխարինվի կիսվող տեքստով</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Ընտրել վերնագիրը</string>
+    <string name="select_paragraph">Ընտրել պարբերությունը</string>
+    <string name="select_block">Ընտրել բլոկը</string>
+    <string name="select_quote">Ընտրել մեջբերումը</string>
+    <string name="select_list">Ընտրել ցանկը</string>
+    <string name="select_list_item">Ընտրել ցանկի տարրը</string>
+    <string name="select_table_cell">Ընտրել աղյուսակի բջիջը</string>
+    <string name="select_table_row">Ընտրել աղյուսակի տողը</string>
+    <string name="select_full_table">Ընտրել ամբողջ աղյուսակը</string>
 
 </resources>

@@ -8,7 +8,9 @@
     <string name="close">Luk</string>
     <string name="error">Fejl</string>
     <string name="error_format">Fejl: %s</string>
+    <string name="error_code_format">Fejlkode: %d</string>
     <string name="copy">Kopiér</string>
+    <string name="copied">Kopieret</string>
     <string name="share">Del</string>
     <string name="edit">Rediger</string>
     <string name="delete">Slet</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Navn (valgfrit)</string>
     <string name="loading">Indlæser…</string>
     <string name="update">Opdater</string>
+    <string name="merge">Flet</string>
     <string name="duplicate">Dupliker</string>
     <string name="replace">Erstat</string>
+    <string name="cont">Fortsæt</string>
     <string name="permission_denied">Adgang nægtet</string>
     <string name="reset">Nulstil</string>
     <string name="reset_to_default">Nulstil til standard</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Ingen resultater fundet</string>
     <string name="search_match_position">Match %1$d af %2$d</string>
     <string name="search_next_match">Næste match</string>
+    <string name="retry">Prøv igen</string>
+    <string name="check_for_updates">Søg efter opdateringer</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Værter</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Indtast en ny adgangskode, eller lad feltet være tomt for at rydde den</string>
     <string name="optional_password_prompt">Valgfrit, du bliver bedt om den, hvis den ikke er angivet</string>
     <string name="optional">Valgfrit</string>
-    <string name="re_enter">Indtast igen</string>
+    <string name="re_enter">Indtast igen</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Skift eller ryd</string>
     <string name="unsaved_changes_title">Ugemte ændringer</string>
     <string name="unsaved_changes_text">Vil du gemme værten, før du forlader siden?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Vælg en vært</string>
     <string name="no_hosts_found">Ingen værter fundet</string>
+    <string name="discover_local_ssh_server">Find lokal SSH-server</string>
+    <string name="discover_ssh_server">Find SSH-server</string>
+    <string name="ssh_discovery_requirements_text">Serveren skal annoncere en SSH-tjeneste via mDNS/DNS-SD for at blive vist i vælgeren.\n\nPå Linux skal du installere og konfigurere Avahi, så _ssh._tcp annonceres. På andre systemer skal du bruge tilsvarende Bonjour-kompatibel software til tjenesteopdagelse.</string>
+    <string name="choose_a_device">Vælg en enhed</string>
+    <string name="looking_for_devices">Søger efter enheder…</string>
+    <string name="no_devices_found">Ingen enheder fundet.</string>
+    <string name="bound_format">Bundet til %1$s</string>
+    <string name="service_options">Serviceindstillinger</string>
+    <string name="service_options_text">Du kan opdatere serviceoplysninger eller ophæve bindingen til tjenesten.</string>
+    <string name="unbind">Ophæv binding</string>
+    <string name="service_updated">Tjeneste opdateret</string>
+    <string name="no_change_detected">Ingen ændringer registreret</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Fjernbetjening</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Kommando slettet</string>
     <string name="repeat_command_while_pressed">Gentag kommando, mens knappen holdes nede</string>
     <string name="long_press_command">Kommando ved langt tryk</string>
+    <string name="tap_long_press_tab">Tryk / langt tryk</string>
+    <string name="press_release_tab">Tryk / slip</string>
+    <string name="press_release_mode_description">Brug disse kommandoer til at udføre én handling, når knappen trykkes ned, og en anden, når den slippes.</string>
+    <string name="press_command">Kommando ved tryk</string>
+    <string name="release_command">Kommando ved slip</string>
+    <string name="configure_physical_keys">Konfigurer fysiske taster</string>
+    <string name="physical_key_bindings_description">Disse bindinger er kun aktive på fanen Fjernbetjening.</string>
+    <string name="bind_physical_key">Bind fysisk tast</string>
+    <string name="press_physical_key_now">Tryk på en fysisk tast nu…</string>
+    <string name="tap_bound_key_to_remove">Tryk på en bundet tast for at fjerne den.</string>
+    <string name="rebind_physical_key_title">Genbind fysisk tast?</string>
+    <string name="rebind_physical_key_message">Denne tast er allerede bundet til %1$s. Vil du genbinde den til %2$s i stedet?</string>
+    <string name="rebind">Genbind</string>
+    <string name="command_is_not_a_tap_command">Kommandoen er ikke en trykkommando.</string>
     <string name="key_title_format">Tast: %s</string>
     <string name="fullscreen">Fuldskærm</string>
     <string name="exit_fullscreen">Afslut fuldskærm</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Kør kommando i baggrunden</string>
     <string name="shortcut_label">Genvejsetiket</string>
     <string name="connecting">Opretter forbindelse…</string>
+    <string name="connected">Forbundet</string>
+    <string name="disconnected">Afbrudt</string>
     <string name="executing_command">Udfører kommando…</string>
     <string name="executing_on">Udfører på %s</string>
     <string name="sharing_to">Deler til %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Fejl ved læsning af lydstyrke. Installer venligst pactl.</string>
     <string name="volume_format">Lydstyrke: %s</string>
     <string name="volume_muted_format">Lydstyrke: %s (lydløs)</string>
+    <string name="allow_local_network_access">Tillad adgang til lokalt netværk</string>
+    <string name="local_network_access_permission_explanation">Denne vært er på dit lokale netværk. Android viser nu en tilladelsesdialog, der spørger, om denne app må oprette forbindelser til lokale enheder.\n\nTryk på \"Tillad\" for at fortsætte.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Tilbage</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Streng kontrol af værtsnøgle</string>
     <string name="allow_password_prompting">Tillad anmodning om adgangskode</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH-nøgler</string>
     <string name="ssh_key">SSH-nøgle</string>
     <string name="add_ssh_key">Tilføj SSH-nøgle</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Brugerdefineret (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Vis notifikation</string>
+    <string name="reuse_shell_channel">Genbrug shell-kanal</string>
+    <string name="reuse_shell_channel_subtitle">Forbedrer ydeevnen</string>
     <string name="keep_screen_on">Hold skærmen tændt</string>
+    <string name="show_when_locked">Vis oven på låseskærmen</string>
     <string name="security">Sikkerhed</string>
+    <string name="require_device_authentication">Kræv biometrisk godkendelse</string>
+    <string name="require_device_authentication_subtitle">Kræv biometri hver gang appen åbnes eller der vendes tilbage til den</string>
+    <string name="open_settings">Åbn indstillinger</string>
+    <string name="authentication_method">Godkendelsesmetode</string>
+    <string name="authentication_method_biometric_preferred">Biometri foretrækkes</string>
+    <string name="authentication_method_biometric_only">Kun biometri</string>
+    <string name="authentication_method_biometric_class3_only">Kun biometri klasse 3 (stærk)</string>
+    <string name="authentication_method_device_credential_only">Kun PIN/mønster/adgangskode</string>
+    <string name="lock_after">Lås efter</string>
+    <string name="lock_after_explanation">Hvor længe appen må være i baggrunden, før godkendelse kræves igen.</string>
+    <string name="immediately">Straks</string>
+    <string name="never">Aldrig</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Administrer SSH-nøgler til godkendelse</string>
     <string name="known_hosts">Kendte værter</string>
     <string name="known_hosts_subtitle">Administrer betroede værtsnøgler og certifikater</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Scan QR-kode for at importere SSH-certifikat</string>
     <string name="qr_code_content_description">QR-kode</string>
     <string name="import_settings_title">Importér indstillinger</string>
-    <string name="import_settings_text">Hvis der er konflikter med eksisterende værter, vil du så opdatere eller duplikere?\n\nDu kan også vælge Erstat, som sletter alle eksisterende værter.</string>
+    <string name="import_settings_merge_explanation">Flet opdaterer værter, der matcher efter internt ID. Alle andre importerede værter tilføjes som nye værter.</string>
+    <string name="import_settings_no_hosts_text">Denne import indeholder ingen værter. Kun indstillinger og andre data, der ikke er værtsdata, importeres.</string>
+    <string name="import_settings_no_conflicts_text">Ingen af disse værter matcher dine eksisterende værter.</string>
+    <string name="import_settings_replace_text">Du kan vælge Erstat for at slette alle eksisterende værter før import.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Denne import indeholder %d vært.</item>
+        <item quantity="other">Denne import indeholder %d værter.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Du har allerede %d af disse værter.</item>
+        <item quantity="other">Du har allerede %d af disse værter.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Importerede %d vært.</item>
         <item quantity="other">Importerede %d værter.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Om SSH Remote</string>
     <string name="app_version">Appversion</string>
     <string name="author">Forfatter</string>
-    <string name="author_name">Udviklet af Stefan Sundin</string>
+    <string name="author_name">Udviklet af Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Donér</string>
     <string name="support_developer">Støt udvikleren</string>
     <string name="license">Licens</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Genvejshandlingen understøttes ikke længere.</string>
     <string name="shortcut_save_changes_before_using">Gem venligst dine ændringer af fjernbetjeningen, før du bruger genveje.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">App låst</string>
+    <string name="unlock">Lås op</string>
+    <string name="authentication_not_configured">Biometrisk godkendelse er ikke tilgængelig på denne enhed</string>
+    <string name="authentication_mode_unavailable">Godkendelsestilstanden %s er ikke tilgængelig på din enhed.</string>
+    <string name="authentication_request_title">Lås SSH Remote op</string>
+    <string name="biometric_error_none_enrolled">Godkenderen er ikke registreret</string>
+    <string name="biometric_error_no_hardware">Godkenderhardware er ikke til stede</string>
+
     <!-- Share -->
     <string name="sharing">Deling</string>
     <string name="share_target_enabled">Aktivér delingsmål</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Brug tastaturkommandoen til tekstindtastning</string>
     <string name="custom_share_command">Brugerdefineret delingskommando</string>
     <string name="share_command_placeholder">%s erstattes med den delte tekst</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Vælg overskrift</string>
+    <string name="select_paragraph">Vælg afsnit</string>
+    <string name="select_block">Vælg blok</string>
+    <string name="select_quote">Vælg citat</string>
+    <string name="select_list">Vælg liste</string>
+    <string name="select_list_item">Vælg listepunkt</string>
+    <string name="select_table_cell">Vælg tabelcelle</string>
+    <string name="select_table_row">Vælg tabelrække</string>
+    <string name="select_full_table">Vælg hele tabellen</string>
 
 </resources>

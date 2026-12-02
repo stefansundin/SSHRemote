@@ -8,7 +8,9 @@
     <string name="close">Mbyll</string>
     <string name="error">Gabim</string>
     <string name="error_format">Gabim: %s</string>
+    <string name="error_code_format">Kodi i gabimit: %d</string>
     <string name="copy">Kopjo</string>
+    <string name="copied">U kopjua</string>
     <string name="share">Ndaj</string>
     <string name="edit">Ndrysho</string>
     <string name="delete">Fshi</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Emri (opsional)</string>
     <string name="loading">Duke u ngarkuar…</string>
     <string name="update">Përditëso</string>
+    <string name="merge">Bashko</string>
     <string name="duplicate">Dubliko</string>
     <string name="replace">Zëvendëso</string>
+    <string name="cont">Vazhdo</string>
     <string name="permission_denied">Leja u mohua</string>
     <string name="reset">Rivendos</string>
     <string name="reset_to_default">Rivendos te parazgjedhja</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Nuk u gjet asnjë përputhje</string>
     <string name="search_match_position">Përputhja %1$d nga %2$d</string>
     <string name="search_next_match">Përputhja tjetër</string>
+    <string name="retry">Provo përsëri</string>
+    <string name="check_for_updates">Kontrollo për përditësime</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hostet</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Futni një fjalëkalim të ri ose lëreni bosh për ta pastruar</string>
     <string name="optional_password_prompt">Opsionale, do të kërkohet nëse nuk jepet</string>
     <string name="optional">Opsional</string>
-    <string name="re_enter">Rifute</string>
+    <string name="re_enter">Rifute</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Ndrysho ose pastro</string>
     <string name="unsaved_changes_title">Ndryshime të paruajtura</string>
     <string name="unsaved_changes_text">A dëshironi ta ruani hostin para se të dilni?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Zgjidh një host</string>
     <string name="no_hosts_found">Nuk u gjetën hoste</string>
+    <string name="discover_local_ssh_server">Gjej server SSH lokal</string>
+    <string name="discover_ssh_server">Gjej server SSH</string>
+    <string name="ssh_discovery_requirements_text">Që serveri të shfaqet në përzgjedhës, ai duhet të reklamojë një shërbim SSH përmes mDNS/DNS-SD.\n\nNë Linux, instaloni dhe konfiguroni Avahi që _ssh._tcp të shpallet. Në sisteme të tjera, përdorni software ekuivalent për zbulimin e shërbimeve, të përputhshëm me Bonjour.</string>
+    <string name="choose_a_device">Zgjidh një pajisje</string>
+    <string name="looking_for_devices">Po kërkohen pajisje…</string>
+    <string name="no_devices_found">Nuk u gjetën pajisje.</string>
+    <string name="bound_format">Lidhur me %1$s</string>
+    <string name="service_options">Opsionet e shërbimit</string>
+    <string name="service_options_text">Mund të rifreskoni informacionin e shërbimit ose të shkëputni lidhjen nga shërbimi.</string>
+    <string name="unbind">Shkëput lidhjen</string>
+    <string name="service_updated">Shërbimi u përditësua</string>
+    <string name="no_change_detected">Nuk u zbulua asnjë ndryshim</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Telekomandë</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komanda u fshi</string>
     <string name="repeat_command_while_pressed">Përsërite komandën sa kohë që butoni mbahet i shtypur</string>
     <string name="long_press_command">Komanda për shtypje të gjatë</string>
+    <string name="tap_long_press_tab">Prekje / shtypje e gjatë</string>
+    <string name="press_release_tab">Shtypje / lëshim</string>
+    <string name="press_release_mode_description">Përdorini këto komanda për të ekzekutuar një veprim kur butoni shtypet dhe një tjetër kur lirohet.</string>
+    <string name="press_command">Komanda e shtypjes</string>
+    <string name="release_command">Komanda e lëshimit</string>
+    <string name="configure_physical_keys">Konfiguro tastet fizike</string>
+    <string name="physical_key_bindings_description">Këto lidhje janë aktive vetëm te skeda Telekomandë.</string>
+    <string name="bind_physical_key">Lidh tast fizik</string>
+    <string name="press_physical_key_now">Shtyp tani një tast fizik…</string>
+    <string name="tap_bound_key_to_remove">Prek një tast të lidhur për ta hequr.</string>
+    <string name="rebind_physical_key_title">Të rilidhet tasti fizik?</string>
+    <string name="rebind_physical_key_message">Ky tast është tashmë i lidhur me %1$s. Ta rilidhësh me %2$s në vend të tij?</string>
+    <string name="rebind">Rilidh</string>
+    <string name="command_is_not_a_tap_command">Komanda nuk është komandë prekjeje.</string>
     <string name="key_title_format">Tasti: %s</string>
     <string name="fullscreen">Ekran i plotë</string>
     <string name="exit_fullscreen">Dil nga ekrani i plotë</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Ekzekuto komandën në sfond</string>
     <string name="shortcut_label">Etiketa e shkurtores</string>
     <string name="connecting">Po lidhet…</string>
+    <string name="connected">I lidhur</string>
+    <string name="disconnected">I shkëputur</string>
     <string name="executing_command">Po ekzekutohet komanda…</string>
     <string name="executing_on">Po ekzekutohet në %s</string>
     <string name="sharing_to">Po ndahet me %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Gabim gjatë leximit të volumit. Ju lutemi instaloni pactl.</string>
     <string name="volume_format">Volumi: %s</string>
     <string name="volume_muted_format">Volumi: %s (i heshtur)</string>
+    <string name="allow_local_network_access">Lejo qasje në rrjetin lokal</string>
+    <string name="local_network_access_permission_explanation">Ky host është në rrjetin tuaj lokal. Android tani do të shfaqë një kërkesë lejeje duke pyetur nëse ky aplikacion duhet të lejohet të lidhet me pajisje lokale.\n\nPrekni \"Lejo\" për të vazhduar.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Mbrapa</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Kontroll i rreptë i çelësit të hostit</string>
     <string name="allow_password_prompting">Lejo shfaqjen e kërkesës për fjalëkalim</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">Çelësat SSH</string>
     <string name="ssh_key">Çelësi SSH</string>
     <string name="add_ssh_key">Shto çelës SSH</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">E personalizuar (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Shfaq njoftimin</string>
+    <string name="reuse_shell_channel">Ripërdor kanalin shell</string>
+    <string name="reuse_shell_channel_subtitle">Përmirëson performancën</string>
     <string name="keep_screen_on">Mbaje ekranin ndezur</string>
+    <string name="show_when_locked">Shfaq mbi ekranin e kyçjes</string>
     <string name="security">Siguria</string>
+    <string name="require_device_authentication">Kërko autentifikim biometrik</string>
+    <string name="require_device_authentication_subtitle">Kërko biometrikë sa herë që aplikacioni hapet ose rikthehet</string>
+    <string name="open_settings">Hap cilësimet</string>
+    <string name="authentication_method">Metoda e autentifikimit</string>
+    <string name="authentication_method_biometric_preferred">Biometrik i preferuar</string>
+    <string name="authentication_method_biometric_only">Vetëm biometrik</string>
+    <string name="authentication_method_biometric_class3_only">Vetëm biometrik i klasës 3 (i fortë)</string>
+    <string name="authentication_method_device_credential_only">Vetëm PIN/motiv/fjalëkalim</string>
+    <string name="lock_after">Kyçe pas</string>
+    <string name="lock_after_explanation">Sa kohë mund të qëndrojë aplikacioni në sfond përpara se të kërkohet përsëri autentifikimi.</string>
+    <string name="immediately">Menjëherë</string>
+    <string name="never">Asnjëherë</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d sekondë</item>
+        <item quantity="other">%d sekonda</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minutë</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d orë</item>
+        <item quantity="other">%d orë</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Menaxhoni çelësat SSH për autentikim</string>
     <string name="known_hosts">Hostet e njohura</string>
     <string name="known_hosts_subtitle">Menaxhoni çelësat dhe certifikatat e besuara të hosteve</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Skanoni kodin QR për të importuar certifikatën SSH</string>
     <string name="qr_code_content_description">Kodi QR</string>
     <string name="import_settings_title">Importo cilësimet</string>
-    <string name="import_settings_text">Në rast konfliktesh me hostet ekzistuese, a dëshironi t\'i përditësoni apo t\'i dublikoni?\n\nMund të zgjidhni gjithashtu Zëvendëso, i cili do të fshijë të gjithë hostet ekzistues.</string>
+    <string name="import_settings_merge_explanation">Bashkimi përditëson hostet që përputhen sipas ID-së së brendshme. Të gjithë hostet e tjerë të importuar do të shtohen si hoste të reja.</string>
+    <string name="import_settings_no_hosts_text">Ky import nuk përmban hoste. Do të importohen vetëm cilësimet dhe të dhëna të tjera jo-host.</string>
+    <string name="import_settings_no_conflicts_text">Asnjë nga këto hoste nuk përputhet me hostet tuaja ekzistuese.</string>
+    <string name="import_settings_replace_text">Mund të zgjidhni Zëvendëso për të fshirë të gjitha hostet ekzistuese para importit.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Ky import përmban %d host.</item>
+        <item quantity="other">Ky import përmban %d hoste.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Ju tashmë keni %d nga këta hoste.</item>
+        <item quantity="other">Ju tashmë keni %d nga këta hoste.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">U importua me sukses %d host.</item>
         <item quantity="other">U importuan me sukses %d hoste.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Rreth SSH Remote</string>
     <string name="app_version">Versioni i aplikacionit</string>
     <string name="author">Autori</string>
-    <string name="author_name">Zhvilluar nga Stefan Sundin</string>
+    <string name="author_name">Zhvilluar nga Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Dhuroni</string>
     <string name="support_developer">Mbështetni zhvilluesin</string>
     <string name="license">Licenca</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Veprimi i shkurtores nuk mbështetet më.</string>
     <string name="shortcut_save_changes_before_using">Ju lutemi ruani ndryshimet e telekomandës para përdorimit të shkurtores.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplikacioni është i kyçur</string>
+    <string name="unlock">Zhblloko</string>
+    <string name="authentication_not_configured">Nuk ka autentifikim të mbështetur të pajisjes. Provo të konfigurosh një PIN te cilësimet e pajisjes.</string>
+    <string name="authentication_mode_unavailable">Mënyra e autentifikimit %s nuk është e disponueshme në pajisjen tënde.</string>
+    <string name="authentication_request_title">Zhblloko SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentifikuesi nuk është regjistruar</string>
+    <string name="biometric_error_no_hardware">Hardueri i autentifikuesit nuk është i pranishëm</string>
+
     <!-- Share -->
     <string name="sharing">Ndarja</string>
     <string name="share_target_enabled">Aktivizo objektivin e ndarjes</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Përdor komandën e shtypjes nga tastiera</string>
     <string name="custom_share_command">Komandë e personalizuar e ndarjes</string>
     <string name="share_command_placeholder">%s do të zëvendësohet me tekstin e ndarë</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Zgjidh titullin</string>
+    <string name="select_paragraph">Zgjidh paragrafin</string>
+    <string name="select_block">Zgjidh bllokun</string>
+    <string name="select_quote">Zgjidh citimin</string>
+    <string name="select_list">Zgjidh listën</string>
+    <string name="select_list_item">Zgjidh elementin e listës</string>
+    <string name="select_table_cell">Zgjidh qelizën e tabelës</string>
+    <string name="select_table_row">Zgjidh rreshtin e tabelës</string>
+    <string name="select_full_table">Zgjidh gjithë tabelën</string>
 
 </resources>

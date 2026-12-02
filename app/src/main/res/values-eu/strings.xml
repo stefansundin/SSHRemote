@@ -8,7 +8,9 @@
     <string name="close">Itxi</string>
     <string name="error">Errorea</string>
     <string name="error_format">Errorea: %s</string>
+    <string name="error_code_format">Errore-kodea: %d</string>
     <string name="copy">Kopiatu</string>
+    <string name="copied">Kopiatuta</string>
     <string name="share">Partekatu</string>
     <string name="edit">Editatu</string>
     <string name="delete">Ezabatu</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Izena (aukerakoa)</string>
     <string name="loading">Kargatzen…</string>
     <string name="update">Eguneratu</string>
+    <string name="merge">Bateratu</string>
     <string name="duplicate">Bikoiztu</string>
     <string name="replace">Ordeztu</string>
+    <string name="cont">Jarraitu</string>
     <string name="permission_denied">Baimena ukatua</string>
     <string name="reset">Berrezarri</string>
     <string name="reset_to_default">Berrezarri lehenetsira</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Ez da bat-etortzerik aurkitu</string>
     <string name="search_match_position">%1$d / %2$d bat-etortzea</string>
     <string name="search_next_match">Hurrengo bat-etortzea</string>
+    <string name="retry">Saiatu berriro</string>
+    <string name="check_for_updates">Bilatu eguneraketak</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Ostalariak</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Sartu pasahitz berria, edo utzi hutsik kentzeko</string>
     <string name="optional_password_prompt">Aukerakoa; eman ezean gero eskatuko da</string>
     <string name="optional">Aukerakoa</string>
-    <string name="re_enter">Idatzi berriro</string>
+    <string name="re_enter">Idatzi berriro</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Aldatu edo garbitu</string>
     <string name="unsaved_changes_title">Gorde gabeko aldaketak</string>
     <string name="unsaved_changes_text">Irten aurretik ostalaria gorde nahi duzu?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Hautatu ostalari bat</string>
     <string name="no_hosts_found">Ez da ostalaririk aurkitu</string>
+    <string name="discover_local_ssh_server">Aurkitu SSH zerbitzari lokala</string>
+    <string name="discover_ssh_server">Aurkitu SSH zerbitzaria</string>
+    <string name="ssh_discovery_requirements_text">Zerbitzariak SSH zerbitzu bat iragarri behar du mDNS/DNS-SD bidez hautatzailean agertzeko.\n\nLinuxen, instalatu eta konfiguratu Avahi _ssh._tcp iragar dadin. Beste sistemetan, erabili Bonjour-ekin bateragarria den zerbitzu-aurkikuntza software baliokidea.</string>
+    <string name="choose_a_device">Aukeratu gailu bat</string>
+    <string name="looking_for_devices">Gailuak bilatzen…</string>
+    <string name="no_devices_found">Ez da gailurik aurkitu.</string>
+    <string name="bound_format">%1$s-ra lotuta</string>
+    <string name="service_options">Zerbitzu-aukerak</string>
+    <string name="service_options_text">Zerbitzuaren informazioa freskatu edo zerbitzutik lotura kendu dezakezu.</string>
+    <string name="unbind">Deslotu</string>
+    <string name="service_updated">Zerbitzua eguneratu da</string>
+    <string name="no_change_detected">Ez da aldaketarik detektatu</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Urrunekoa</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Komandoa ezabatuta</string>
     <string name="repeat_command_while_pressed">Errepikatu komandoa botoia sakatuta dagoen bitartean</string>
     <string name="long_press_command">Sakatze luzeko komandoa</string>
+    <string name="tap_long_press_tab">Ukitu / sakatze luzea</string>
+    <string name="press_release_tab">Sakatu / askatu</string>
+    <string name="press_release_mode_description">Erabili komando hauek ekintza bat botoia sakatzean exekutatzeko eta beste bat askatzean.</string>
+    <string name="press_command">Sakatze-komandoa</string>
+    <string name="release_command">Askatze-komandoa</string>
+    <string name="configure_physical_keys">Konfiguratu tekla fisikoak</string>
+    <string name="physical_key_bindings_description">Lotura hauek Urrunekoa fitxan bakarrik daude aktibo.</string>
+    <string name="bind_physical_key">Lotu tekla fisikoa</string>
+    <string name="press_physical_key_now">Sakatu orain tekla fisiko bat…</string>
+    <string name="tap_bound_key_to_remove">Ukitu lotutako tekla bat kentzeko.</string>
+    <string name="rebind_physical_key_title">Tekla fisikoa berriro lotu?</string>
+    <string name="rebind_physical_key_message">Tekla hau dagoeneko %1$s-ri lotuta dago. %2$s-ri lotu nahi duzu ordez?</string>
+    <string name="rebind">Berriro lotu</string>
+    <string name="command_is_not_a_tap_command">Komandoa ez da ukitze-komando bat.</string>
     <string name="key_title_format">Tekla: %s</string>
     <string name="fullscreen">Pantaila osoa</string>
     <string name="exit_fullscreen">Irten pantaila osotik</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Exekutatu komandoa atzeko planoan</string>
     <string name="shortcut_label">Lasterbidearen etiketa</string>
     <string name="connecting">Konektatzen…</string>
+    <string name="connected">Konektatuta</string>
+    <string name="disconnected">Deskonektatuta</string>
     <string name="executing_command">Komandoa exekutatzen…</string>
     <string name="executing_on">Exekutatzen %s ostalarian</string>
     <string name="sharing_to">Partekatzen %s ostalarira</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Errorea bolumena irakurtzean. Instalatu pactl mesedez.</string>
     <string name="volume_format">Bolumena: %s</string>
     <string name="volume_muted_format">Bolumena: %s (mutututa)</string>
+    <string name="allow_local_network_access">Baimendu sare lokaleko sarbidea</string>
+    <string name="local_network_access_permission_explanation">Ostalari hau zure sare lokalean dago. Android-ek baimen-eskaera bat erakutsiko du orain, aplikazio honek gailu lokalekin konektatzeko baimena duen galdetuz.\n\nSakatu \"Baimendu\" jarraitzeko.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Atzera</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Ostalari-gakoen egiaztapen zorrotza</string>
     <string name="allow_password_prompting">Baimendu pasahitza eskatzea</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH gakoak</string>
     <string name="ssh_key">SSH gakoa</string>
     <string name="add_ssh_key">Gehitu SSH gakoa</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Pertsonalizatua (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Erakutsi jakinarazpena</string>
+    <string name="reuse_shell_channel">Shell kanala berrerabili</string>
+    <string name="reuse_shell_channel_subtitle">Errendimendua hobetzen du</string>
     <string name="keep_screen_on">Mantendu pantaila piztuta</string>
+    <string name="show_when_locked">Erakutsi blokeo-pantailaren gainean</string>
     <string name="security">Segurtasuna</string>
+    <string name="require_device_authentication">Eskatu autentifikazio biometrikoa</string>
+    <string name="require_device_authentication_subtitle">Eskatu biometria aplikazioa irekitzen denean edo bertara itzultzean</string>
+    <string name="open_settings">Ireki ezarpenak</string>
+    <string name="authentication_method">Autentifikazio-metodoa</string>
+    <string name="authentication_method_biometric_preferred">Biometria lehenetsia</string>
+    <string name="authentication_method_biometric_only">Biometria soilik</string>
+    <string name="authentication_method_biometric_class3_only">3. klaseko (indartsua) biometria soilik</string>
+    <string name="authentication_method_device_credential_only">PIN/eredu/pasahitza soilik</string>
+    <string name="lock_after">Blokeatu ondoren</string>
+    <string name="lock_after_explanation">Zenbat denbora egon daitekeen aplikazioa atzeko planoan autentifikazioa berriro eskatu aurretik.</string>
+    <string name="immediately">Berehala</string>
+    <string name="never">Inoiz ez</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d segundo</item>
+        <item quantity="other">%d segundo</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minutu</item>
+        <item quantity="other">%d minutu</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ordu</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
     <string name="ssh_keys_subtitle">Kudeatu autentifikaziorako SSH gakoak</string>
     <string name="known_hosts">Ostalari ezagunak</string>
     <string name="known_hosts_subtitle">Kudeatu konfiantzazko ostalari-gakoak eta ziurtagiriak</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Eskaneatu QR kodea SSH ziurtagiria inportatzeko</string>
     <string name="qr_code_content_description">QR kodea</string>
     <string name="import_settings_title">Inportatu ezarpenak</string>
-    <string name="import_settings_text">Lehendik dauden ostalariekin gatazkarik badago, eguneratu ala bikoiztu nahi duzu?\n\nOrdeztu ere aukera dezakezu; horrek lehendik dauden ostalari guztiak ezabatuko ditu.</string>
+    <string name="import_settings_merge_explanation">Bateratzeak barne IDaren arabera bat datozen ostalariak eguneratzen ditu. Inportatutako beste ostalari guztiak ostalari berri gisa gehituko dira.</string>
+    <string name="import_settings_no_hosts_text">Inportazio honek ez du ostalaririk. Ezarpenak eta ostalariekin zerikusirik ez duten beste datuak bakarrik inportatuko dira.</string>
+    <string name="import_settings_no_conflicts_text">Ostalari hauetako bat ere ez dator bat zure egungo ostalariekin.</string>
+    <string name="import_settings_replace_text">Ordeztu aukera hauta dezakezu inportatu aurretik dauden ostalari guztiak ezabatzeko.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Inportazio honek ostalari %d dauka.</item>
+        <item quantity="other">Inportazio honek %d ostalari ditu.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Ostalari hauetako %d dagoeneko baduzu.</item>
+        <item quantity="other">Ostalari hauetako %d dagoeneko badituzu.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">%d ostalari ondo inportatu da.</item>
         <item quantity="other">%d ostalari ondo inportatu dira.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">SSH Remote-ri buruz</string>
     <string name="app_version">Aplikazioaren bertsioa</string>
     <string name="author">Egilea</string>
-    <string name="author_name">Stefan Sundin-ek garatua</string>
+    <string name="author_name">Stefan Sundin-ek garatua</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Eman dohaintza</string>
     <string name="support_developer">Babestu garatzailea</string>
     <string name="license">Lizentzia</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">Lasterbidearen ekintza jada ez da bateragarria.</string>
     <string name="shortcut_save_changes_before_using">Gorde zure urruneko kontrolaren aldaketak lasterbideak erabili aurretik.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Aplikazioa blokeatuta</string>
+    <string name="unlock">Desblokeatu</string>
+    <string name="authentication_not_configured">Autentifikazio biometrikoa ez dago erabilgarri gailu honetan</string>
+    <string name="authentication_mode_unavailable">%s autentifikazio-modua ez dago erabilgarri zure gailuan.</string>
+    <string name="authentication_request_title">Desblokeatu SSH Remote</string>
+    <string name="biometric_error_none_enrolled">Autentifikatzailea ez dago erregistratuta</string>
+    <string name="biometric_error_no_hardware">Autentifikatzailearen hardwarea ez dago</string>
+
     <!-- Share -->
     <string name="sharing">Partekatzea</string>
     <string name="share_target_enabled">Gaitu partekatzeko helmuga</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Erabili teklatuko idazketa komandoa</string>
     <string name="custom_share_command">Partekatze-komando pertsonalizatua</string>
     <string name="share_command_placeholder">%s partekatutako testuarekin ordezkatuko da</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Hautatu goiburua</string>
+    <string name="select_paragraph">Hautatu paragrafoa</string>
+    <string name="select_block">Hautatu blokea</string>
+    <string name="select_quote">Hautatu aipua</string>
+    <string name="select_list">Hautatu zerrenda</string>
+    <string name="select_list_item">Hautatu zerrendako elementua</string>
+    <string name="select_table_cell">Hautatu taulako gelaxka</string>
+    <string name="select_table_row">Hautatu taulako errenkada</string>
+    <string name="select_full_table">Hautatu taula osoa</string>
 
 </resources>

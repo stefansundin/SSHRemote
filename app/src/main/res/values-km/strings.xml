@@ -8,7 +8,9 @@
     <string name="close">បិទ</string>
     <string name="error">កំហុស</string>
     <string name="error_format">កំហុស៖ %s</string>
+    <string name="error_code_format">កូដកំហុស: %d</string>
     <string name="copy">ចម្លង</string>
+    <string name="copied">បានចម្លង</string>
     <string name="share">ចែករំលែក</string>
     <string name="edit">កែសម្រួល</string>
     <string name="delete">លុប</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">ឈ្មោះ (ស្រេចចិត្ត)</string>
     <string name="loading">កំពុងផ្ទុក…</string>
     <string name="update">ធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="merge">បញ្ចូលគ្នា</string>
     <string name="duplicate">ចម្លងទ្វេ</string>
     <string name="replace">ជំនួស</string>
+    <string name="cont">បន្ត</string>
     <string name="permission_denied">ត្រូវបានបដិសេធសិទ្ធិ</string>
     <string name="reset">កំណត់ឡើងវិញ</string>
     <string name="reset_to_default">កំណត់ទៅលំនាំដើមវិញ</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">រកមិនឃើញលទ្ធផលត្រូវគ្នា</string>
     <string name="search_match_position">លទ្ធផល %1$d នៃ %2$d</string>
     <string name="search_next_match">លទ្ធផលបន្ទាប់</string>
+    <string name="retry">ព្យាយាមម្តងទៀត</string>
+    <string name="check_for_updates">ពិនិត្យមើលការធ្វើបច្ចុប្បន្នភាព</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ម៉ាស៊ីនមេ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">បញ្ចូលពាក្យសម្ងាត់ថ្មី ឬទុកទទេដើម្បីសម្អាតវា</string>
     <string name="optional_password_prompt">ស្រេចចិត្ត ប្រសិនបើមិនផ្តល់ នឹងត្រូវសួរពេលក្រោយ</string>
     <string name="optional">ស្រេចចិត្ត</string>
-    <string name="re_enter">បញ្ចូលឡើងវិញ</string>
+    <string name="re_enter">បញ្ចូលឡើងវិញ</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">ផ្លាស់ប្តូរ ឬសម្អាត</string>
     <string name="unsaved_changes_title">ការផ្លាស់ប្តូរមិនទាន់បានរក្សាទុក</string>
     <string name="unsaved_changes_text">តើអ្នកចង់រក្សាទុកម៉ាស៊ីនមេមុននឹងចាកចេញទេ?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ជ្រើសរើសម៉ាស៊ីនមេ</string>
     <string name="no_hosts_found">រកមិនឃើញម៉ាស៊ីនមេ</string>
+    <string name="discover_local_ssh_server">ស្វែងរកម៉ាស៊ីនមេ SSH មូលដ្ឋាន</string>
+    <string name="discover_ssh_server">ស្វែងរកម៉ាស៊ីនមេ SSH</string>
+    <string name="ssh_discovery_requirements_text">ម៉ាស៊ីនមេត្រូវផ្សាយសេវា SSH តាមរយៈ mDNS/DNS-SD ដើម្បីបង្ហាញក្នុងបញ្ជីជ្រើសរើស។\n\nលើ Linux សូមដំឡើង និងកំណត់ Avahi ដើម្បីឱ្យ _ssh._tcp ត្រូវបានប្រកាស។ លើប្រព័ន្ធផ្សេងទៀត សូមប្រើកម្មវិធីស្វែងរកសេវា ដែលឆបគ្នាជាមួយ Bonjour។</string>
+    <string name="choose_a_device">ជ្រើសរើសឧបករណ៍</string>
+    <string name="looking_for_devices">កំពុងស្វែងរកឧបករណ៍…</string>
+    <string name="no_devices_found">រកមិនឃើញឧបករណ៍ទេ។</string>
+    <string name="bound_format">បានចងភ្ជាប់ទៅ %1$s</string>
+    <string name="service_options">ជម្រើសសេវា</string>
+    <string name="service_options_text">អ្នកអាចធ្វើបច្ចុប្បន្នភាពព័ត៌មានសេវា ឬផ្ដាច់ការចងភ្ជាប់ពីសេវានេះ។</string>
+    <string name="unbind">ផ្ដាច់ការចងភ្ជាប់</string>
+    <string name="service_updated">បានធ្វើបច្ចុប្បន្នភាពសេវា</string>
+    <string name="no_change_detected">មិនឃើញការផ្លាស់ប្តូរទេ</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">បញ្ជាពីចម្ងាយ</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">បានលុបពាក្យបញ្ជា</string>
     <string name="repeat_command_while_pressed">ធ្វើពាក្យបញ្ជាម្តងទៀត ខណៈពេលប៊ូតុងត្រូវបានចុច</string>
     <string name="long_press_command">ពាក្យបញ្ជាពេលចុចយូរ</string>
+    <string name="tap_long_press_tab">ចុច / ចុចយូរ</string>
+    <string name="press_release_tab">ចុចចុះ / លែង</string>
+    <string name="press_release_mode_description">ប្រើពាក្យបញ្ជាទាំងនេះ ដើម្បីដំណើរការសកម្មភាពមួយពេលចុចប៊ូតុងចុះ និងមួយផ្សេងទៀតពេលលែងប៊ូតុង។</string>
+    <string name="press_command">ពាក្យបញ្ជាពេលចុចចុះ</string>
+    <string name="release_command">ពាក្យបញ្ជាពេលលែង</string>
+    <string name="configure_physical_keys">កំណត់គ្រាប់ចុចផ្នែករឹង</string>
+    <string name="physical_key_bindings_description">ការចងភ្ជាប់ទាំងនេះសកម្មតែនៅផ្ទាំងបញ្ជាពីចម្ងាយប៉ុណ្ណោះ។</string>
+    <string name="bind_physical_key">ចងភ្ជាប់គ្រាប់ចុចផ្នែករឹង</string>
+    <string name="press_physical_key_now">សូមចុចគ្រាប់ចុចផ្នែករឹងឥឡូវនេះ…</string>
+    <string name="tap_bound_key_to_remove">ចុចគ្រាប់ចុចដែលបានចង ដើម្បីដកចេញ។</string>
+    <string name="rebind_physical_key_title">ចងភ្ជាប់គ្រាប់ចុចនេះឡើងវិញ?</string>
+    <string name="rebind_physical_key_message">គ្រាប់ចុចនេះបានចងភ្ជាប់ទៅ %1$s រួចហើយ។ តើចង់ចងវាទៅ %2$s ជំនួសទេ?</string>
+    <string name="rebind">ចងឡើងវិញ</string>
+    <string name="command_is_not_a_tap_command">ពាក្យបញ្ជានេះមិនមែនជាពាក្យបញ្ជាចុចទេ។</string>
     <string name="key_title_format">គ្រាប់ចុច៖ %s</string>
     <string name="fullscreen">ពេញអេក្រង់</string>
     <string name="exit_fullscreen">ចេញពីពេញអេក្រង់</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">ដំណើរការពាក្យបញ្ជានៅផ្ទៃខាងក្រោយ</string>
     <string name="shortcut_label">ស្លាកផ្លូវកាត់</string>
     <string name="connecting">កំពុងតភ្ជាប់…</string>
+    <string name="connected">បានភ្ជាប់</string>
+    <string name="disconnected">បានផ្ដាច់</string>
     <string name="executing_command">កំពុងប្រតិបត្តិពាក្យបញ្ជា…</string>
     <string name="executing_on">កំពុងប្រតិបត្តិនៅលើ %s</string>
     <string name="sharing_to">កំពុងចែករំលែកទៅ %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">កំហុសក្នុងការអានកម្រិតសម្លេង។ សូមដំឡើង pactl។</string>
     <string name="volume_format">កម្រិតសម្លេង៖ %s</string>
     <string name="volume_muted_format">កម្រិតសម្លេង៖ %s (បិទសម្លេង)</string>
+    <string name="allow_local_network_access">អនុញ្ញាតការចូលប្រើបណ្ដាញមូលដ្ឋាន</string>
+    <string name="local_network_access_permission_explanation">ម៉ាស៊ីនមេនេះស្ថិតនៅលើបណ្ដាញមូលដ្ឋានរបស់អ្នក។ Android នឹងបង្ហាញសំណើសិទ្ធិឥឡូវនេះ ដើម្បីសួរថាតើកម្មវិធីនេះអាចភ្ជាប់ទៅឧបករណ៍ក្នុងបណ្ដាញមូលដ្ឋានបានឬអត់។\n\nចុច "Allow" ដើម្បីបន្ត។</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">ថយក្រោយ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ការត្រួតពិនិត្យសោម៉ាស៊ីនមេយ៉ាងតឹងរ៉ឹង</string>
     <string name="allow_password_prompting">អនុញ្ញាតឱ្យសួរពាក្យសម្ងាត់</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">សោ SSH</string>
     <string name="ssh_key">សោ SSH</string>
     <string name="add_ssh_key">បន្ថែមសោ SSH</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">ផ្ទាល់ខ្លួន (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">បង្ហាញការជូនដំណឹង</string>
+    <string name="reuse_shell_channel">ប្រើឆានែល shell ឡើងវិញ</string>
+    <string name="reuse_shell_channel_subtitle">ជួយបង្កើនប្រសិទ្ធភាព</string>
     <string name="keep_screen_on">រក្សាអេក្រង់ឱ្យនៅបើក</string>
+    <string name="show_when_locked">បង្ហាញលើអេក្រង់ចាក់សោ</string>
     <string name="security">សុវត្ថិភាព</string>
+    <string name="require_device_authentication">ទាមទារការផ្ទៀងផ្ទាត់ជីវមាត្រ</string>
+    <string name="require_device_authentication_subtitle">ទាមទារជីវមាត្ររាល់ពេលបើកកម្មវិធី ឬត្រឡប់ចូលកម្មវិធីវិញ</string>
+    <string name="open_settings">បើកការកំណត់</string>
+    <string name="authentication_method">វិធីសាស្ត្រផ្ទៀងផ្ទាត់</string>
+    <string name="authentication_method_biometric_preferred">ចូលចិត្តជីវមាត្រ</string>
+    <string name="authentication_method_biometric_only">ជីវមាត្រតែប៉ុណ្ណោះ</string>
+    <string name="authentication_method_biometric_class3_only">ជីវមាត្រថ្នាក់ទី 3 (រឹងមាំ) តែប៉ុណ្ណោះ</string>
+    <string name="authentication_method_device_credential_only">PIN/លំនាំ/ពាក្យសម្ងាត់ តែប៉ុណ្ណោះ</string>
+    <string name="lock_after">ចាក់សោបន្ទាប់ពី</string>
+    <string name="lock_after_explanation">រយៈពេលដែលកម្មវិធីអាចស្ថិតនៅផ្ទៃខាងក្រោយ មុនពេលត្រូវការការផ្ទៀងផ្ទាត់ម្តងទៀត។</string>
+    <string name="immediately">ភ្លាមៗ</string>
+    <string name="never">កុំឱ្យសោះ</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d វិនាទី</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d នាទី</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ម៉ោង</item>
+    </plurals>
     <string name="ssh_keys_subtitle">គ្រប់គ្រងសោ SSH សម្រាប់ការផ្ទៀងផ្ទាត់</string>
     <string name="known_hosts">ម៉ាស៊ីនមេស្គាល់</string>
     <string name="known_hosts_subtitle">គ្រប់គ្រងសោម៉ាស៊ីនមេ និងវិញ្ញាបនបត្រដែលទុកចិត្ត</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">ស្កេនកូដ QR ដើម្បីនាំចូលវិញ្ញាបនបត្រ SSH</string>
     <string name="qr_code_content_description">កូដ QR</string>
     <string name="import_settings_title">នាំចូលការកំណត់</string>
-    <string name="import_settings_text">ក្នុងករណីមានការប៉ះទង្គិចជាមួយម៉ាស៊ីនមេដែលមានស្រាប់ តើអ្នកចង់ធ្វើបច្ចុប្បន្នភាព ឬចម្លងទ្វេ?\n\nអ្នកក៏អាចជ្រើសរើស ជំនួស ដែលនឹងលុបម៉ាស៊ីនមេទាំងអស់ដែលមានស្រាប់។</string>
+    <string name="import_settings_merge_explanation">Merge នឹងធ្វើបច្ចុប្បន្នភាពម៉ាស៊ីនមេដែលត្រូវគ្នាតាម internal ID។ ម៉ាស៊ីនមេនាំចូលផ្សេងទៀតទាំងអស់នឹងត្រូវបានបន្ថែមជាម៉ាស៊ីនមេថ្មី។</string>
+    <string name="import_settings_no_hosts_text">ការនាំចូលនេះមិនមានម៉ាស៊ីនមេទេ។ នឹងនាំចូលតែការកំណត់ និងទិន្នន័យផ្សេងៗដែលមិនមែនជាម៉ាស៊ីនមេ។</string>
+    <string name="import_settings_no_conflicts_text">មិនមានម៉ាស៊ីនមេណាមួយត្រូវគ្នាជាមួយម៉ាស៊ីនមេដែលអ្នកមានស្រាប់ទេ។</string>
+    <string name="import_settings_replace_text">អ្នកអាចជ្រើស Replace ដើម្បីលុបម៉ាស៊ីនមេដែលមានស្រាប់ទាំងអស់ មុនពេលនាំចូល។</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">ការនាំចូលនេះមានម៉ាស៊ីនមេ %d។</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">អ្នកមានម៉ាស៊ីនមេទាំងនេះ %d រួចហើយ។</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">បាននាំចូលម៉ាស៊ីនមេ %d ដោយជោគជ័យ។</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">អំពី SSH Remote</string>
     <string name="app_version">កំណែកម្មវិធី</string>
     <string name="author">អ្នកបង្កើត</string>
-    <string name="author_name">បង្កើតដោយ Stefan Sundin</string>
+    <string name="author_name">បង្កើតដោយ Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">បរិច្ចាគ</string>
     <string name="support_developer">គាំទ្រអ្នកអភិវឌ្ឍន៍</string>
     <string name="license">អាជ្ញាបណ្ណ</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">សកម្មភាពផ្លូវកាត់មិនត្រូវបានគាំទ្រទៀតទេ។</string>
     <string name="shortcut_save_changes_before_using">សូមរក្សាទុកការផ្លាស់ប្តូរឧបករណ៍បញ្ជាពីចម្ងាយរបស់អ្នក មុនពេលប្រើផ្លូវកាត់។</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">កម្មវិធីត្រូវបានចាក់សោ</string>
+    <string name="unlock">ដោះសោ</string>
+    <string name="authentication_not_configured">ការផ្ទៀងផ្ទាត់ជីវមាត្រមិនមានលើឧបករណ៍នេះទេ</string>
+    <string name="authentication_mode_unavailable">របៀបផ្ទៀងផ្ទាត់ %s មិនមាននៅលើឧបករណ៍របស់អ្នកទេ។</string>
+    <string name="authentication_request_title">ដោះសោ SSH Remote</string>
+    <string name="biometric_error_none_enrolled">មិនទាន់ចុះឈ្មោះឧបករណ៍ផ្ទៀងផ្ទាត់</string>
+    <string name="biometric_error_no_hardware">មិនមានផ្នែករឹងរបស់ឧបករណ៍ផ្ទៀងផ្ទាត់</string>
+
     <!-- Share -->
     <string name="sharing">ការចែករំលែក</string>
     <string name="share_target_enabled">បើកគោលដៅចែករំលែក</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">ប្រើពាក្យបញ្ជាវាយក្តារចុច</string>
     <string name="custom_share_command">ពាក្យបញ្ជាចែករំលែកផ្ទាល់ខ្លួន</string>
     <string name="share_command_placeholder">%s នឹងត្រូវបានជំនួសដោយអត្ថបទដែលបានចែករំលែក</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">ជ្រើសចំណងជើង</string>
+    <string name="select_paragraph">ជ្រើសកថាខណ្ឌ</string>
+    <string name="select_block">ជ្រើសប្លុក</string>
+    <string name="select_quote">ជ្រើសអត្ថបទដកស្រង់</string>
+    <string name="select_list">ជ្រើសបញ្ជី</string>
+    <string name="select_list_item">ជ្រើសធាតុបញ្ជី</string>
+    <string name="select_table_cell">ជ្រើសក្រឡាតារាង</string>
+    <string name="select_table_row">ជ្រើសជួរដេកតារាង</string>
+    <string name="select_full_table">ជ្រើសតារាងទាំងមូល</string>
 
 </resources>

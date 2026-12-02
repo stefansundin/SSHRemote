@@ -8,7 +8,9 @@
     <string name="close">Bezárás</string>
     <string name="error">Hiba</string>
     <string name="error_format">Hiba: %s</string>
+    <string name="error_code_format">Hibakód: %d</string>
     <string name="copy">Másolás</string>
+    <string name="copied">Másolva</string>
     <string name="share">Megosztás</string>
     <string name="edit">Szerkesztés</string>
     <string name="delete">Törlés</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">Név (nem kötelező)</string>
     <string name="loading">Betöltés…</string>
     <string name="update">Frissítés</string>
+    <string name="merge">Egyesítés</string>
     <string name="duplicate">Duplikálás</string>
     <string name="replace">Csere</string>
+    <string name="cont">Folytatás</string>
     <string name="permission_denied">Hozzáférés megtagadva</string>
     <string name="reset">Visszaállítás</string>
     <string name="reset_to_default">Visszaállítás alapértelmezettre</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">Nincs találat</string>
     <string name="search_match_position">Találat: %1$d / %2$d</string>
     <string name="search_next_match">Következő találat</string>
+    <string name="retry">Újra</string>
+    <string name="check_for_updates">Frissítések keresése</string>
 
     <!-- Hosts -->
     <string name="hosts_title">Hosztok</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">Adjon meg új jelszót, vagy hagyja üresen a törléshez</string>
     <string name="optional_password_prompt">Nem kötelező, meg lesz kérdezve, ha nincs megadva</string>
     <string name="optional">Nem kötelező</string>
-    <string name="re_enter">Adja meg újra</string>
+    <string name="re_enter">Adja meg újra</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">Módosítás vagy törlés</string>
     <string name="unsaved_changes_title">Nem mentett módosítások</string>
     <string name="unsaved_changes_text">Szeretné menteni a hosztot kilépés előtt?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">Válasszon hosztot</string>
     <string name="no_hosts_found">Nem találhatók hosztok</string>
+    <string name="discover_local_ssh_server">Helyi SSH-kiszolgáló felderítése</string>
+    <string name="discover_ssh_server">SSH-kiszolgáló felderítése</string>
+    <string name="ssh_discovery_requirements_text">Ahhoz, hogy megjelenjen a választóban, a kiszolgálónak mDNS/DNS-SD segítségével SSH szolgáltatást kell hirdetnie.\n\nLinuxon telepítse és állítsa be az Avahit, hogy az _ssh._tcp közzé legyen téve. Más rendszereken használjon ennek megfelelő, Bonjour-kompatibilis szolgáltatásfelderítő szoftvert.</string>
+    <string name="choose_a_device">Válasszon eszközt</string>
+    <string name="looking_for_devices">Eszközök keresése…</string>
+    <string name="no_devices_found">Nem található eszköz.</string>
+    <string name="bound_format">Ehhez társítva: %1$s</string>
+    <string name="service_options">Szolgáltatásbeállítások</string>
+    <string name="service_options_text">Frissítheti a szolgáltatás adatait, vagy leválaszthatja a szolgáltatást.</string>
+    <string name="unbind">Leválasztás</string>
+    <string name="service_updated">Szolgáltatás frissítve</string>
+    <string name="no_change_detected">Nem észlelhető változás</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">Távirányító</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">Parancs törölve</string>
     <string name="repeat_command_while_pressed">Parancs ismétlése, amíg a gomb nyomva van</string>
     <string name="long_press_command">Hosszan nyomott parancs</string>
+    <string name="tap_long_press_tab">Érintés / hosszan nyomás</string>
+    <string name="press_release_tab">Lenyomás / felengedés</string>
+    <string name="press_release_mode_description">Ezekkel a parancsokkal egy művelet fut a gomb lenyomásakor, és egy másik a felengedésekor.</string>
+    <string name="press_command">Lenyomási parancs</string>
+    <string name="release_command">Felengedési parancs</string>
+    <string name="configure_physical_keys">Fizikai billentyűk beállítása</string>
+    <string name="physical_key_bindings_description">Ezek a hozzárendelések csak a Távirányító lapon aktívak.</string>
+    <string name="bind_physical_key">Fizikai billentyű hozzárendelése</string>
+    <string name="press_physical_key_now">Nyomjon meg most egy fizikai billentyűt…</string>
+    <string name="tap_bound_key_to_remove">Eltávolításhoz érintsen meg egy hozzárendelt billentyűt.</string>
+    <string name="rebind_physical_key_title">Újra hozzárendeli a fizikai billentyűt?</string>
+    <string name="rebind_physical_key_message">Ez a billentyű már hozzá van rendelve ehhez: %1$s. Inkább ehhez rendeli: %2$s?</string>
+    <string name="rebind">Újra hozzárendelés</string>
+    <string name="command_is_not_a_tap_command">A parancs nem érintéses parancs.</string>
     <string name="key_title_format">Gomb: %s</string>
     <string name="fullscreen">Teljes képernyő</string>
     <string name="exit_fullscreen">Kilépés a teljes képernyőből</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">Parancs futtatása a háttérben</string>
     <string name="shortcut_label">Parancsikon címkéje</string>
     <string name="connecting">Kapcsolódás…</string>
+    <string name="connected">Csatlakozva</string>
+    <string name="disconnected">Leválasztva</string>
     <string name="executing_command">Parancs végrehajtása…</string>
     <string name="executing_on">Végrehajtás ezen: %s</string>
     <string name="sharing_to">Megosztás ide: %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">Hiba a hangerő olvasásakor. Kérjük, telepítse a pactl programot.</string>
     <string name="volume_format">Hangerő: %s</string>
     <string name="volume_muted_format">Hangerő: %s (némítva)</string>
+    <string name="allow_local_network_access">Helyi hálózati hozzáférés engedélyezése</string>
+    <string name="local_network_access_permission_explanation">Ez a hoszt a helyi hálózaton található. Az Android most engedélykérést jelenít meg, amelyben rákérdez, hogy az alkalmazás csatlakozhat-e helyi eszközökhöz.\n\nA folytatáshoz érintse meg az "Allow" gombot.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">Vissza</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">Szigorú hosztkulcs-ellenőrzés</string>
     <string name="allow_password_prompting">Jelszókérés engedélyezése</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">SSH kulcsok</string>
     <string name="ssh_key">SSH kulcs</string>
     <string name="add_ssh_key">SSH kulcs hozzáadása</string>
@@ -273,8 +310,35 @@
     <string name="haptic_custom">Egyéni (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">Értesítés megjelenítése</string>
+    <string name="reuse_shell_channel">Shell csatorna újrahasználata</string>
+    <string name="reuse_shell_channel_subtitle">Javítja a teljesítményt</string>
     <string name="keep_screen_on">Képernyő bekapcsolva tartása</string>
+    <string name="show_when_locked">Megjelenítés a lezárási képernyőn</string>
     <string name="security">Biztonság</string>
+    <string name="require_device_authentication">Biometrikus hitelesítés kötelező</string>
+    <string name="require_device_authentication_subtitle">Biometria kérése minden appmegnyitáskor vagy visszatéréskor</string>
+    <string name="open_settings">Beállítások megnyitása</string>
+    <string name="authentication_method">Hitelesítési mód</string>
+    <string name="authentication_method_biometric_preferred">Biometrikus előnyben</string>
+    <string name="authentication_method_biometric_only">Csak biometrikus</string>
+    <string name="authentication_method_biometric_class3_only">Csak 3. osztályú (erős) biometrikus</string>
+    <string name="authentication_method_device_credential_only">Csak PIN-kód/minta/jelszó</string>
+    <string name="lock_after">Zárolás ennyi idő után</string>
+    <string name="lock_after_explanation">Mennyi ideig lehet az alkalmazás a háttérben, mielőtt újra hitelesítés szükséges.</string>
+    <string name="immediately">Azonnal</string>
+    <string name="never">Soha</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">%d másodperc</item>
+        <item quantity="other">%d másodperc</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d perc</item>
+        <item quantity="other">%d perc</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d óra</item>
+        <item quantity="other">%d óra</item>
+    </plurals>
     <string name="ssh_keys_subtitle">SSH kulcsok kezelése hitelesítéshez</string>
     <string name="known_hosts">Ismert hosztok</string>
     <string name="known_hosts_subtitle">Megbízható hosztkulcsok és tanúsítványok kezelése</string>
@@ -335,7 +399,18 @@
     <string name="scan_qr_code_certificate_prompt">Szkenneljen QR-kódot SSH tanúsítvány importálásához</string>
     <string name="qr_code_content_description">QR-kód</string>
     <string name="import_settings_title">Beállítások importálása</string>
-    <string name="import_settings_text">Ha ütközés van a meglévő hosztokkal, frissíteni vagy duplikálni szeretné őket?\n\nA Csere lehetőséget is választhatja, amely törli az összes meglévő hosztot.</string>
+    <string name="import_settings_merge_explanation">Az Egyesítés frissíti azokat a hosztokat, amelyek belső azonosító alapján egyeznek. Minden más importált hoszt új hosztként lesz hozzáadva.</string>
+    <string name="import_settings_no_hosts_text">Ez az importálás nem tartalmaz hosztokat. Csak a beállítások és más, hoszthoz nem tartozó adatok kerülnek importálásra.</string>
+    <string name="import_settings_no_conflicts_text">Ezek közül egyik hoszt sem egyezik a meglévő hosztjaival.</string>
+    <string name="import_settings_replace_text">A Csere lehetőséggel importálás előtt törölheti az összes meglévő hosztot.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">Ez az importálás %d hosztot tartalmaz.</item>
+        <item quantity="other">Ez az importálás %d hosztot tartalmaz.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">Már rendelkezik ezek közül %d hoszttal.</item>
+        <item quantity="other">Már rendelkezik ezek közül %d hoszttal.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">Sikeresen importálva: %d hoszt.</item>
         <item quantity="other">Sikeresen importálva: %d hoszt.</item>
@@ -345,7 +420,7 @@
     <string name="about_app">Az SSH Remote névjegye</string>
     <string name="app_version">Alkalmazás verziója</string>
     <string name="author">Szerző</string>
-    <string name="author_name">Fejlesztette: Stefan Sundin</string>
+    <string name="author_name">Fejlesztette: Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">Adományozás</string>
     <string name="support_developer">Támogassa a fejlesztőt</string>
     <string name="license">Licenc</string>
@@ -380,6 +455,15 @@
     <string name="shortcut_remote_control_key_not_found">A parancsikon művelete már nem támogatott.</string>
     <string name="shortcut_save_changes_before_using">Kérjük, mentse a távirányító módosításait a parancsikonok használata előtt.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">Az alkalmazás zárolva van</string>
+    <string name="unlock">Feloldás</string>
+    <string name="authentication_not_configured">A biometrikus hitelesítés nem érhető el ezen az eszközön</string>
+    <string name="authentication_mode_unavailable">A(z) %s hitelesítési mód nem érhető el az eszközön.</string>
+    <string name="authentication_request_title">SSH Remote feloldása</string>
+    <string name="biometric_error_none_enrolled">A hitelesítő nincs regisztrálva</string>
+    <string name="biometric_error_no_hardware">A hitelesítő hardver nem található</string>
+
     <!-- Share -->
     <string name="sharing">Megosztás</string>
     <string name="share_target_enabled">Megosztási cél engedélyezése</string>
@@ -393,5 +477,16 @@
     <string name="use_keyboard_type_command">Billentyűzet szövegbeíró parancs használata</string>
     <string name="custom_share_command">Egyéni megosztási parancs</string>
     <string name="share_command_placeholder">A(z) %s helyére a megosztott szöveg kerül</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">Címsor kijelölése</string>
+    <string name="select_paragraph">Bekezdés kijelölése</string>
+    <string name="select_block">Blokk kijelölése</string>
+    <string name="select_quote">Idézet kijelölése</string>
+    <string name="select_list">Lista kijelölése</string>
+    <string name="select_list_item">Listaelem kijelölése</string>
+    <string name="select_table_cell">Táblázatcella kijelölése</string>
+    <string name="select_table_row">Táblázatsor kijelölése</string>
+    <string name="select_full_table">Teljes táblázat kijelölése</string>
 
 </resources>

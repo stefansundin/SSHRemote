@@ -8,7 +8,9 @@
     <string name="close">סגירה</string>
     <string name="error">שגיאה</string>
     <string name="error_format">שגיאה: %s</string>
+    <string name="error_code_format">קוד שגיאה: %d</string>
     <string name="copy">העתקה</string>
+    <string name="copied">הועתק</string>
     <string name="share">שיתוף</string>
     <string name="edit">עריכה</string>
     <string name="delete">מחיקה</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">שם (אופציונלי)</string>
     <string name="loading">טוען…</string>
     <string name="update">עדכון</string>
+    <string name="merge">מיזוג</string>
     <string name="duplicate">שכפול</string>
     <string name="replace">החלפה</string>
+    <string name="cont">המשך</string>
     <string name="permission_denied">אין הרשאה</string>
     <string name="reset">איפוס</string>
     <string name="reset_to_default">איפוס לברירת המחדל</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">לא נמצאו התאמות</string>
     <string name="search_match_position">התאמה %1$d מתוך %2$d</string>
     <string name="search_next_match">ההתאמה הבאה</string>
+    <string name="retry">נסה שוב</string>
+    <string name="check_for_updates">בדוק עדכונים</string>
 
     <!-- Hosts -->
     <string name="hosts_title">מארחים</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">הזן סיסמה חדשה, או השאר ריק כדי לנקות אותה</string>
     <string name="optional_password_prompt">אופציונלי, תתבקש להזין אם לא סופק</string>
     <string name="optional">אופציונלי</string>
-    <string name="re_enter">הזן מחדש</string>
+    <string name="re_enter">הזן מחדש</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">שנה או נקה</string>
     <string name="unsaved_changes_title">שינויים שלא נשמרו</string>
     <string name="unsaved_changes_text">האם לשמור את המארח לפני היציאה?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">בחר מארח</string>
     <string name="no_hosts_found">לא נמצאו מארחים</string>
+    <string name="discover_local_ssh_server">גלה שרת SSH מקומי</string>
+    <string name="discover_ssh_server">גלה שרת SSH</string>
+    <string name="ssh_discovery_requirements_text">כדי להופיע בבוחר, השרת חייב לפרסם שירות SSH באמצעות mDNS/DNS-SD.\n\nבלינוקס, התקן והגדר את Avahi כך ש-_ssh._tcp יפורסם. במערכות אחרות, השתמש בתוכנת גילוי שירותים תואמת Bonjour.</string>
+    <string name="choose_a_device">בחר מכשיר</string>
+    <string name="looking_for_devices">מחפש מכשירים…</string>
+    <string name="no_devices_found">לא נמצאו מכשירים.</string>
+    <string name="bound_format">מקושר אל %1$s</string>
+    <string name="service_options">אפשרויות שירות</string>
+    <string name="service_options_text">ניתן לרענן את פרטי השירות או לבטל את הקישור מהשירות.</string>
+    <string name="unbind">בטל קישור</string>
+    <string name="service_updated">השירות עודכן</string>
+    <string name="no_change_detected">לא זוהה שינוי</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">שלט</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">הפקודה נמחקה</string>
     <string name="repeat_command_while_pressed">חזור על הפקודה כל עוד הכפתור לחוץ</string>
     <string name="long_press_command">פקודת לחיצה ארוכה</string>
+    <string name="tap_long_press_tab">הקשה / לחיצה ארוכה</string>
+    <string name="press_release_tab">לחיצה / שחרור</string>
+    <string name="press_release_mode_description">השתמש בפקודות האלה כדי להריץ פעולה אחת בעת לחיצה על הכפתור ופעולה אחרת בעת שחרורו.</string>
+    <string name="press_command">פקודת לחיצה</string>
+    <string name="release_command">פקודת שחרור</string>
+    <string name="configure_physical_keys">הגדר מקשים פיזיים</string>
+    <string name="physical_key_bindings_description">קישורים אלה פעילים רק בלשונית השלט.</string>
+    <string name="bind_physical_key">קשר מקש פיזי</string>
+    <string name="press_physical_key_now">לחץ עכשיו על מקש פיזי…</string>
+    <string name="tap_bound_key_to_remove">הקש על מקש מקושר כדי להסיר אותו.</string>
+    <string name="rebind_physical_key_title">לקשר מחדש מקש פיזי?</string>
+    <string name="rebind_physical_key_message">מקש זה כבר מקושר ל-%1$s. לקשר אותו מחדש אל %2$s במקום?</string>
+    <string name="rebind">קשר מחדש</string>
+    <string name="command_is_not_a_tap_command">הפקודה אינה פקודת הקשה.</string>
     <string name="key_title_format">מקש: %s</string>
     <string name="fullscreen">מסך מלא</string>
     <string name="exit_fullscreen">צא ממסך מלא</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">הפעל פקודה ברקע</string>
     <string name="shortcut_label">תווית קיצור</string>
     <string name="connecting">מתחבר…</string>
+    <string name="connected">מחובר</string>
+    <string name="disconnected">מנותק</string>
     <string name="executing_command">מבצע פקודה…</string>
     <string name="executing_on">מבצע על %s</string>
     <string name="sharing_to">משתף אל %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">שגיאה בקריאת עוצמת הקול. נא להתקין את pactl.</string>
     <string name="volume_format">עוצמת קול: %s</string>
     <string name="volume_muted_format">עוצמת קול: %s (מושתק)</string>
+    <string name="allow_local_network_access">אפשר גישה לרשת מקומית</string>
+    <string name="local_network_access_permission_explanation">המארח הזה נמצא ברשת המקומית שלך. Android יציג כעת בקשת הרשאה האם לאפשר לאפליקציה זו להתחבר למכשירים מקומיים.\n\nהקש על "אפשר" כדי להמשיך.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">חזרה</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">בדיקה קפדנית של מפתחות מארח</string>
     <string name="allow_password_prompting">אפשר בקשה לסיסמה</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">מפתחות SSH</string>
     <string name="ssh_key">מפתח SSH</string>
     <string name="add_ssh_key">הוסף מפתח SSH</string>
@@ -274,8 +311,38 @@
     <string name="haptic_custom">מותאם אישית (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">הצג התראה</string>
+    <string name="reuse_shell_channel">השתמש מחדש בערוץ מעטפת</string>
+    <string name="reuse_shell_channel_subtitle">משפר ביצועים</string>
     <string name="keep_screen_on">השאר מסך דלוק</string>
+    <string name="show_when_locked">הצג מעל מסך הנעילה</string>
     <string name="security">אבטחה</string>
+    <string name="require_device_authentication">דרוש אימות ביומטרי</string>
+    <string name="require_device_authentication_subtitle">דרוש ביומטריה בכל פעם שהאפליקציה נפתחת או שחוזרים אליה</string>
+    <string name="open_settings">פתח הגדרות</string>
+    <string name="authentication_method">שיטת אימות</string>
+    <string name="authentication_method_biometric_preferred">עדיפות לביומטרי</string>
+    <string name="authentication_method_biometric_only">ביומטרי בלבד</string>
+    <string name="authentication_method_biometric_class3_only">ביומטרי ברמה 3 (חזק) בלבד</string>
+    <string name="authentication_method_device_credential_only">PIN/דפוס/סיסמה בלבד</string>
+    <string name="lock_after">נעל לאחר</string>
+    <string name="lock_after_explanation">כמה זמן האפליקציה יכולה להיות ברקע לפני שיידרש אימות שוב.</string>
+    <string name="immediately">מיידית</string>
+    <string name="never">אף פעם</string>
+    <plurals name="duration_seconds">
+        <item quantity="one">שנייה %d</item>
+        <item quantity="two">%d שניות</item>
+        <item quantity="other">%d שניות</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">%d דקות</item>
+        <item quantity="other">%d דקות</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">שעה %d</item>
+        <item quantity="two">%d שעות</item>
+        <item quantity="other">%d שעות</item>
+    </plurals>
     <string name="ssh_keys_subtitle">ניהול מפתחות SSH לאימות</string>
     <string name="known_hosts">מארחים מוכרים</string>
     <string name="known_hosts_subtitle">ניהול מפתחות ואישורי מארח מהימנים</string>
@@ -336,7 +403,20 @@
     <string name="scan_qr_code_certificate_prompt">סרוק קוד QR כדי לייבא אישור SSH</string>
     <string name="qr_code_content_description">קוד QR</string>
     <string name="import_settings_title">ייבוא הגדרות</string>
-    <string name="import_settings_text">במקרה של התנגשויות עם מארחים קיימים, האם לעדכן או לשכפל?\n\nבאפשרותך גם לבחור החלפה, שתמחק את כל המארחים הקיימים.</string>
+    <string name="import_settings_merge_explanation">מיזוג מעדכן מארחים שתואמים לפי מזהה פנימי. כל שאר המארחים המיובאים יתווספו כמארחים חדשים.</string>
+    <string name="import_settings_no_hosts_text">ייבוא זה אינו מכיל מארחים. ייובאו רק הגדרות ונתונים אחרים שאינם קשורים למארחים.</string>
+    <string name="import_settings_no_conflicts_text">אף אחד מהמארחים האלה לא תואם למארחים הקיימים שלך.</string>
+    <string name="import_settings_replace_text">ניתן לבחור בהחלפה כדי למחוק את כל המארחים הקיימים לפני הייבוא.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="one">ייבוא זה מכיל מארח %d.</item>
+        <item quantity="two">ייבוא זה מכיל %d מארחים.</item>
+        <item quantity="other">ייבוא זה מכיל %d מארחים.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="one">כבר יש לך %d מהמארחים האלה.</item>
+        <item quantity="two">כבר יש לך %d מהמארחים האלה.</item>
+        <item quantity="other">כבר יש לך %d מהמארחים האלה.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="one">יובא בהצלחה מארח %d.</item>
         <item quantity="two">יובאו בהצלחה %d מארחים.</item>
@@ -347,7 +427,7 @@
     <string name="about_app">אודות SSH Remote</string>
     <string name="app_version">גרסת האפליקציה</string>
     <string name="author">מפתח</string>
-    <string name="author_name">פותח על ידי Stefan Sundin</string>
+    <string name="author_name">פותח על ידי Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">תרומה</string>
     <string name="support_developer">תמכו במפתח</string>
     <string name="license">רישיון</string>
@@ -382,6 +462,15 @@
     <string name="shortcut_remote_control_key_not_found">פעולת הקיצור כבר אינה נתמכת.</string>
     <string name="shortcut_save_changes_before_using">נא לשמור את השינויים בשלט לפני השימוש בקיצורים.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">האפליקציה נעולה</string>
+    <string name="unlock">בטל נעילה</string>
+    <string name="authentication_not_configured">אימות ביומטרי אינו זמין במכשיר זה</string>
+    <string name="authentication_mode_unavailable">מצב האימות %s אינו זמין במכשיר שלך.</string>
+    <string name="authentication_request_title">בטל נעילת SSH Remote</string>
+    <string name="biometric_error_none_enrolled">המאמת לא רשום</string>
+    <string name="biometric_error_no_hardware">חומרת המאמת אינה קיימת</string>
+
     <!-- Share -->
     <string name="sharing">שיתוף</string>
     <string name="share_target_enabled">אפשר יעד שיתוף</string>
@@ -395,5 +484,16 @@
     <string name="use_keyboard_type_command">השתמש בפקודת הקלדה במקלדת</string>
     <string name="custom_share_command">פקודת שיתוף מותאמת אישית</string>
     <string name="share_command_placeholder">%s יוחלף בטקסט המשותף</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">בחר כותרת</string>
+    <string name="select_paragraph">בחר פסקה</string>
+    <string name="select_block">בחר בלוק</string>
+    <string name="select_quote">בחר ציטוט</string>
+    <string name="select_list">בחר רשימה</string>
+    <string name="select_list_item">בחר פריט רשימה</string>
+    <string name="select_table_cell">בחר תא טבלה</string>
+    <string name="select_table_row">בחר שורת טבלה</string>
+    <string name="select_full_table">בחר טבלה מלאה</string>
 
 </resources>

@@ -8,7 +8,9 @@
     <string name="close">ປິດ</string>
     <string name="error">ຂໍ້ຜິດພາດ</string>
     <string name="error_format">ຂໍ້ຜິດພາດ: %s</string>
+    <string name="error_code_format">ລະຫັດຂໍ້ຜິດພາດ: %d</string>
     <string name="copy">ຄັດລອກ</string>
+    <string name="copied">ຄັດລອກແລ້ວ</string>
     <string name="share">ແບ່ງປັນ</string>
     <string name="edit">ແກ້ໄຂ</string>
     <string name="delete">ລຶບ</string>
@@ -26,8 +28,10 @@
     <string name="name_optional">ຊື່ (ບໍ່ບັງຄັບ)</string>
     <string name="loading">ກໍາລັງໂຫຼດ…</string>
     <string name="update">ອັບເດດ</string>
+    <string name="merge">ຮວມ</string>
     <string name="duplicate">ສໍາເນົາ</string>
     <string name="replace">ແທນທີ່</string>
+    <string name="cont">ດໍາເນີນຕໍ່</string>
     <string name="permission_denied">ບໍ່ອະນຸຍາດ</string>
     <string name="reset">ຣີເຊັດ</string>
     <string name="reset_to_default">ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ</string>
@@ -41,6 +45,8 @@
     <string name="search_no_matches">ບໍ່ພົບຜົນກົງກັນ</string>
     <string name="search_match_position">ຜົນກົງກັນ %1$d ຈາກ %2$d</string>
     <string name="search_next_match">ຜົນກົງກັນຖັດໄປ</string>
+    <string name="retry">ລອງໃໝ່</string>
+    <string name="check_for_updates">ກວດສອບອັບເດດ</string>
 
     <!-- Hosts -->
     <string name="hosts_title">ໂຮສ</string>
@@ -64,7 +70,7 @@
     <string name="enter_new_password_or_empty">ປ້ອນລະຫັດຜ່ານໃໝ່ ຫຼືປ່ອຍຫວ່າງເພື່ອລ້າງ</string>
     <string name="optional_password_prompt">ບໍ່ບັງຄັບ, ຖ້າບໍ່ລະບຸຈະຖືກຖາມພາຍຫຼັງ</string>
     <string name="optional">ບໍ່ບັງຄັບ</string>
-    <string name="re_enter">ປ້ອນອີກຄັ້ງ</string>
+    <string name="re_enter">ປ້ອນອີກຄັ້ງ</string> <!-- context: "Re-enter" a lost password -->
     <string name="change_or_clear">ປ່ຽນ ຫຼື ລ້າງ</string>
     <string name="unsaved_changes_title">ການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກ</string>
     <string name="unsaved_changes_text">ທ່ານຕ້ອງການບັນທຶກໂຮສກ່ອນອອກບໍ?</string>
@@ -79,6 +85,18 @@
     <string name="identity_info_format">%1$s - %2$s</string>
     <string name="select_host">ເລືອກໂຮສ</string>
     <string name="no_hosts_found">ບໍ່ພົບໂຮສ</string>
+    <string name="discover_local_ssh_server">ຄົ້ນຫາເຊີບເວີ SSH ໃນເຄືອຂ່າຍທ້ອງຖິ່ນ</string>
+    <string name="discover_ssh_server">ຄົ້ນຫາເຊີບເວີ SSH</string>
+    <string name="ssh_discovery_requirements_text">ເພື່ອໃຫ້ເຊີບເວີປາກົດໃນຕົວເລືອກ, ເຊີບເວີຕ້ອງໂຄສະນາບໍລິການ SSH ຜ່ານ mDNS/DNS-SD.\n\nໃນ Linux, ກະລຸນາຕິດຕັ້ງແລະຕັ້ງຄ່າ Avahi ໃຫ້ປະກາດ _ssh._tcp. ໃນລະບົບອື່ນ, ໃຫ້ໃຊ້ຊອບແວຄົ້ນຫາບໍລິການທີ່ຮອງຮັບ Bonjour.</string>
+    <string name="choose_a_device">ເລືອກອຸປະກອນ</string>
+    <string name="looking_for_devices">ກໍາລັງຄົ້ນຫາອຸປະກອນ…</string>
+    <string name="no_devices_found">ບໍ່ພົບອຸປະກອນ.</string>
+    <string name="bound_format">ຜູກກັບ %1$s</string>
+    <string name="service_options">ຕົວເລືອກບໍລິການ</string>
+    <string name="service_options_text">ທ່ານສາມາດໂຫຼດຂໍ້ມູນບໍລິການໃໝ່ ຫຼື ຍົກເລີກການຜູກກັບບໍລິການ.</string>
+    <string name="unbind">ຍົກເລີກການຜູກກັບ</string>
+    <string name="service_updated">ອັບເດດບໍລິການແລ້ວ</string>
+    <string name="no_change_detected">ບໍ່ພົບການປ່ຽນແປງ</string>
 
     <!-- Remote Control -->
     <string name="tab_remote">ຣີໂມດ</string>
@@ -110,6 +128,20 @@
     <string name="command_deleted">ລຶບຄໍາສັ່ງແລ້ວ</string>
     <string name="repeat_command_while_pressed">ເຮັດຄໍາສັ່ງຊໍ້າຂະນະກົດປຸ່ມຄ້າງ</string>
     <string name="long_press_command">ຄໍາສັ່ງເມື່ອກົດຄ້າງ</string>
+    <string name="tap_long_press_tab">ແຕະ / ກົດຄ້າງ</string>
+    <string name="press_release_tab">ກົດ / ປ່ອຍ</string>
+    <string name="press_release_mode_description">ໃຊ້ຄໍາສັ່ງເຫຼົ່ານີ້ເພື່ອໃຫ້ເກີດການກະທໍາໜຶ່ງເມື່ອກົດປຸ່ມ ແລະ ອີກການກະທໍາໜຶ່ງເມື່ອປ່ອຍປຸ່ມ.</string>
+    <string name="press_command">ຄໍາສັ່ງເມື່ອກົດ</string>
+    <string name="release_command">ຄໍາສັ່ງເມື່ອປ່ອຍ</string>
+    <string name="configure_physical_keys">ຕັ້ງຄ່າປຸ່ມກາຍະພາບ</string>
+    <string name="physical_key_bindings_description">ການຜູກປຸ່ມເຫຼົ່ານີ້ໃຊ້ໄດ້ສະເພາະແຖບ Remote.</string>
+    <string name="bind_physical_key">ຜູກປຸ່ມກາຍະພາບ</string>
+    <string name="press_physical_key_now">ກົດປຸ່ມກາຍະພາບຕອນນີ້…</string>
+    <string name="tap_bound_key_to_remove">ແຕະປຸ່ມທີ່ຜູກໄວ້ເພື່ອລຶບ.</string>
+    <string name="rebind_physical_key_title">ຜູກປຸ່ມກາຍະພາບໃໝ່?</string>
+    <string name="rebind_physical_key_message">ປຸ່ມນີ້ຖືກຜູກກັບ %1$s ແລ້ວ. ຈະຜູກໃໝ່ໄປຫາ %2$s ແທນບໍ?</string>
+    <string name="rebind">ຜູກໃໝ່</string>
+    <string name="command_is_not_a_tap_command">ຄໍາສັ່ງນີ້ບໍ່ແມ່ນຄໍາສັ່ງແບບແຕະ.</string>
     <string name="key_title_format">ປຸ່ມ: %s</string>
     <string name="fullscreen">ເຕັມຈໍ</string>
     <string name="exit_fullscreen">ອອກຈາກເຕັມຈໍ</string>
@@ -119,6 +151,8 @@
     <string name="run_command_in_background">ໃຫ້ຄໍາສັ່ງເຮັດວຽກໃນພື້ນຫຼັງ</string>
     <string name="shortcut_label">ປ້າຍລັດ</string>
     <string name="connecting">ກໍາລັງເຊື່ອມຕໍ່…</string>
+    <string name="connected">ເຊື່ອມຕໍ່ແລ້ວ</string>
+    <string name="disconnected">ຕັດການເຊື່ອມຕໍ່ແລ້ວ</string>
     <string name="executing_command">ກໍາລັງດໍາເນີນຄໍາສັ່ງ…</string>
     <string name="executing_on">ກໍາລັງດໍາເນີນເທິງ %s</string>
     <string name="sharing_to">ກໍາລັງແບ່ງປັນໄປຫາ %s</string>
@@ -131,6 +165,8 @@
     <string name="error_reading_volume">ອ່ານຄ່າສຽງບໍ່ໄດ້. ກະລຸນາຕິດຕັ້ງ pactl.</string>
     <string name="volume_format">ລະດັບສຽງ: %s</string>
     <string name="volume_muted_format">ລະດັບສຽງ: %s (ປິດສຽງ)</string>
+    <string name="allow_local_network_access">ອະນຸຍາດການເຂົ້າເຖິງເຄືອຂ່າຍທ້ອງຖິ່ນ</string>
+    <string name="local_network_access_permission_explanation">ໂຮສນີ້ຢູ່ໃນເຄືອຂ່າຍທ້ອງຖິ່ນຂອງທ່ານ. Android ຈະສະແດງຂໍ້ຄວາມຂໍອະນຸຍາດວ່າຈະໃຫ້ແອັບນີ້ເຊື່ອມຕໍ່ກັບອຸປະກອນໃນເຄືອຂ່າຍທ້ອງຖິ່ນຫຼືບໍ່.\n\nແຕະ "Allow" ເພື່ອດໍາເນີນຕໍ່.</string>
 
     <!-- Buttons / Keys -->
     <string name="key_back">ກັບຄືນ</string>
@@ -199,7 +235,8 @@
     <string name="strict_host_key_checking">ກວດສອບກະແຈໂຮສຢ່າງເຂັ້ມງວດ</string>
     <string name="allow_password_prompting">ອະນຸຍາດໃຫ້ຖາມຫາລະຫັດຜ່ານ</string>
 
-    <!-- SSH Keys -->
+    <!-- SSH -->
+    <string name="ssh">SSH</string>
     <string name="ssh_keys">ກະແຈ SSH</string>
     <string name="ssh_key">ກະແຈ SSH</string>
     <string name="add_ssh_key">ເພີ່ມກະແຈ SSH</string>
@@ -272,8 +309,32 @@
     <string name="haptic_custom">ກໍານົດເອງ (%d ms)</string>
     <string name="milliseconds_abbreviation">ms</string>
     <string name="show_notification">ສະແດງການແຈ້ງເຕືອນ</string>
+    <string name="reuse_shell_channel">ໃຊ້ shell channel ຊ້ໍາ</string>
+    <string name="reuse_shell_channel_subtitle">ຊ່ວຍໃຫ້ໄວຂຶ້ນ</string>
     <string name="keep_screen_on">ເຮັດໃຫ້ໜ້າຈໍຕິດຢູ່</string>
+    <string name="show_when_locked">ສະແດງເທິງໜ້າຈໍລັອກ</string>
     <string name="security">ຄວາມປອດໄພ</string>
+    <string name="require_device_authentication">ຕ້ອງໃຊ້ການຢືນຢັນຊີວະມາດ</string>
+    <string name="require_device_authentication_subtitle">ຕ້ອງຢືນຢັນຊີວະມາດທຸກຄັ້ງເມື່ອເປີດແອັບ ຫຼື ກັບເຂົ້າແອັບອີກຄັ້ງ</string>
+    <string name="open_settings">ເປີດການຕັ້ງຄ່າ</string>
+    <string name="authentication_method">ວິທີການຢືນຢັນຕົວຕົນ</string>
+    <string name="authentication_method_biometric_preferred">ຊີວະມິຕິເປັນບູລິມະສິດ</string>
+    <string name="authentication_method_biometric_only">ຊີວະມິຕິເທົ່ານັ້ນ</string>
+    <string name="authentication_method_biometric_class3_only">ຊີວະມິຕິລະດັບ 3 (ເຂັ້ມແຂງ) ເທົ່ານັ້ນ</string>
+    <string name="authentication_method_device_credential_only">PIN/ຮູບແບບ/ລະຫັດຜ່ານເທົ່ານັ້ນ</string>
+    <string name="lock_after">ລັອກຫຼັງຈາກ</string>
+    <string name="lock_after_explanation">ແອັບສາມາດຢູ່ໃນພື້ນຫຼັງໄດ້ດົນປານໃດ ກ່ອນທີ່ຈະຕ້ອງຢືນຢັນຕົວຕົນອີກຄັ້ງ.</string>
+    <string name="immediately">ທັນທີ</string>
+    <string name="never">ບໍ່ເຄີຍ</string>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d ວິນາທີ</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d ນາທີ</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ຊົ່ວໂມງ</item>
+    </plurals>
     <string name="ssh_keys_subtitle">ຈັດການກະແຈ SSH ສໍາລັບການຢືນຢັນຕົວຕົນ</string>
     <string name="known_hosts">Known Hosts</string>
     <string name="known_hosts_subtitle">ຈັດການກະແຈໂຮສ ແລະໃບຮັບຮອງທີ່ໄວ້ໃຈ</string>
@@ -334,7 +395,16 @@
     <string name="scan_qr_code_certificate_prompt">ສະແກນ QR code ເພື່ອນໍາເຂົ້າໃບຮັບຮອງ SSH</string>
     <string name="qr_code_content_description">QR Code</string>
     <string name="import_settings_title">ນໍາເຂົ້າການຕັ້ງຄ່າ</string>
-    <string name="import_settings_text">ໃນກໍລະນີທີ່ຂັດແຍ້ງກັບໂຮສທີ່ມີຢູ່, ທ່ານຕ້ອງການອັບເດດ ຫຼື ສໍາເນົາ?\n\nທ່ານຍັງສາມາດເລືອກ ແທນທີ່ ເຊິ່ງຈະລຶບໂຮສທີ່ມີຢູ່ທັງໝົດ.</string>
+    <string name="import_settings_merge_explanation">ໂໝດ Merge ຈະອັບເດດໂຮສທີ່ກົງກັນຕາມ internal ID. ໂຮສທີ່ນໍາເຂົ້າອື່ນໆຈະຖືກເພີ່ມເປັນໂຮສໃໝ່.</string>
+    <string name="import_settings_no_hosts_text">ການນໍາເຂົ້ານີ້ບໍ່ມີໂຮສ. ຈະນໍາເຂົ້າສະເພາະການຕັ້ງຄ່າ ແລະ ຂໍ້ມູນອື່ນທີ່ບໍ່ແມ່ນໂຮສ.</string>
+    <string name="import_settings_no_conflicts_text">ບໍ່ມີໂຮສໃດໃນນີ້ທີ່ກົງກັບໂຮສທີ່ມີຢູ່ຂອງທ່ານ.</string>
+    <string name="import_settings_replace_text">ທ່ານສາມາດເລືອກ Replace ເພື່ອລຶບໂຮສທັງໝົດກ່ອນນໍາເຂົ້າ.</string>
+    <plurals name="import_settings_hosts_to_import">
+        <item quantity="other">ການນໍາເຂົ້ານີ້ມີ %d ໂຮສ.</item>
+    </plurals>
+    <plurals name="import_settings_conflicting_hosts">
+        <item quantity="other">ທ່ານມີ %d ໂຮສນີ້ຢູ່ແລ້ວ.</item>
+    </plurals>
     <plurals name="successfully_imported_hosts">
         <item quantity="other">ນໍາເຂົ້າໂຮສ %d ລາຍການສໍາເລັດ.</item>
     </plurals>
@@ -343,7 +413,7 @@
     <string name="about_app">ກ່ຽວກັບ SSH Remote</string>
     <string name="app_version">ເວີຊັນແອັບ</string>
     <string name="author">ຜູ້ພັດທະນາ</string>
-    <string name="author_name">ພັດທະນາໂດຍ Stefan Sundin</string>
+    <string name="author_name">ພັດທະນາໂດຍ Stefan Sundin</string> <!-- only translate my name if it makes sense -->
     <string name="donate">ບໍລິຈາກ</string>
     <string name="support_developer">ສະໜັບສະໜູນຜູ້ພັດທະນາ</string>
     <string name="license">ໃບອະນຸຍາດ</string>
@@ -378,6 +448,15 @@
     <string name="shortcut_remote_control_key_not_found">ບໍ່ຮອງຮັບການກະທໍາຂອງທາງລັດນີ້ອີກແລ້ວ.</string>
     <string name="shortcut_save_changes_before_using">ກະລຸນາບັນທຶກການປ່ຽນແປງການຄວບຄຸມຣີໂມດຂອງທ່ານກ່ອນໃຊ້ທາງລັດ.</string>
 
+    <!-- Authentication -->
+    <string name="app_locked">ແອັບຖືກລັອກ</string>
+    <string name="unlock">ປົດລັອກ</string>
+    <string name="authentication_not_configured">ການຢືນຢັນຊີວະມາດບໍ່ພ້ອມໃຊ້ໃນອຸປະກອນນີ້</string>
+    <string name="authentication_mode_unavailable">ໂໝດການຢືນຢັນຕົວຕົນ %s ບໍ່ມີໃນອຸປະກອນຂອງທ່ານ.</string>
+    <string name="authentication_request_title">ປົດລັອກ SSH Remote</string>
+    <string name="biometric_error_none_enrolled">ຍັງບໍ່ໄດ້ລົງທະບຽນຕົວຢືນຢັນຕົວຕົນ</string>
+    <string name="biometric_error_no_hardware">ບໍ່ມີຮາດແວຂອງຕົວຢືນຢັນຕົວຕົນ</string>
+
     <!-- Share -->
     <string name="sharing">ການແບ່ງປັນ</string>
     <string name="share_target_enabled">ເປີດໃຊ້ share target</string>
@@ -391,5 +470,16 @@
     <string name="use_keyboard_type_command">ໃຊ້ຄໍາສັ່ງ keyboard type</string>
     <string name="custom_share_command">ຄໍາສັ່ງແບ່ງປັນແບບກໍານົດເອງ</string>
     <string name="share_command_placeholder">%s ຈະຖືກແທນທີ່ດ້ວຍຂໍ້ຄວາມທີ່ແບ່ງປັນ</string>
+
+    <!-- Markdown -->
+    <string name="select_heading">ເລືອກຫົວຂໍ້</string>
+    <string name="select_paragraph">ເລືອກວັກ</string>
+    <string name="select_block">ເລືອກບລັອກ</string>
+    <string name="select_quote">ເລືອກຂໍ້ຄໍາອ້າງ</string>
+    <string name="select_list">ເລືອກລາຍການ</string>
+    <string name="select_list_item">ເລືອກລາຍການຍ່ອຍ</string>
+    <string name="select_table_cell">ເລືອກຊ່ອງຕາຕະລາງ</string>
+    <string name="select_table_row">ເລືອກແຖວຕາຕະລາງ</string>
+    <string name="select_full_table">ເລືອກຕາຕະລາງທັງໝົດ</string>
 
 </resources>
